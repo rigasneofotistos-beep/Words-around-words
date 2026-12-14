@@ -1,0 +1,37 @@
+{
+  "jpl-sat-phys": {
+    "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+    "file": "phys_par.html",
+    "title": "JPL Solar System Dynamics — Planetary Satellite Physical Parameters"
+  },
+  "jpl-sat-elem": {
+    "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+    "file": "elem.html",
+    "title": "JPL Solar System Dynamics — Planetary Satellite Mean Elements"
+  },
+  "jpl-sat-discovery": {
+    "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+    "file": "discovery.html",
+    "title": "JPL Solar System Dynamics — Planetary Satellite Discovery Circumstances"
+  },
+  "jpl-planet-phys": {
+    "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+    "file": "planets_phys_par.html",
+    "title": "JPL Solar System Dynamics — Planetary Physical Parameters"
+  },
+  "nasa-moons-facts": {
+    "url": "https://science.nasa.gov/solar-system/moons/facts/",
+    "file": "nasa_moons_facts.html",
+    "title": "NASA Science — Moons: Facts"
+  },
+  "nasa-puck": {
+    "url": "https://science.nasa.gov/uranus/moons/puck/",
+    "file": null,
+    "title": "NASA Science — Puck"
+  },
+  "nasa-sycorax": {
+    "url": "https://science.nasa.gov/uranus/moons/sycorax/",
+    "file": null,
+    "title": "NASA Science — Sycorax"
+  }
+}

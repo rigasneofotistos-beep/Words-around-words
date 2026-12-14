@@ -1,0 +1,70 @@
+# Worlds Around Worlds (Κόσμοι γύρω από κόσμους): project notes for Claude
+
+An interactive, bilingual (Greek/English) web app about the moons of the Solar System, for students
+aged 10–14 (teachers are a secondary audience). It is the first app in a series of astronomy learning apps
+for the owner's portfolio. The owner is a primary teacher and astronomy curriculum developer.
+The app is a separate static site; the portfolio links to it.
+
+## 📌 Open reminders (raise these with the owner at a suitable moment)
+- **Re-check the moon counts.** The owner wants to look at them again later. As of 2026-12-14, JPL's discovery table
+  (IAU-recognized satellites) gives Mars 2, Jupiter 115, Saturn 293, Uranus 29, Neptune 16, for a total of 460 with Pluto.
+  NASA Science "Moons: Facts" says 461 "as of October 2026" and gives no per-planet split. JPL's page still
+  says "last updated 2023-May-23" but cites MPECs from 2026. We show the JPL per-planet counts.
+  To refresh: `npm run data:fetch && npm run data:build`.
+- **Greek review.** The owner checks all Greek text by hand: moon and planet names in `src/i18n/el.json`
+  (e.g. Ουμβριήλ, Όμπερον, Πακ, Συκόραξ), terminology, and tone. Don't treat Greek text as final until they confirm it.
+- **Claim tags (observed / inferred / hypothesis).** The owner hasn't researched these yet. Before Phase 2
+  content goes in, propose each tag with its source and get approval. Contested examples: oceans on Callisto, Dione and Mimas,
+  and on Triton, Ariel and Miranda. The Mercury/Venus "why no moons" lines are tagged `hypothesis` for now.
+- **Usage.** Ask the owner before continuing once weekly usage reaches 50%.
+
+## How we work
+- Work in phases (see `docs/PHASES.md`). After each phase: stop, report what was built and how to run it, and wait for OK.
+- Check every page at a phone-sized viewport before reporting.
+- If a scientific fact is uncertain or contested, ask the owner instead of guessing.
+- Commit after each finished step. Push only when asked.
+
+## Tech
+Vite + React + TypeScript + Tailwind v4. Static, no backend, no accounts, **no tracking and no third-party requests**
+(the users are minors). Fonts are self-hosted with @fontsource. HashRouter, so the site runs on any static host.
+`vite.config.ts` uses `base: './'`.
+- `src/lib/storage.ts`: the ONLY place that touches localStorage. Every access is wrapped in try/catch. Keys are prefixed `waw:`.
+- `src/i18n/`: `el.json` and `en.json` hold ALL UI text and content text. Never hard-code text in components.
+  - `t(key, {count})` picks `key_one` / `key_other`.
+  - `tl(key)` picks `key.explorer` / `key.scientist`.
+- `src/components/data/FactValue.tsx` displays every number. It shows "Data unavailable" for `null`, the ± uncertainty in Scientist mode,
+  and "≈" for approximate values. Explorer mode uses friendly rounding; Scientist mode uses precision from σ.
+- `src/components/data/ClaimTag.tsx` shows the observed/inferred/hypothesis tag. The word is always shown, never colour alone.
+- 2D graphics only for now. Keep the orbit and scene rendering behind a component boundary so a Three.js view can be added later.
+- Accessibility: keyboard navigation, alt text on every image, contrast, and `prefers-reduced-motion` (a global rule in `index.css`).
+
+## Data rules (most important)
+1. **Never invent numbers.** All values come from fetched sources: JPL SSD tables, NASA Science, ESA.
+   Unknown → `null` → "Data unavailable". Never show 0 for an unknown value.
+   (Example: JPL lists Nereid's GM as `0.00000 ± 0.00000`, which means not determined. The pipeline stores `null`.)
+2. Pipeline:
+   - `npm run data:fetch` downloads the raw pages into `data-raw/` and records the retrieval date and sha256 in `data-raw/manifest.json`.
+   - `npm run data:build` parses `data-raw/` and writes `src/data/moons.json`, `planets.json` and `sources.json`. Never edit those three by hand.
+   - Each `Quantity` stores `value`, `unit`, `sigma` (1σ if the source gives it), `source {id,url,retrieved}`, and the source's own `ref` code.
+     It may also carry `derived` (computed by us, e.g. surface gravity = GM/R²), `approximate` and `note`.
+   - Config lives in `scripts/config/`:
+     - `moons.config.json`: the moon list.
+     - `sources.json`: the source registry.
+     - `manual-values.json`: hand-entered values, each with a source and a quote of what the page says. Keep this list minimal.
+3. Every content claim is tagged `observed` / `inferred` / `hypothesis`. Never say life has been found.
+4. Images (from Phase 2): real NASA Photojournal / NASA Image and Video Library / ESA images, stored in `public/images`.
+   Record the PIA/ID, mission, credit, and whether the image is true colour or enhanced/false colour. Follow NASA media guidelines and never imply endorsement.
+
+### Moon selection (decided 2026-12-14)
+- **Major:** every moon with a JPL mean radius of ≥ ~100 km, plus Phobos and Deimos.
+- **Notable:** Amalthea, Himalia, Janus (all from JPL), and Puck and Sycorax. Puck and Sycorax are NOT in the JPL physical table.
+  Their radius ≈ 75 km is half of NASA Science's "about 150 km" diameter. It is approximate and has no σ.
+  Sycorax's size assumes albedo 0.04. Both are flagged `approximate` in the data.
+- Larissa (96 ± 7 km) is included as major/borderline. Proteus and Larissa densities are very poorly constrained: σ ≈ value or larger.
+- To add a moon: add it to `scripts/config/moons.config.json`, add its names in both i18n files, then run `npm run data:build`.
+
+### Known data quirks
+- Puck has two rows in the JPL mean-elements table (URA182 epoch 2000, and URA184 epoch 2025). We pin URA182 to match the other Uranian moons.
+- Janus's discovery year is "1966, 1980" (first sighting, then confirmation). The data stores `year` as the first year and `yearText` as the full string.
+- Planet GM is taken from JPL's satellite page (planet GM table). It is available only for planets with moons; Mercury and Venus GM are `null`.
+- Mercury and Venus moon count = 0: JPL's IAU table lists no satellites for them. Earth = 1 (the JPL physical table).

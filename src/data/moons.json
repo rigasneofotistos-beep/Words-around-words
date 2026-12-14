@@ -1,0 +1,3420 @@
+[
+  {
+    "id": "moon",
+    "planet": "earth",
+    "jplName": "Moon",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 1737.4,
+        "unit": "km",
+        "sigma": 0.1,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 4902.8,
+        "unit": "km^3/s^2",
+        "sigma": 0.001,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "DE440"
+      },
+      "density": {
+        "value": 3.344,
+        "unit": "g/cm^3",
+        "sigma": 0.001,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 1.6242188374693094,
+        "unit": "m/s^2",
+        "sigma": 0.00018697149614721112,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 384400,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "DE405/LE405"
+      },
+      "eccentricity": {
+        "value": 0.0554,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "DE405/LE405"
+      },
+      "inclination": {
+        "value": 5.16,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "DE405/LE405",
+        "note": "Relative to the ecliptic plane."
+      },
+      "period": {
+        "value": 27.322,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "DE405/LE405",
+        "note": "Sidereal period."
+      },
+      "frame": "ecliptic",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": null,
+      "yearText": null,
+      "discoverer": null,
+      "knownSinceAntiquity": true,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "phobos",
+    "planet": "mars",
+    "jplName": "Phobos",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 11.08,
+        "unit": "km",
+        "sigma": 0.04,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 0.0007087,
+        "unit": "km^3/s^2",
+        "sigma": 6e-7,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "MAR097"
+      },
+      "density": {
+        "value": 1.872,
+        "unit": "g/cm^3",
+        "sigma": 0.076,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.0057727521536837445,
+        "unit": "m/s^2",
+        "sigma": 0.00004196607951250916,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 9375,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "MAR099"
+      },
+      "eccentricity": {
+        "value": 0.015,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "MAR099"
+      },
+      "inclination": {
+        "value": 1.1,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "MAR099",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 0.3187,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "MAR099",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1877,
+      "yearText": "1877",
+      "discoverer": "A. Hall",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "deimos",
+    "planet": "mars",
+    "jplName": "Deimos",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 6.2,
+        "unit": "km",
+        "sigma": 0.24,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 0.0000962,
+        "unit": "km^3/s^2",
+        "sigma": 0.0000028,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "MAR097"
+      },
+      "density": {
+        "value": 1.471,
+        "unit": "g/cm^3",
+        "sigma": 0.166,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.0025026014568158166,
+        "unit": "m/s^2",
+        "sigma": 0.0002069897630684511,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 23457,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "MAR099"
+      },
+      "eccentricity": {
+        "value": 0,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "MAR099"
+      },
+      "inclination": {
+        "value": 1.8,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "MAR099",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 1.2625,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "MAR099",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1877,
+      "yearText": "1877",
+      "discoverer": "A. Hall",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "io",
+    "planet": "jupiter",
+    "jplName": "Io",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 1821.49,
+        "unit": "km",
+        "sigma": 0.5,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 5959.91547,
+        "unit": "km^3/s^2",
+        "sigma": 0.00135,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "density": {
+        "value": 3.5276,
+        "unit": "g/cm^3",
+        "sigma": 0.0029,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 1.7963316319662515,
+        "unit": "m/s^2",
+        "sigma": 0.0009861881124039707,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 421800,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "eccentricity": {
+        "value": 0.004,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "inclination": {
+        "value": 0,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 1.762732,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1610,
+      "yearText": "1610",
+      "discoverer": "Galileo",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "europa",
+    "planet": "jupiter",
+    "jplName": "Europa",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 1560.8,
+        "unit": "km",
+        "sigma": 0.3,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 3202.7121,
+        "unit": "km^3/s^2",
+        "sigma": 0.00181,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "density": {
+        "value": 3.013,
+        "unit": "g/cm^3",
+        "sigma": 0.0017,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 1.3146900855296122,
+        "unit": "m/s^2",
+        "sigma": 0.0005053914042451875,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 671100,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "eccentricity": {
+        "value": 0.009,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "inclination": {
+        "value": 0.5,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 3.525463,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1610,
+      "yearText": "1610",
+      "discoverer": "Galileo",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "ganymede",
+    "planet": "jupiter",
+    "jplName": "Ganymede",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 2631.2,
+        "unit": "km",
+        "sigma": 1.7,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 9887.83275,
+        "unit": "km^3/s^2",
+        "sigma": 0.00247,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "density": {
+        "value": 1.9416,
+        "unit": "g/cm^3",
+        "sigma": 0.0038,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 1.4282143452159697,
+        "unit": "m/s^2",
+        "sigma": 0.0018455187231951901,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 1070400,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "eccentricity": {
+        "value": 0.001,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "inclination": {
+        "value": 0.2,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 7.155588,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1610,
+      "yearText": "1610",
+      "discoverer": "Galileo",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "callisto",
+    "planet": "jupiter",
+    "jplName": "Callisto",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 2410.3,
+        "unit": "km",
+        "sigma": 1.5,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 7179.2834,
+        "unit": "km^3/s^2",
+        "sigma": 0.00324,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "density": {
+        "value": 1.834,
+        "unit": "g/cm^3",
+        "sigma": 0.0034,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 1.2357735507697813,
+        "unit": "m/s^2",
+        "sigma": 0.0015381159590136242,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 1882700,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "eccentricity": {
+        "value": 0.007,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "inclination": {
+        "value": 0.3,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 16.69044,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1610,
+      "yearText": "1610",
+      "discoverer": "Galileo",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "amalthea",
+    "planet": "jupiter",
+    "jplName": "Amalthea",
+    "group": "notable",
+    "physical": {
+      "meanRadius": {
+        "value": 83.5,
+        "unit": "km",
+        "sigma": 3,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 0.16456,
+        "unit": "km^3/s^2",
+        "sigma": 0.00867,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "density": {
+        "value": 1.0111,
+        "unit": "g/cm^3",
+        "sigma": 0.1213,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.023602137043278716,
+        "unit": "m/s^2",
+        "sigma": 0.0021029935103014665,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 181400,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "eccentricity": {
+        "value": 0.003,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365"
+      },
+      "inclination": {
+        "value": 0.4,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 0.499918,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP365",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1892,
+      "yearText": "1892",
+      "discoverer": "E.E. Barnard",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "himalia",
+    "planet": "jupiter",
+    "jplName": "Himalia",
+    "group": "notable",
+    "physical": {
+      "meanRadius": {
+        "value": 85,
+        "unit": "km",
+        "sigma": 10,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 0.15155,
+        "unit": "km^3/s^2",
+        "sigma": 0.05763,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP344"
+      },
+      "density": {
+        "value": 0.8827,
+        "unit": "g/cm^3",
+        "sigma": 0.458,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.0209757785467128,
+        "unit": "m/s^2",
+        "sigma": 0.009379926400256436,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 11439000,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP347"
+      },
+      "eccentricity": {
+        "value": 0.16,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP347"
+      },
+      "inclination": {
+        "value": 28.4,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP347",
+        "note": "Relative to the ecliptic plane."
+      },
+      "period": {
+        "value": 249.909,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "JUP347",
+        "note": "Sidereal period."
+      },
+      "frame": "ecliptic",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1904,
+      "yearText": "1904",
+      "discoverer": "C.D. Perrine",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "mimas",
+    "planet": "saturn",
+    "jplName": "Mimas",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 198.2,
+        "unit": "km",
+        "sigma": 0.4,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 2.50349,
+        "unit": "km^3/s^2",
+        "sigma": 0.00014,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "density": {
+        "value": 1.1501,
+        "unit": "g/cm^3",
+        "sigma": 0.007,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.06372921378175528,
+        "unit": "m/s^2",
+        "sigma": 0.00025725662946392416,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 186000,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "eccentricity": {
+        "value": 0.02,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "inclination": {
+        "value": 1.6,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 0.942422,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1789,
+      "yearText": "1789",
+      "discoverer": "W. Herschel",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "enceladus",
+    "planet": "saturn",
+    "jplName": "Enceladus",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 252.1,
+        "unit": "km",
+        "sigma": 0.2,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 7.21037,
+        "unit": "km^3/s^2",
+        "sigma": 0.00009,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "density": {
+        "value": 1.6097,
+        "unit": "g/cm^3",
+        "sigma": 0.0038,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.11345192253377855,
+        "unit": "m/s^2",
+        "sigma": 0.00018001655382510407,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 238400,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "eccentricity": {
+        "value": 0.005,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "inclination": {
+        "value": 0,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 1.370218,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1789,
+      "yearText": "1789",
+      "discoverer": "W. Herschel",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "tethys",
+    "planet": "saturn",
+    "jplName": "Tethys",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 531.1,
+        "unit": "km",
+        "sigma": 0.6,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 41.21353,
+        "unit": "km^3/s^2",
+        "sigma": 0.00031,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "density": {
+        "value": 0.984,
+        "unit": "g/cm^3",
+        "sigma": 0.0033,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.14611244603724052,
+        "unit": "m/s^2",
+        "sigma": 0.0003301372751045936,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 295000,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "eccentricity": {
+        "value": 0.001,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "inclination": {
+        "value": 1.1,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 1.887802,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1684,
+      "yearText": "1684",
+      "discoverer": "G.D. Cassini",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "dione",
+    "planet": "saturn",
+    "jplName": "Dione",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 561.4,
+        "unit": "km",
+        "sigma": 0.4,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 73.11607,
+        "unit": "km^3/s^2",
+        "sigma": 0.00005,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "density": {
+        "value": 1.4781,
+        "unit": "g/cm^3",
+        "sigma": 0.0032,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.23198933680100733,
+        "unit": "m/s^2",
+        "sigma": 0.0003305869091751616,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 377700,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "eccentricity": {
+        "value": 0.002,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "inclination": {
+        "value": 0,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 2.736916,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1684,
+      "yearText": "1684",
+      "discoverer": "G.D. Cassini",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "rhea",
+    "planet": "saturn",
+    "jplName": "Rhea",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 763.5,
+        "unit": "km",
+        "sigma": 0.6,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 153.94175,
+        "unit": "km^3/s^2",
+        "sigma": 0.00041,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "density": {
+        "value": 1.2372,
+        "unit": "g/cm^3",
+        "sigma": 0.0029,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.2640817179011798,
+        "unit": "m/s^2",
+        "sigma": 0.00041506027042462895,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 527200,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "eccentricity": {
+        "value": 0.001,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "inclination": {
+        "value": 0.3,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 4.517503,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1672,
+      "yearText": "1672",
+      "discoverer": "G.D. Cassini",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "titan",
+    "planet": "saturn",
+    "jplName": "Titan",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 2574.76,
+        "unit": "km",
+        "sigma": 0.02,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 8978.1371,
+        "unit": "km^3/s^2",
+        "sigma": 0.00025,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "density": {
+        "value": 1.8814,
+        "unit": "g/cm^3",
+        "sigma": 0.0001,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 1.3542932873591675,
+        "unit": "m/s^2",
+        "sigma": 0.00002103956039057422,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 1221900,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "eccentricity": {
+        "value": 0.029,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "inclination": {
+        "value": 0.3,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 15.945448,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1655,
+      "yearText": "1655",
+      "discoverer": "C. Huygens",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "hyperion",
+    "planet": "saturn",
+    "jplName": "Hyperion",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 135,
+        "unit": "km",
+        "sigma": 4,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 0.37049,
+        "unit": "km^3/s^2",
+        "sigma": 0.00005,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "density": {
+        "value": 0.5386,
+        "unit": "g/cm^3",
+        "sigma": 0.0479,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.02032866941015089,
+        "unit": "m/s^2",
+        "sigma": 0.001204665014958805,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 1481500,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "eccentricity": {
+        "value": 0.105,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "inclination": {
+        "value": 0.6,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 21.276658,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1848,
+      "yearText": "1848",
+      "discoverer": "W.C Bond, G.P. Bond, W. Lassell",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "iapetus",
+    "planet": "saturn",
+    "jplName": "Iapetus",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 734.3,
+        "unit": "km",
+        "sigma": 2.8,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 120.51511,
+        "unit": "km^3/s^2",
+        "sigma": 0.00242,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "density": {
+        "value": 1.0887,
+        "unit": "g/cm^3",
+        "sigma": 0.0125,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.22350870644577084,
+        "unit": "m/s^2",
+        "sigma": 0.0017045527644076596,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 3561700,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "eccentricity": {
+        "value": 0.028,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "inclination": {
+        "value": 7.6,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 79.331002,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1671,
+      "yearText": "1671",
+      "discoverer": "G.D. Cassini",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "phoebe",
+    "planet": "saturn",
+    "jplName": "Phoebe",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 106.5,
+        "unit": "km",
+        "sigma": 0.7,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 0.55479,
+        "unit": "km^3/s^2",
+        "sigma": 0.00108,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "density": {
+        "value": 1.6428,
+        "unit": "g/cm^3",
+        "sigma": 0.0326,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.04891357534880646,
+        "unit": "m/s^2",
+        "sigma": 0.0006500074809317883,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 12929400,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "eccentricity": {
+        "value": 0.164,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441"
+      },
+      "inclination": {
+        "value": 175.2,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 550.30391,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT441",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1898,
+      "yearText": "1898",
+      "discoverer": "W.H. Pickering",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "janus",
+    "planet": "saturn",
+    "jplName": "Janus",
+    "group": "notable",
+    "physical": {
+      "meanRadius": {
+        "value": 89.2,
+        "unit": "km",
+        "sigma": 0.8,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 0.12662,
+        "unit": "km^3/s^2",
+        "sigma": 0.00007,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT415"
+      },
+      "density": {
+        "value": 0.6381,
+        "unit": "g/cm^3",
+        "sigma": 0.0172,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.015913752538760078,
+        "unit": "m/s^2",
+        "sigma": 0.0002855840186402801,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 151500,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT415"
+      },
+      "eccentricity": {
+        "value": 0.007,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT415"
+      },
+      "inclination": {
+        "value": 0.2,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT415",
+        "note": "Relative to the Laplace plane."
+      },
+      "period": {
+        "value": 0.697353,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "SAT415",
+        "note": "Sidereal period."
+      },
+      "frame": "Laplace",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1966,
+      "yearText": "1966, 1980",
+      "discoverer": "A. Dollfus (1966), D. Pascu (1980)",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "miranda",
+    "planet": "uranus",
+    "jplName": "Miranda",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 235.8,
+        "unit": "km",
+        "sigma": 0.7,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 4.3,
+        "unit": "km^3/s^2",
+        "sigma": 0.2,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA111"
+      },
+      "density": {
+        "value": 1.178,
+        "unit": "g/cm^3",
+        "sigma": 0.053,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.07733584836706255,
+        "unit": "m/s^2",
+        "sigma": 0.003626203866656633,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 129846,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182"
+      },
+      "eccentricity": {
+        "value": 0.001,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182"
+      },
+      "inclination": {
+        "value": 4.4,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182",
+        "note": "Relative to the equatorial plane."
+      },
+      "period": {
+        "value": 1.413479,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182",
+        "note": "Sidereal period."
+      },
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1948,
+      "yearText": "1948",
+      "discoverer": "G. Kuiper",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "ariel",
+    "planet": "uranus",
+    "jplName": "Ariel",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 578.9,
+        "unit": "km",
+        "sigma": 0.6,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 83.5,
+        "unit": "km^3/s^2",
+        "sigma": 1.4,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA111"
+      },
+      "density": {
+        "value": 1.539,
+        "unit": "g/cm^3",
+        "sigma": 0.026,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.24916060477813654,
+        "unit": "m/s^2",
+        "sigma": 0.004209349368358727,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 190929,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182"
+      },
+      "eccentricity": {
+        "value": 0.001,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182"
+      },
+      "inclination": {
+        "value": 0,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182",
+        "note": "Relative to the equatorial plane."
+      },
+      "period": {
+        "value": 2.520379,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182",
+        "note": "Sidereal period."
+      },
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1851,
+      "yearText": "1851",
+      "discoverer": "W. Lassell",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "umbriel",
+    "planet": "uranus",
+    "jplName": "Umbriel",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 584.7,
+        "unit": "km",
+        "sigma": 2.8,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 85.1,
+        "unit": "km^3/s^2",
+        "sigma": 1.9,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA111"
+      },
+      "density": {
+        "value": 1.523,
+        "unit": "g/cm^3",
+        "sigma": 0.041,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.24892205197533393,
+        "unit": "m/s^2",
+        "sigma": 0.006047371941421223,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 265986,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182"
+      },
+      "eccentricity": {
+        "value": 0.004,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182"
+      },
+      "inclination": {
+        "value": 0.1,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182",
+        "note": "Relative to the equatorial plane."
+      },
+      "period": {
+        "value": 4.144177,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182",
+        "note": "Sidereal period."
+      },
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1851,
+      "yearText": "1851",
+      "discoverer": "W. Lassell",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "titania",
+    "planet": "uranus",
+    "jplName": "Titania",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 788.9,
+        "unit": "km",
+        "sigma": 1.8,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 226.9,
+        "unit": "km^3/s^2",
+        "sigma": 4.1,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA111"
+      },
+      "density": {
+        "value": 1.653,
+        "unit": "g/cm^3",
+        "sigma": 0.032,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.36457810544424696,
+        "unit": "m/s^2",
+        "sigma": 0.0067946202820061054,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 436298,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182"
+      },
+      "eccentricity": {
+        "value": 0.002,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182"
+      },
+      "inclination": {
+        "value": 0.1,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182",
+        "note": "Relative to the equatorial plane."
+      },
+      "period": {
+        "value": 8.705869,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182",
+        "note": "Sidereal period."
+      },
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1787,
+      "yearText": "1787",
+      "discoverer": "W. Herschel",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "oberon",
+    "planet": "uranus",
+    "jplName": "Oberon",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 761.4,
+        "unit": "km",
+        "sigma": 2.6,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 205.3,
+        "unit": "km^3/s^2",
+        "sigma": 5.8,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA111"
+      },
+      "density": {
+        "value": 1.664,
+        "unit": "g/cm^3",
+        "sigma": 0.05,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.35413039546895253,
+        "unit": "m/s^2",
+        "sigma": 0.010292838716661624,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 583511,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182"
+      },
+      "eccentricity": {
+        "value": 0.002,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182"
+      },
+      "inclination": {
+        "value": 0.1,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182",
+        "note": "Relative to the equatorial plane."
+      },
+      "period": {
+        "value": 13.463237,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182",
+        "note": "Sidereal period."
+      },
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1787,
+      "yearText": "1787",
+      "discoverer": "W. Herschel",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "puck",
+    "planet": "uranus",
+    "jplName": "Puck",
+    "group": "notable",
+    "physical": {
+      "meanRadius": {
+        "value": 75,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "nasa-puck",
+          "url": "https://science.nasa.gov/uranus/moons/puck/",
+          "retrieved": "2026-12-14"
+        },
+        "approximate": true,
+        "note": "Mean radius taken as half of NASA's approximate diameter. No uncertainty given."
+      },
+      "gm": {
+        "value": null,
+        "unit": "km^3/s^2",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        }
+      },
+      "density": {
+        "value": null,
+        "unit": "g/cm^3",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        }
+      },
+      "surfaceGravity": {
+        "value": null,
+        "unit": "m/s^2",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 86004,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182"
+      },
+      "eccentricity": {
+        "value": 0,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182"
+      },
+      "inclination": {
+        "value": 0.3,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182",
+        "note": "Relative to the equatorial plane."
+      },
+      "period": {
+        "value": 0.761833,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA182",
+        "note": "Sidereal period."
+      },
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1985,
+      "yearText": "1985",
+      "discoverer": "Voyager Science Team",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "sycorax",
+    "planet": "uranus",
+    "jplName": "Sycorax",
+    "group": "notable",
+    "physical": {
+      "meanRadius": {
+        "value": 75,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "nasa-sycorax",
+          "url": "https://science.nasa.gov/uranus/moons/sycorax/",
+          "retrieved": "2026-12-14"
+        },
+        "approximate": true,
+        "note": "Estimate from brightness, assuming albedo 0.04. Mean radius taken as half the diameter. No uncertainty given."
+      },
+      "gm": {
+        "value": null,
+        "unit": "km^3/s^2",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        }
+      },
+      "density": {
+        "value": null,
+        "unit": "g/cm^3",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        }
+      },
+      "surfaceGravity": {
+        "value": null,
+        "unit": "m/s^2",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 12193200,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA117"
+      },
+      "eccentricity": {
+        "value": 0.52,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA117"
+      },
+      "inclination": {
+        "value": 157,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA117",
+        "note": "Relative to the ecliptic plane."
+      },
+      "period": {
+        "value": 1286,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "URA117",
+        "note": "Sidereal period."
+      },
+      "frame": "ecliptic",
+      "epoch": "2020-01-01.0"
+    },
+    "discovery": {
+      "year": 1997,
+      "yearText": "1997",
+      "discoverer": "P.D. Nicholson, B.J. Gladman, J.A. Burns, J.J. Kavelaars",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "triton",
+    "planet": "neptune",
+    "jplName": "Triton",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 1352.6,
+        "unit": "km",
+        "sigma": 2.4,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 1428.49546,
+        "unit": "km^3/s^2",
+        "sigma": 0.61603,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP097"
+      },
+      "density": {
+        "value": 2.0649,
+        "unit": "g/cm^3",
+        "sigma": 0.011,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.7808005278917047,
+        "unit": "m/s^2",
+        "sigma": 0.002791227229862127,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 354800,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP098"
+      },
+      "eccentricity": {
+        "value": 0,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP098"
+      },
+      "inclination": {
+        "value": 157.3,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP098",
+        "note": "Relative to the equatorial plane."
+      },
+      "period": {
+        "value": 5.8792,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP098",
+        "note": "Sidereal period."
+      },
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1846,
+      "yearText": "1846",
+      "discoverer": "W. Lassell",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "proteus",
+    "planet": "neptune",
+    "jplName": "Proteus",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 208,
+        "unit": "km",
+        "sigma": 8,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 2.58342,
+        "unit": "km^3/s^2",
+        "sigma": 2.4207,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP097"
+      },
+      "density": {
+        "value": 1.0269,
+        "unit": "g/cm^3",
+        "sigma": 0.9695,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.059712925295857984,
+        "unit": "m/s^2",
+        "sigma": 0.056140054975395745,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 117700,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP098"
+      },
+      "eccentricity": {
+        "value": 0.001,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP098"
+      },
+      "inclination": {
+        "value": 0.6,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP098",
+        "note": "Relative to the equatorial plane."
+      },
+      "period": {
+        "value": 1.1229,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP098",
+        "note": "Sidereal period."
+      },
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1989,
+      "yearText": "1989",
+      "discoverer": "Voyager Science Team",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "nereid",
+    "planet": "neptune",
+    "jplName": "Nereid",
+    "group": "major",
+    "physical": {
+      "meanRadius": {
+        "value": 170,
+        "unit": "km",
+        "sigma": 25,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": null,
+        "unit": "km^3/s^2",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP101",
+        "note": "JPL lists 0.00000 ± 0.00000, i.e. GM not determined. Stored as unknown."
+      },
+      "density": {
+        "value": null,
+        "unit": "g/cm^3",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        }
+      },
+      "surfaceGravity": {
+        "value": null,
+        "unit": "m/s^2",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 5513900,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP105"
+      },
+      "eccentricity": {
+        "value": 0.751,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP105"
+      },
+      "inclination": {
+        "value": 5.1,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP105",
+        "note": "Relative to the ecliptic plane."
+      },
+      "period": {
+        "value": 360.133039,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP105",
+        "note": "Sidereal period."
+      },
+      "frame": "ecliptic",
+      "epoch": "2020-01-01.0"
+    },
+    "discovery": {
+      "year": 1949,
+      "yearText": "1949",
+      "discoverer": "G.P. Kuiper",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  {
+    "id": "larissa",
+    "planet": "neptune",
+    "jplName": "Larissa",
+    "group": "notable",
+    "physical": {
+      "meanRadius": {
+        "value": 96,
+        "unit": "km",
+        "sigma": 7,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "Archinal et al. 2018 (IAU WGCCRE)"
+      },
+      "gm": {
+        "value": 0.25484,
+        "unit": "km^3/s^2",
+        "sigma": 3.1223,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP097"
+      },
+      "density": {
+        "value": 1.0303,
+        "unit": "g/cm^3",
+        "sigma": 12.626,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "note": "JPL derives density from GM and mean radius."
+      },
+      "surfaceGravity": {
+        "value": 0.027651909722222222,
+        "unit": "m/s^2",
+        "sigma": 0.3388152312620201,
+        "source": {
+          "id": "jpl-sat-phys",
+          "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "retrieved": "2026-12-14"
+        },
+        "derived": true,
+        "note": "g = GM / R² (mean radius), computed from the JPL values; uncertainty propagated."
+      }
+    },
+    "orbit": {
+      "semiMajorAxis": {
+        "value": 73600,
+        "unit": "km",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP098"
+      },
+      "eccentricity": {
+        "value": 0.001,
+        "unit": "",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP098"
+      },
+      "inclination": {
+        "value": 0.2,
+        "unit": "deg",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP098",
+        "note": "Relative to the equatorial plane."
+      },
+      "period": {
+        "value": 0.5549,
+        "unit": "d",
+        "sigma": null,
+        "source": {
+          "id": "jpl-sat-elem",
+          "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+          "retrieved": "2026-12-14"
+        },
+        "ref": "NEP098",
+        "note": "Sidereal period."
+      },
+      "frame": "equatorial",
+      "epoch": "2000-01-01.5"
+    },
+    "discovery": {
+      "year": 1989,
+      "yearText": "1989",
+      "discoverer": "Voyager Science Team",
+      "knownSinceAntiquity": false,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      }
+    }
+  }
+]

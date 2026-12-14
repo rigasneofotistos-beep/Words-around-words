@@ -1,0 +1,54 @@
+import { NavLink, Outlet, Link, useLocation } from 'react-router-dom';
+import { useEffect, useRef } from 'react';
+import { useI18n } from '../../i18n/I18nProvider';
+import { LangToggle, LevelToggle } from './Toggles';
+
+export function AppShell() {
+  const { t } = useI18n();
+  const { pathname } = useLocation();
+  const mainRef = useRef<HTMLElement>(null);
+
+  // On route change: scroll to top and move focus to <main> for screen readers.
+  useEffect(() => {
+    window.scrollTo(0, 0);
+    mainRef.current?.focus({ preventScroll: true });
+  }, [pathname]);
+
+  const navClass = ({ isActive }: { isActive: boolean }) =>
+    `rounded-md px-2 py-1.5 text-sm ${isActive ? 'text-ink bg-space-700' : 'text-ink-muted hover:text-ink'}`;
+
+  return (
+    <div className="flex min-h-dvh flex-col">
+      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-amber focus:px-3 focus:py-2 focus:text-space-950">
+        {t('nav.skip')}
+      </a>
+      <header className="border-b border-space-700 bg-space-950/90 backdrop-blur sm:sticky sm:top-0 sm:z-40">
+        <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3">
+          <Link to="/" className="mr-auto flex items-center gap-2 font-semibold tracking-tight">
+            <img src="./favicon.svg" alt="" width={28} height={28} />
+            <span>{t('app.name')}</span>
+          </Link>
+          <nav aria-label={t('nav.menu')} className="flex gap-1">
+            <NavLink to="/" end className={navClass}>{t('nav.home')}</NavLink>
+            <NavLink to="/sources" className={navClass}>{t('nav.sources')}</NavLink>
+          </nav>
+          <div className="flex gap-2">
+            <LevelToggle />
+            <LangToggle />
+          </div>
+        </div>
+      </header>
+
+      <main id="main" ref={mainRef} tabIndex={-1} className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 outline-none sm:py-10">
+        <Outlet />
+      </main>
+
+      <footer className="border-t border-space-700 text-xs text-ink-muted">
+        <div className="mx-auto max-w-5xl space-y-1 px-4 py-5">
+          <p>{t('footer.independent')}</p>
+          <p>{t('footer.privacy')}</p>
+        </div>
+      </footer>
+    </div>
+  );
+}

@@ -1,0 +1,143 @@
+{
+  "app": {
+    "name": "Worlds Around Worlds",
+    "tagline": "Explore the moons of the Solar System"
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "home": "Planets",
+    "sources": "Sources & Credits",
+    "menu": "Main menu"
+  },
+  "settings": {
+    "language": "Language",
+    "level": "Reading level",
+    "explorer": "Explorer",
+    "scientist": "Scientist"
+  },
+  "home": {
+    "title": "Pick a planet",
+    "intro": {
+      "explorer": "Every planet except Mercury and Venus has moons. Some moons are bigger than the planet Mercury. Some may hide oceans under their ice. Pick a planet to meet its moons.",
+      "scientist": "Six of the eight planets have natural satellites. Choose a planet to explore its larger moons and a few notable small ones, with values taken from NASA/JPL data tables."
+    },
+    "notToScale": "Planet sizes and colours on this page are illustrative, not to scale.",
+    "planetList": "The eight planets, in order from the Sun"
+  },
+  "planets": {
+    "mercury": "Mercury",
+    "venus": "Venus",
+    "earth": "Earth",
+    "mars": "Mars",
+    "jupiter": "Jupiter",
+    "saturn": "Saturn",
+    "uranus": "Uranus",
+    "neptune": "Neptune"
+  },
+  "planet": {
+    "knownMoons_one": "{count} known moon",
+    "knownMoons_other": "{count} known moons",
+    "noMoons": "No moons",
+    "asOf": "as of {date}",
+    "why": "Why?",
+    "noMoonsWhy": {
+      "mercury": "Mercury is very close to the Sun. Scientists think the Sun's strong pull makes it very hard for a small planet there to keep a moon.",
+      "venus": "Venus has never had a moon that we know of. Scientists have ideas about why (for example, the Sun's strong pull this close in), but they are not sure."
+    },
+    "countSource": "Source: JPL list of satellites recognised by the International Astronomical Union (IAU), retrieved {date}. New moons are discovered often, so this number keeps growing.",
+    "moonsHere": "Moons in this app",
+    "selection": "This app shows {shown} of them: every moon with a radius of about 100 km or more, plus a few interesting smaller ones.",
+    "selectionAll": "This app shows all of them.",
+    "orbitSoon": "Orbit view: coming soon.",
+    "back": "All planets",
+    "open": "Open {name}"
+  },
+  "moon": {
+    "facts": "Key facts",
+    "profileSoon": "The full profile (images, size comparison, and more) is coming soon.",
+    "of": "moon of {planet}",
+    "backTo": "Back to {planet}"
+  },
+  "fact": {
+    "meanRadius": "Mean radius",
+    "diameter": "Diameter",
+    "density": "Density",
+    "surfaceGravity": "Surface gravity",
+    "period": "Orbital period",
+    "distance": "Distance from planet",
+    "discovered": "Discovered",
+    "unavailable": "Data unavailable",
+    "approx": "approx.",
+    "derived": "calculated from other values",
+    "uncertainty": "uncertainty ±{sigma}",
+    "source": "Source",
+    "knownSinceAntiquity": "Known since ancient times"
+  },
+  "units": {
+    "km": "km",
+    "d": "days",
+    "g/cm^3": "g/cm³",
+    "m/s^2": "m/s²"
+  },
+  "sources": {
+    "title": "Sources & Credits",
+    "intro": "Every number in this app comes from one of the sources below. Each value stores its own source link and the date we retrieved it. Where a value is not known, the app says \"Data unavailable\" instead of guessing.",
+    "retrieved": "retrieved {date}",
+    "manual": "entered by hand",
+    "countsTitle": "How many moons?",
+    "countsNote": "JPL's table lists {jpl} planetary satellites recognised by the IAU. NASA Science states {nasa} (as of {asOf}). We show JPL's count for each planet.",
+    "disclaimer": "Worlds Around Worlds is an independent educational project. It uses public data and images from NASA, JPL and ESA, but is not endorsed by NASA, JPL or ESA."
+  },
+  "footer": {
+    "independent": "Independent educational project. Not endorsed by NASA, JPL or ESA.",
+    "privacy": "No accounts, no tracking. Progress is saved only on this device."
+  },
+  "notFound": {
+    "title": "Lost in space",
+    "text": "We couldn't find that page.",
+    "home": "Back to the planets"
+  },
+  "moons": {
+    "moon": "Moon",
+    "phobos": "Phobos",
+    "deimos": "Deimos",
+    "io": "Io",
+    "europa": "Europa",
+    "ganymede": "Ganymede",
+    "callisto": "Callisto",
+    "amalthea": "Amalthea",
+    "himalia": "Himalia",
+    "mimas": "Mimas",
+    "enceladus": "Enceladus",
+    "tethys": "Tethys",
+    "dione": "Dione",
+    "rhea": "Rhea",
+    "titan": "Titan",
+    "hyperion": "Hyperion",
+    "iapetus": "Iapetus",
+    "phoebe": "Phoebe",
+    "janus": "Janus",
+    "miranda": "Miranda",
+    "ariel": "Ariel",
+    "umbriel": "Umbriel",
+    "titania": "Titania",
+    "oberon": "Oberon",
+    "puck": "Puck",
+    "sycorax": "Sycorax",
+    "triton": "Triton",
+    "proteus": "Proteus",
+    "nereid": "Nereid",
+    "larissa": "Larissa"
+  },
+  "claims": {
+    "observed": "Observed",
+    "inferred": "Inferred",
+    "hypothesis": "Hypothesis",
+    "legend": {
+      "observed": "measured or seen directly",
+      "inferred": "strong evidence, not seen directly",
+      "hypothesis": "an idea scientists are still testing"
+    },
+    "title": "Observed, inferred or hypothesis?"
+  }
+}

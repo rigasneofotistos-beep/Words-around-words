@@ -1,0 +1,560 @@
+[
+  {
+    "id": "mercury",
+    "order": 1,
+    "meanRadius": {
+      "value": 2439.4,
+      "unit": "km",
+      "sigma": 0.1,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " D "
+    },
+    "mass": {
+      "value": 0.330103,
+      "unit": "10^24 kg",
+      "sigma": 0.000021,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " F "
+    },
+    "gm": {
+      "value": null,
+      "unit": "km^3/s^2",
+      "sigma": null,
+      "source": {
+        "id": "jpl-sat-phys",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+        "retrieved": "2026-12-14"
+      }
+    },
+    "rotationPeriod": {
+      "value": 58.6462,
+      "unit": "d",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " C "
+    },
+    "orbitalPeriod": {
+      "value": 0.2408467,
+      "unit": "yr",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " B "
+    },
+    "moonCount": {
+      "value": 0,
+      "asOf": "2026-12-14",
+      "sourceLastUpdated": null,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      },
+      "note": "No satellites listed for Mercury in the IAU-recognized table."
+    }
+  },
+  {
+    "id": "venus",
+    "order": 2,
+    "meanRadius": {
+      "value": 6051.8,
+      "unit": "km",
+      "sigma": 1,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " D "
+    },
+    "mass": {
+      "value": 4.86731,
+      "unit": "10^24 kg",
+      "sigma": 0.00023,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " G "
+    },
+    "gm": {
+      "value": null,
+      "unit": "km^3/s^2",
+      "sigma": null,
+      "source": {
+        "id": "jpl-sat-phys",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+        "retrieved": "2026-12-14"
+      }
+    },
+    "rotationPeriod": {
+      "value": -243.018,
+      "unit": "d",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " C "
+    },
+    "orbitalPeriod": {
+      "value": 0.61519726,
+      "unit": "yr",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " B "
+    },
+    "moonCount": {
+      "value": 0,
+      "asOf": "2026-12-14",
+      "sourceLastUpdated": null,
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      },
+      "note": "No satellites listed for Venus in the IAU-recognized table."
+    }
+  },
+  {
+    "id": "earth",
+    "order": 3,
+    "meanRadius": {
+      "value": 6371.0084,
+      "unit": "km",
+      "sigma": 0.0001,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " D "
+    },
+    "mass": {
+      "value": 5.97217,
+      "unit": "10^24 kg",
+      "sigma": 0.00028,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " H "
+    },
+    "gm": {
+      "value": 398600.436,
+      "unit": "km^3/s^2",
+      "sigma": 0.001,
+      "source": {
+        "id": "jpl-sat-phys",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+        "retrieved": "2026-12-14"
+      },
+      "ref": "DE440"
+    },
+    "rotationPeriod": {
+      "value": 0.99726968,
+      "unit": "d",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " B "
+    },
+    "orbitalPeriod": {
+      "value": 1.0000174,
+      "unit": "yr",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " B "
+    },
+    "moonCount": {
+      "value": 1,
+      "asOf": "2026-12-14",
+      "sourceLastUpdated": null,
+      "source": {
+        "id": "jpl-sat-phys",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+        "retrieved": "2026-12-14"
+      },
+      "note": "The JPL discovery table excludes Earth; the physical-parameters table lists one satellite (the Moon)."
+    }
+  },
+  {
+    "id": "mars",
+    "order": 4,
+    "meanRadius": {
+      "value": 3389.5,
+      "unit": "km",
+      "sigma": 0.2,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " D "
+    },
+    "mass": {
+      "value": 0.641691,
+      "unit": "10^24 kg",
+      "sigma": 0.00003,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " I "
+    },
+    "gm": {
+      "value": 42828.37362,
+      "unit": "km^3/s^2",
+      "sigma": 0.0008,
+      "source": {
+        "id": "jpl-sat-phys",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+        "retrieved": "2026-12-14"
+      },
+      "ref": "MAR097"
+    },
+    "rotationPeriod": {
+      "value": 1.02595676,
+      "unit": "d",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " C "
+    },
+    "orbitalPeriod": {
+      "value": 1.8808476,
+      "unit": "yr",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " B "
+    },
+    "moonCount": {
+      "value": 2,
+      "asOf": "2026-12-14",
+      "sourceLastUpdated": "2023-May-23",
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      },
+      "note": "IAU-recognized satellites; 2 named, 0 with provisional designation only."
+    }
+  },
+  {
+    "id": "jupiter",
+    "order": 5,
+    "meanRadius": {
+      "value": 69911,
+      "unit": "km",
+      "sigma": 6,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " D "
+    },
+    "mass": {
+      "value": 1898.125,
+      "unit": "10^24 kg",
+      "sigma": 0.088,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " J "
+    },
+    "gm": {
+      "value": 126686531.9,
+      "unit": "km^3/s^2",
+      "sigma": 0.42,
+      "source": {
+        "id": "jpl-sat-phys",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+        "retrieved": "2026-12-14"
+      },
+      "ref": "JUP365"
+    },
+    "rotationPeriod": {
+      "value": 0.41354,
+      "unit": "d",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " C "
+    },
+    "orbitalPeriod": {
+      "value": 11.862615,
+      "unit": "yr",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " B "
+    },
+    "moonCount": {
+      "value": 115,
+      "asOf": "2026-12-14",
+      "sourceLastUpdated": "2023-May-23",
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      },
+      "note": "IAU-recognized satellites; 57 named, 58 with provisional designation only."
+    }
+  },
+  {
+    "id": "saturn",
+    "order": 6,
+    "meanRadius": {
+      "value": 58232,
+      "unit": "km",
+      "sigma": 6,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " D "
+    },
+    "mass": {
+      "value": 568.317,
+      "unit": "10^24 kg",
+      "sigma": 0.026,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " K "
+    },
+    "gm": {
+      "value": 37931206.23,
+      "unit": "km^3/s^2",
+      "sigma": 0.24,
+      "source": {
+        "id": "jpl-sat-phys",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+        "retrieved": "2026-12-14"
+      },
+      "ref": "SAT441"
+    },
+    "rotationPeriod": {
+      "value": 0.44401,
+      "unit": "d",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " C "
+    },
+    "orbitalPeriod": {
+      "value": 29.447498,
+      "unit": "yr",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " B "
+    },
+    "moonCount": {
+      "value": 293,
+      "asOf": "2026-12-14",
+      "sourceLastUpdated": "2023-May-23",
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      },
+      "note": "IAU-recognized satellites; 63 named, 230 with provisional designation only."
+    }
+  },
+  {
+    "id": "uranus",
+    "order": 7,
+    "meanRadius": {
+      "value": 25362,
+      "unit": "km",
+      "sigma": 7,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " D "
+    },
+    "mass": {
+      "value": 86.8099,
+      "unit": "10^24 kg",
+      "sigma": 0.004,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " L "
+    },
+    "gm": {
+      "value": 5793951.3,
+      "unit": "km^3/s^2",
+      "sigma": 4.4,
+      "source": {
+        "id": "jpl-sat-phys",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+        "retrieved": "2026-12-14"
+      },
+      "ref": "URA111"
+    },
+    "rotationPeriod": {
+      "value": -0.71833,
+      "unit": "d",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " C "
+    },
+    "orbitalPeriod": {
+      "value": 84.016846,
+      "unit": "yr",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " B "
+    },
+    "moonCount": {
+      "value": 29,
+      "asOf": "2026-12-14",
+      "sourceLastUpdated": "2023-May-23",
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      },
+      "note": "IAU-recognized satellites; 27 named, 2 with provisional designation only."
+    }
+  },
+  {
+    "id": "neptune",
+    "order": 8,
+    "meanRadius": {
+      "value": 24622,
+      "unit": "km",
+      "sigma": 19,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " D "
+    },
+    "mass": {
+      "value": 102.4092,
+      "unit": "10^24 kg",
+      "sigma": 0.0048,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " M "
+    },
+    "gm": {
+      "value": 6835099.97,
+      "unit": "km^3/s^2",
+      "sigma": 9.63,
+      "source": {
+        "id": "jpl-sat-phys",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+        "retrieved": "2026-12-14"
+      },
+      "ref": "NEP097"
+    },
+    "rotationPeriod": {
+      "value": 0.67125,
+      "unit": "d",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " C "
+    },
+    "orbitalPeriod": {
+      "value": 164.79132,
+      "unit": "yr",
+      "sigma": null,
+      "source": {
+        "id": "jpl-planet-phys",
+        "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+        "retrieved": "2026-12-14"
+      },
+      "ref": " B "
+    },
+    "moonCount": {
+      "value": 16,
+      "asOf": "2026-12-14",
+      "sourceLastUpdated": "2023-May-23",
+      "source": {
+        "id": "jpl-sat-discovery",
+        "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+        "retrieved": "2026-12-14"
+      },
+      "note": "IAU-recognized satellites; 14 named, 2 with provisional designation only."
+    }
+  }
+]

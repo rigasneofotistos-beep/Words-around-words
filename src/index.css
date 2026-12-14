@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter/wght.css";
+@import "@fontsource/jetbrains-mono/400.css";
+
+/* Design tokens: dark "scientific instrument" look.
+   Contrast: text on bg >= 7:1, muted >= 4.5:1 (checked in Phase 6 pass). */
+@theme {
+  --font-sans: "Inter Variable", system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+
+  --color-space-950: #070a10;
+  --color-space-900: #0b0f17;
+  --color-space-800: #121826;
+  --color-space-700: #1b2333;
+  --color-space-600: #2a3447;
+  --color-ink: #e9eef5;
+  --color-ink-muted: #a7b1c2;
+  --color-accent: #7fb8d9;
+  --color-amber: #e8c27a;
+
+  /* Evidence tags */
+  --color-observed: #6fd39b;
+  --color-inferred: #7fb8d9;
+  --color-hypothesis: #e8a27a;
+}
+
+@layer base {
+  html { background: var(--color-space-950); color: var(--color-ink); }
+  body { font-family: var(--font-sans); min-height: 100dvh; -webkit-font-smoothing: antialiased; }
+  :focus-visible { outline: 2px solid var(--color-amber); outline-offset: 2px; border-radius: 4px; }
+  .num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

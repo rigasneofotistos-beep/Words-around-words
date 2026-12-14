@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "generated": "2026-12-14",
+    "jplSatelliteTotal": 460,
+    "nasaStatedTotal": {
+      "value": 461,
+      "asOf": "October 2026",
+      "source": {
+        "id": "nasa-moons-facts",
+        "url": "https://science.nasa.gov/solar-system/moons/facts/",
+        "retrieved": "2026-12-14"
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "jpl-sat-phys",
+      "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+      "title": "JPL Solar System Dynamics — Planetary Satellite Physical Parameters",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "jpl-sat-elem",
+      "url": "https://ssd.jpl.nasa.gov/sats/elem/",
+      "title": "JPL Solar System Dynamics — Planetary Satellite Mean Elements",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "jpl-sat-discovery",
+      "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
+      "title": "JPL Solar System Dynamics — Planetary Satellite Discovery Circumstances",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "jpl-planet-phys",
+      "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
+      "title": "JPL Solar System Dynamics — Planetary Physical Parameters",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "nasa-moons-facts",
+      "url": "https://science.nasa.gov/solar-system/moons/facts/",
+      "title": "NASA Science — Moons: Facts",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "nasa-puck",
+      "url": "https://science.nasa.gov/uranus/moons/puck/",
+      "title": "NASA Science — Puck",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "id": "nasa-sycorax",
+      "url": "https://science.nasa.gov/uranus/moons/sycorax/",
+      "title": "NASA Science — Sycorax",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

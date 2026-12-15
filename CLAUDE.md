@@ -106,3 +106,9 @@ Vite + React + TypeScript + Tailwind v4. Static, no backend, no accounts, **no t
 - Janus's discovery year is "1966, 1980" (first sighting, then confirmation). The data stores `year` as the first year and `yearText` as the full string.
 - Planet GM is taken from JPL's satellite page (planet GM table). It is available only for planets with moons; Mercury and Venus GM are `null`.
 - Mercury and Venus moon count = 0: JPL's IAU table lists no satellites for them. Earth = 1 (the JPL physical table).
+
+## Quiz (Phase 4)
+- Questions are generated in `src/lib/quiz.ts`, never hand-written: numbers come from `src/data` (JPL),
+  "evidence" questions use only claims with `review: "approved"`. New data or approved claims add questions automatically.
+- Unlocking and badges are computed from `visited` + `quiz` in localStorage (`src/lib/progress.ts`); badges are not stored.
+- Greek quiz prompts avoid putting moon names in oblique cases (no «του Τιτάνα» templates): use "Δορυφόρος {moon}: …" forms.

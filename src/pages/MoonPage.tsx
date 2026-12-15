@@ -87,6 +87,7 @@ export function MoonPage() {
       {content?.interior && <InteriorSchematic interior={content.interior} of={t(`moonsOf.${moon.id}`)} />}
       {content && <DidYouKnow content={content} />}
       {content && <Missions content={content} />}
+      <Link to={`/quiz/moon/${moon.id}`} className="mt-8 inline-flex min-h-11 items-center rounded-lg bg-accent px-5 font-medium text-space-950">{t('quiz.takeMoon', { moon: t(`moons.${moon.id}`) })}</Link>
     </article>
   );
 }

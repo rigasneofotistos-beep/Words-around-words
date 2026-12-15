@@ -7,6 +7,7 @@ import { MoonPage } from './pages/MoonPage';
 import { SourcesPage } from './pages/SourcesPage';
 import { ExplorePage } from './pages/ExplorePage';
 import { ComparePage } from './pages/ComparePage';
+import { QuizHubPage, QuizPage, MissionLogPage } from './pages/QuizPages';
 import { NotFoundPage } from './pages/NotFoundPage';
 
 // HashRouter: works on any static host (GitHub Pages, Vercel) with no rewrite rules.
@@ -21,6 +22,9 @@ export default function App() {
             <Route path="moon/:moonId" element={<MoonPage />} />
             <Route path="moons" element={<ExplorePage />} />
             <Route path="compare" element={<ComparePage />} />
+            <Route path="quiz" element={<QuizHubPage />} />
+            <Route path="quiz/:kind/:id" element={<QuizPage />} />
+            <Route path="log" element={<MissionLogPage />} />
             <Route path="sources" element={<SourcesPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Route>

@@ -9,7 +9,9 @@
     "sources": "Sources & Credits",
     "menu": "Main menu",
     "moons": "All moons",
-    "compare": "Compare"
+    "compare": "Compare",
+    "quiz": "Quiz",
+    "log": "Mission log"
   },
   "settings": {
     "language": "Language",
@@ -386,5 +388,119 @@
     "count_other": "{count} moons",
     "reset": "Clear all filters",
     "tagsNote": "Feature labels summarise each moon's profile; see each moon's page for the evidence and sources."
+  },
+  "quiz": {
+    "title": "Quiz",
+    "intro": "Questions are built from the same data and evidence you see on the moon pages. A moon's quiz unlocks when you visit its page. There is no timer.",
+    "themes": "Theme quizzes",
+    "moons": "Moon quizzes",
+    "unlockMoon": "Visit a moon's page to unlock its quiz.",
+    "visitFirst": "Visit this moon to unlock",
+    "ready": "Ready",
+    "best": "Best: {best}/{total}",
+    "theme": {
+      "ocean": "Ocean worlds",
+      "irregular": "Lumpy little moons",
+      "volcanic": "Volcanoes",
+      "evidence": "Evidence detective"
+    },
+    "unlockTheme": {
+      "ocean": "Visit {need} ocean worlds to unlock ({have}/{need})",
+      "irregular": "Visit {need} irregular moons to unlock ({have}/{need})",
+      "volcanic": "Visit a volcanic moon to unlock ({have}/{need})",
+      "evidence": "Visit {need} moons to unlock ({have}/{need})"
+    },
+    "moonTitle": "Quiz: {moon}",
+    "back": "All quizzes",
+    "noTimer": "Take your time: there is no timer.",
+    "locked": "This quiz is still locked. Visit the moon pages it needs first.",
+    "retry": "Try again",
+    "newQuestions": "New questions",
+    "backToMoon": "Back to the moon",
+    "takeMoon": "Take the {moon} quiz",
+    "progress": "Question {n} of {total}",
+    "check": "Check",
+    "next": "Next",
+    "right": "Correct!",
+    "notQuite": "Not quite.",
+    "answerWas": "The answer is about {n}.",
+    "true": "True",
+    "false": "False",
+    "orderHelp": "Drag the names, or use the arrows, from largest (top) to smallest.",
+    "up": "Move {item} up",
+    "down": "Move {item} down",
+    "estimate": "Your estimate",
+    "imageAlt": "Spacecraft image of a moon (name hidden for the quiz)",
+    "score": "You got {score} of {total}",
+    "perfect": "Perfect score!",
+    "keepGoing": "Every answer has an explanation. Try again or explore the moon pages.",
+    "empty": "No questions available yet.",
+    "q": {
+      "planet": "Which planet does {moon} orbit?",
+      "bigger": "True or false: {a} is bigger than {b}.",
+      "order": "Put these moons in order of size, largest first.",
+      "image": "Which moon is in this picture?",
+      "fit": "About how many {moon}s would fit side by side across {planet}?",
+      "evidence": "\"{claim}\" Is this observed, inferred or a hypothesis?"
+    },
+    "e": {
+      "planet": "{moon} orbits {planet}.",
+      "bigger": "{a} is about {da} km across and {b} is about {db} km across.",
+      "order": "From largest to smallest: {list}.",
+      "image": "This is {moon}, photographed by {mission}.",
+      "fit": "{planet} is about {dp} km across and {moon} about {dm} km, so about {n} would fit.",
+      "evidence_observed": "Observed: scientists measured or saw this directly, for example in spacecraft images or data.",
+      "evidence_inferred": "Inferred: there is strong evidence, but nobody has seen it directly.",
+      "evidence_hypothesis": "Hypothesis: an idea that fits some evidence but is not yet confirmed."
+    }
+  },
+  "log": {
+    "title": "Mission log",
+    "intro": "Your progress: moons visited, quiz results and badges.",
+    "badges": "Badges",
+    "visited": "Moons visited: {count} of {total}",
+    "quizzes": "Quiz results (best)",
+    "none": "Nothing yet.",
+    "privacy": "Your progress is saved only in this browser on this device. Nothing is sent anywhere.",
+    "reset": "Clear my progress",
+    "resetConfirm": "Clear all visited moons and quiz results on this device?",
+    "badge": {
+      "firstStep": {
+        "name": "First step",
+        "how": "Visit your first moon"
+      },
+      "explorer5": {
+        "name": "Explorer",
+        "how": "Visit 5 moons"
+      },
+      "explorer15": {
+        "name": "Voyager",
+        "how": "Visit 15 moons"
+      },
+      "allMoons": {
+        "name": "Grand tour",
+        "how": "Visit every moon in the app"
+      },
+      "planetTour": {
+        "name": "Family visit",
+        "how": "Visit all the moons of one planet"
+      },
+      "firstQuiz": {
+        "name": "First quiz",
+        "how": "Finish any quiz"
+      },
+      "perfect": {
+        "name": "Perfect score",
+        "how": "Get every answer right in a quiz"
+      },
+      "evidenceDetective": {
+        "name": "Evidence detective",
+        "how": "Score 80% or more in the Evidence detective quiz"
+      },
+      "oceanHunter": {
+        "name": "Ocean hunter",
+        "how": "Finish the Ocean worlds quiz"
+      }
+    }
   }
 }

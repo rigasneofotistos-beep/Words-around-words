@@ -16,7 +16,7 @@ export function AppShell() {
   }, [pathname]);
 
   const navClass = ({ isActive }: { isActive: boolean }) =>
-    `rounded-md px-2 py-1.5 text-sm ${isActive ? 'text-ink bg-space-700' : 'text-ink-muted hover:text-ink'}`;
+    `whitespace-nowrap rounded-md px-2 py-1.5 text-sm ${isActive ? 'text-ink bg-space-700' : 'text-ink-muted hover:text-ink'}`;
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -29,10 +29,12 @@ export function AppShell() {
             <img src="./favicon.svg" alt="" width={28} height={28} />
             <span>{t('app.name')}</span>
           </Link>
-          <nav aria-label={t('nav.menu')} className="flex gap-1">
+          <nav aria-label={t('nav.menu')} className="flex w-full flex-wrap gap-1 lg:w-auto">
             <NavLink to="/" end className={navClass}>{t('nav.home')}</NavLink>
             <NavLink to="/moons" className={navClass}>{t('nav.moons')}</NavLink>
             <NavLink to="/compare" className={navClass}>{t('nav.compare')}</NavLink>
+            <NavLink to="/quiz" className={navClass}>{t('nav.quiz')}</NavLink>
+            <NavLink to="/log" className={navClass}>{t('nav.log')}</NavLink>
             <NavLink to="/sources" className={navClass}>{t('nav.sources')}</NavLink>
           </nav>
           <div className="order-last w-full sm:order-none sm:w-auto">

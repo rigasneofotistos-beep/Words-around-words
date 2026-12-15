@@ -12,7 +12,9 @@
     "compare": "Compare",
     "quiz": "Quiz",
     "log": "Mission log",
-    "build": "Build a moon"
+    "build": "Build a moon",
+    "about": "About",
+    "teachers": "For teachers"
   },
   "settings": {
     "language": "Language",
@@ -575,5 +577,41 @@
     "cardLockedLikely": "Likely tidally locked",
     "cardLockedUnsure": "Hard to say",
     "cardFooter": "Simplified model · Worlds Around Worlds · planet data: NASA/JPL"
+  },
+  "about": {
+    "title": "About this app",
+    "intro": "How the numbers, texts and pictures in this app were chosen, and what the app does not do.",
+    "what": {
+      "title": "What it is",
+      "body": "Worlds Around Worlds is a free, bilingual (Greek/English) app about the moons of the Solar System for students aged 10–14. It shows 30 moons of Earth, Mars, Jupiter, Saturn, Uranus and Neptune, with two reading levels: Explorer and Scientist."
+    },
+    "data": {
+      "title": "Where the numbers come from",
+      "body": "Sizes, masses (as GM), densities and orbits come from NASA JPL's Solar System Dynamics tables. The app's scripts download these pages and turn them into data automatically, so no number is typed in by hand. Each value keeps its unit, its uncertainty (when the source gives one), its source and the date it was retrieved. A few radii that JPL does not list come from NASA Science pages and are marked as approximate.\n\nIf a value is unknown, the app says \"Data unavailable\". It never shows 0 instead. Surface gravity and density are calculated from JPL's GM and radius, and are marked as derived.\n\nThe number of known moons per planet changes as new moons are found. The app shows the date it was checked."
+    },
+    "claims": {
+      "title": "Observed, inferred, hypothesis",
+      "body": "Every statement about a moon is tagged:\n• Observed: measured or seen directly.\n• Inferred: strong evidence, but not seen directly (for example, an ocean under the ice).\n• Hypothesis: an idea that fits some evidence but is not confirmed.\n\nEach statement has a source. Before a statement is marked as checked, it needs a reliable source and an independent second source (for example a NASA page and a scientific paper). Where sources disagree, the app says so instead of choosing one. The app never says that life has been found."
+    },
+    "images": {
+      "title": "Pictures",
+      "body": "Moon pictures are real spacecraft images from NASA, JPL, ESA and their partners, stored with full credits. Each picture says whether its colours are natural, enhanced or false. Drawings of a moon's inside are shown only when scientists have data about its layers, and they are not to scale. Using these images does not mean NASA or ESA endorse this app."
+    },
+    "models": {
+      "title": "Simplified models",
+      "body": "The orbit view, the size comparisons and \"Build your own moon\" use real formulas (Kepler's third law, the Roche limit, the Hill radius) with real planet data, but they leave things out: orbits are drawn flat, starting positions are illustrative, and a made-up moon's density comes from a real moon with a similar make-up. Each model says so on its page, and its formula is under \"How do we know?\"."
+    },
+    "limits": {
+      "title": "Limitations",
+      "body": "• The app shows 30 of the more than 400 known moons: the large ones and some interesting small ones.\n• Scientific knowledge changes. Statements were checked in December 2026.\n• Some small moons have no good spacecraft picture, so none is shown.\n• Quiz questions are generated from the data, so they test facts and the kind of evidence, not deeper reasoning.\n• The Greek and English texts are written for the age group and simplify some ideas."
+    },
+    "privacy": {
+      "title": "Privacy",
+      "body": "No accounts, no tracking, no advertising, no location. Your language, reading level, visited moons, quiz results and moons you build are stored only in this browser (localStorage). You can clear them from the Mission log. Nothing is sent to a server."
+    },
+    "review": {
+      "title": "Who checked what",
+      "body": "The data pipeline was built and checked against the JPL tables. The statements about each moon were researched with sources and then reviewed and approved one by one by the project's author, an astronomy educator. Statements still waiting for review are marked."
+    }
   }
 }

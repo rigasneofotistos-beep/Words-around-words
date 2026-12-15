@@ -56,6 +56,7 @@ export function AppShell() {
         <div className="mx-auto max-w-5xl space-y-1 px-4 py-5">
           <p>{t('footer.independent')}</p>
           <p>{t('footer.privacy')}</p>
+          <p className="flex gap-4 pt-1"><Link to="/about" className="text-accent hover:underline">{t('nav.about')}</Link><Link to="/teachers" className="text-accent hover:underline">{t('nav.teachers')}</Link></p>
         </div>
       </footer>
     </div>

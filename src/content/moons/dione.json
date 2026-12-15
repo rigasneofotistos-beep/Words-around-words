@@ -42,7 +42,7 @@
     {
       "id": "dione-wisps",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "The bright lines on Dione are really tall cliffs of ice.",
@@ -58,7 +58,7 @@
     {
       "id": "dione-tectonics",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "The cliffs show that Dione's surface once cracked and moved.",
@@ -74,7 +74,7 @@
     {
       "id": "dione-core",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Inside Dione there is probably a rocky core, under a thick layer of ice.",
@@ -90,7 +90,7 @@
     {
       "id": "dione-spin",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Dione seems to have been turned exactly halfway around at some point. Why is a mystery.",
@@ -128,7 +128,7 @@
     }
   ],
   "interior": {
-    "review": "proposed",
+    "review": "approved",
     "layers": [
       {
         "key": "rockyCore",

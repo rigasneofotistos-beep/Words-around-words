@@ -61,7 +61,7 @@
     {
       "id": "callisto-craters",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Callisto is covered in more craters than any other world in the Solar System.",
@@ -77,7 +77,7 @@
     {
       "id": "callisto-exosphere",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Callisto has an extremely thin layer of gas around it, with carbon dioxide.",
@@ -93,7 +93,7 @@
     {
       "id": "callisto-interior",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Inside, Callisto may be a mix of ice, rock and metal, without clear layers.",
@@ -109,7 +109,7 @@
     {
       "id": "callisto-ocean",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Callisto might have a salty ocean deep under its surface, but scientists are not sure it exists.",
@@ -125,7 +125,7 @@
     {
       "id": "callisto-habitability",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Callisto is on scientists' list of places where life could possibly exist. No life has been found there.",

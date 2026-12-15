@@ -45,7 +45,7 @@
     {
       "id": "mimas-herschel",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Mimas has a giant crater called Herschel.",
@@ -61,7 +61,7 @@
     {
       "id": "mimas-impact",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "The crash that made Herschel probably almost broke Mimas apart.",
@@ -77,7 +77,7 @@
     {
       "id": "mimas-ice",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Mimas is probably made almost completely of water ice.",
@@ -93,7 +93,7 @@
     {
       "id": "mimas-ocean",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Mimas might hide an ocean under its ice, or it might just have an oddly shaped icy core. Scientists are not sure.",

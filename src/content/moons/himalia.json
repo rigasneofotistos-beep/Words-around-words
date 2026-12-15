@@ -31,7 +31,7 @@
     {
       "id": "himalia-bright",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Himalia is the brightest of Jupiter's outer moons.",
@@ -47,7 +47,7 @@
     {
       "id": "himalia-shape",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Himalia is probably not round.",
@@ -63,7 +63,7 @@
     {
       "id": "himalia-origin",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Himalia may be an asteroid that Jupiter captured.",

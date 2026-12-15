@@ -31,7 +31,7 @@
     {
       "id": "phoebe-retrograde",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Phoebe goes around Saturn in the opposite direction to most of Saturn's moons.",
@@ -47,7 +47,7 @@
     {
       "id": "phoebe-dark",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Phoebe is very dark: it reflects only a little of the sunlight that hits it.",
@@ -63,7 +63,7 @@
     {
       "id": "phoebe-ring",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Phoebe makes one of Saturn's rings.",
@@ -79,7 +79,7 @@
     {
       "id": "phoebe-origin",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Phoebe was probably captured by Saturn. It may have come from the Kuiper Belt, far beyond Neptune.",

@@ -45,7 +45,7 @@
     {
       "id": "rhea-exosphere",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Rhea has an extremely thin layer of oxygen and carbon dioxide around it.",
@@ -61,7 +61,7 @@
     {
       "id": "rhea-composition",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Rhea is probably about three quarters ice and one quarter rock, all mixed together.",
@@ -77,7 +77,7 @@
     {
       "id": "rhea-rings",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Rhea might have a thin ring of its own, but this has not been confirmed.",

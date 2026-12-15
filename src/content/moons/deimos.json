@@ -65,7 +65,7 @@
     {
       "id": "deimos-regolith",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Deimos is covered by a thick layer of dust and broken rock.",
@@ -81,7 +81,7 @@
     {
       "id": "deimos-origin",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Deimos may be an asteroid that Mars captured long ago.",

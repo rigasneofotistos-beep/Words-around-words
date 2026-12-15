@@ -71,7 +71,7 @@
     {
       "id": "io-volcanoes",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Io has hundreds of active volcanoes. Some throw up fountains of lava dozens of kilometres high.",
@@ -87,7 +87,7 @@
     {
       "id": "io-atmosphere",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Io has a very thin atmosphere, made mostly of a gas called sulfur dioxide.",
@@ -103,7 +103,7 @@
     {
       "id": "io-tidal-heating",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Jupiter's strong pull squeezes and stretches Io. This heats its inside and powers the volcanoes.",
@@ -119,7 +119,7 @@
     {
       "id": "io-core",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Io may have a core made of iron at its centre.",
@@ -135,7 +135,7 @@
     {
       "id": "io-magnetic-field",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "recheck": true,
       "text": {
         "en": {
@@ -155,7 +155,7 @@
     {
       "id": "io-life",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "With constant volcanoes and strong radiation, life as we know it is very unlikely on Io.",

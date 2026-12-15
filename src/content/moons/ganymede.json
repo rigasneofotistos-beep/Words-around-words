@@ -61,7 +61,7 @@
     {
       "id": "ganymede-magnetic-field",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Ganymede is the only moon known to have its own magnetic field. Because of it, Ganymede has glowing auroras around its poles.",
@@ -77,7 +77,7 @@
     {
       "id": "ganymede-oxygen",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Hubble found signs of a very thin layer of oxygen around Ganymede. You could not breathe it.",
@@ -93,7 +93,7 @@
     {
       "id": "ganymede-ocean",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "There is strong evidence for a salty ocean deep under Ganymede's ice. It may hold more water than all of Earth's surface.",
@@ -109,7 +109,7 @@
     {
       "id": "ganymede-interior",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Inside, Ganymede has layers: a metal core, a rocky mantle and a thick shell of ice.",
@@ -125,7 +125,7 @@
     {
       "id": "ganymede-habitability",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Some scientists think simple life might be possible in Ganymede's ocean. No life has been found there.",
@@ -170,7 +170,7 @@
     }
   ],
   "interior": {
-    "review": "proposed",
+    "review": "approved",
     "layers": [
       {
         "key": "ironCore",

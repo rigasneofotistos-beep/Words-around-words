@@ -32,7 +32,7 @@
     {
       "id": "hyperion-chaotic",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Hyperion tumbles unpredictably as it orbits Saturn.",
@@ -48,7 +48,7 @@
     {
       "id": "hyperion-sponge",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Hyperion's surface is full of deep pits, so it looks like a sponge.",
@@ -64,7 +64,7 @@
     {
       "id": "hyperion-rubble",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Hyperion is so light for its size that it may be a loose pile of rubble.",
@@ -80,7 +80,7 @@
     {
       "id": "hyperion-origin",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Hyperion may be a piece left over from a bigger moon that was smashed apart.",

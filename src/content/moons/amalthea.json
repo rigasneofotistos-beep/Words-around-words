@@ -45,7 +45,7 @@
     {
       "id": "amalthea-shape",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Amalthea is not round. It is lumpy, and its edge looks jagged because its surface is rough.",
@@ -61,7 +61,7 @@
     {
       "id": "amalthea-bright",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Amalthea has some very bright patches on its surface.",

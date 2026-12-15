@@ -43,7 +43,7 @@
     {
       "id": "janus-swap",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Janus and Epimetheus share an orbit and swap places about every four years.",
@@ -59,7 +59,7 @@
     {
       "id": "janus-rubble",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Janus is probably a loose pile of icy rubble.",
@@ -75,7 +75,7 @@
     {
       "id": "janus-origin",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Janus and Epimetheus may once have been one moon that broke apart.",

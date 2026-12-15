@@ -45,7 +45,7 @@
     {
       "id": "iapetus-two-tone",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "One side of Iapetus is as dark as coal and the other side is bright.",
@@ -61,7 +61,7 @@
     {
       "id": "iapetus-ridge",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "A line of mountains about 10 km high runs around the middle of Iapetus.",
@@ -77,7 +77,7 @@
     {
       "id": "iapetus-dark-side",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Scientists have different ideas about why one side is so dark. It may be dust from the moon Phoebe, with ice then escaping from the warmer dark areas.",
@@ -93,7 +93,7 @@
     {
       "id": "iapetus-ridge-origin",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Nobody is sure how the mountain ridge formed.",

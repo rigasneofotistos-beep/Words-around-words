@@ -41,7 +41,7 @@
     {
       "id": "tethys-odysseus",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Tethys has a giant crater called Odysseus.",
@@ -57,7 +57,7 @@
     {
       "id": "tethys-ithaca",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "A huge canyon called Ithaca Chasma runs across Tethys.",
@@ -73,7 +73,7 @@
     {
       "id": "tethys-ice",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Tethys is probably made almost completely of water ice.",
@@ -89,7 +89,7 @@
     {
       "id": "tethys-ithaca-origin",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Nobody knows for sure how the giant canyon formed. Maybe water inside Tethys froze and expanded, or maybe the crash that made Odysseus cracked it.",

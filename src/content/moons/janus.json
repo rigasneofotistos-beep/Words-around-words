@@ -47,14 +47,18 @@
       "text": {
         "en": {
           "explorer": "Janus and Epimetheus share an orbit and swap places about every four years.",
-          "scientist": "Janus shares its orbit with Epimetheus; their gravitational interaction makes them trade inner and outer orbits about every four years. This is the only such configuration known in the Solar System."
+          "scientist": "Janus shares its orbit with Epimetheus; their gravitational interaction makes them trade inner and outer orbits about every four years. They are the only known pair of similar-sized moons that share an orbit in this way."
         },
         "el": {
-          "explorer": "Ο Ιανός και ο Επιμηθέας μοιράζονται μια τροχιά και αλλάζουν θέσεις περίπου κάθε τέσσερα χρόνια.",
-          "scientist": "Ο Ιανός μοιράζεται την τροχιά του με τον Επιμηθέα· η βαρυτική τους αλληλεπίδραση τους κάνει να ανταλλάσσουν εσωτερική και εξωτερική τροχιά περίπου κάθε τέσσερα χρόνια. Είναι η μόνη τέτοια διάταξη που γνωρίζουμε στο Ηλιακό Σύστημα."
+          "explorer": "Ο Ιανός και ο Επιμηθέας μοιράζονται την ίδια τροχιά και αλλάζουν θέσεις περίπου κάθε τέσσερα χρόνια.",
+          "scientist": "Ο Ιανός μοιράζεται την τροχιά του με τον Επιμηθέα· η βαρυτική αλληλεπίδρασή τους τους κάνει να ανταλλάσσουν εσωτερική και εξωτερική τροχιά περίπου κάθε τέσσερα χρόνια. Είναι το μόνο γνωστό ζευγάρι δορυφόρων με παρόμοιο μέγεθος που μοιράζονται τροχιά με αυτόν τον τρόπο."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/janus/"
+      "source": "https://science.nasa.gov/saturn/moons/janus/",
+      "extraSources": [
+        "https://arxiv.org/abs/1509.06933v1",
+        "https://www.jpl.nasa.gov/images/pia08170-the-dancing-moons/"
+      ]
     },
     {
       "id": "janus-rubble",
@@ -62,15 +66,18 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Janus is probably a loose pile of icy rubble.",
-          "scientist": "Janus is thought to be composed largely of water ice and is probably a rubble pile."
+          "explorer": "Janus is probably a loose, porous body made mostly of ice.",
+          "scientist": "Janus is thought to be composed largely of water ice and to be porous, possibly a loosely packed rubble pile."
         },
         "el": {
-          "explorer": "Ο Ιανός πιθανότατα είναι ένας χαλαρός σωρός από παγωμένα συντρίμμια.",
-          "scientist": "Ο Ιανός θεωρείται ότι αποτελείται κυρίως από πάγο νερού και πιθανότατα είναι σωρός συντριμμάτων."
+          "explorer": "Ο Ιανός πιθανότατα είναι ένα χαλαρό, πορώδες σώμα, φτιαγμένο κυρίως από πάγο.",
+          "scientist": "Ο Ιανός θεωρείται ότι αποτελείται κυρίως από πάγο νερού και ότι είναι πορώδης, ίσως ένας χαλαρός σωρός από θραύσματα."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/janus/"
+      "source": "https://science.nasa.gov/saturn/moons/janus/",
+      "extraSources": [
+        "https://sci.esa.int/web/cassini-huygens/-/37631-janus"
+      ]
     },
     {
       "id": "janus-origin",
@@ -86,7 +93,10 @@
           "scientist": "Ο Ιανός και ο Επιμηθέας ίσως σχηματίστηκαν από τη διάσπαση ενός μόνο δορυφόρου."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/janus/"
+      "source": "https://science.nasa.gov/saturn/moons/janus/",
+      "extraSources": [
+        "https://arxiv.org/abs/1509.06933v1"
+      ]
     }
   ],
   "didYouKnow": [

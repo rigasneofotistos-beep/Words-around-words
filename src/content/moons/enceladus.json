@@ -61,7 +61,11 @@
           "scientist": "Το 2005 το Cassini ανακάλυψε πίδακες από σωματίδια πάγου και αέρια (υδρατμούς, διοξείδιο του άνθρακα, μεθάνιο κ.ά.) που αναβλύζουν από θερμές ρωγμές κοντά στον νότιο πόλο, τις «ρίγες της τίγρης»."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/enceladus/"
+      "source": "https://science.nasa.gov/saturn/moons/enceladus/",
+      "extraSources": [
+        "https://sci.esa.int/web/cassini-huygens/-/42529-composition-and-origin-of-enceladus-plume",
+        "https://www.jpl.nasa.gov/news/cassini-finds-global-ocean-in-saturns-moon-enceladus/"
+      ]
     },
     {
       "id": "enceladus-ocean",
@@ -77,7 +81,10 @@
           "scientist": "Μετρήσεις βαρύτητας και το μέγεθος της ταλάντωσης (λικνισμού) του Εγκέλαδου καθώς περιφέρεται γύρω από τον Κρόνο δείχνουν ότι το κέλυφος πάγου είναι αποκομμένο από τον βραχώδη πυρήνα από έναν παγκόσμιο ωκεανό."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/enceladus/"
+      "source": "https://science.nasa.gov/saturn/moons/enceladus/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/news/cassini-finds-global-ocean-in-saturns-moon-enceladus/"
+      ]
     },
     {
       "id": "enceladus-vents",
@@ -93,7 +100,10 @@
           "scientist": "Μικροσκοπικοί κόκκοι πυριτίου στους πίδακες δείχνουν ότι υπάρχουν υδροθερμικές πηγές που απελευθερώνουν ζεστό νερό πλούσιο σε ορυκτά μέσα στον ωκεανό."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/enceladus/"
+      "source": "https://science.nasa.gov/saturn/moons/enceladus/",
+      "extraSources": [
+        "https://sci.esa.int/web/cassini-huygens/-/55568-hsu-et-al-2015"
+      ]
     },
     {
       "id": "enceladus-habitability",
@@ -109,7 +119,10 @@
           "scientist": "Ο Εγκέλαδος διαθέτει τα περισσότερα χημικά συστατικά που χρειάζεται η ζωή, γι' αυτό είναι πολλά υποσχόμενος στόχος στην αναζήτηση κατοικήσιμων συνθηκών. Δεν έχει εντοπιστεί ζωή."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/enceladus/"
+      "source": "https://science.nasa.gov/saturn/moons/enceladus/",
+      "extraSources": [
+        "https://fu-berlin.de/en/presse/informationen/fup/2023/fup_23_137-saturnmond-enceladus-ozean-phosphate/index.html"
+      ]
     }
   ],
   "didYouKnow": [
@@ -154,6 +167,9 @@
         "evidence": "inferred"
       }
     ],
-    "source": "https://science.nasa.gov/photojournal/global-ocean-on-enceladus-artists-rendering"
+    "source": "https://science.nasa.gov/photojournal/global-ocean-on-enceladus-artists-rendering",
+    "extraSources": [
+      "https://www.jpl.nasa.gov/news/cassini-finds-global-ocean-in-saturns-moon-enceladus/"
+    ]
   }
 }

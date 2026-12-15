@@ -48,15 +48,18 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Amalthea is not round. It is lumpy, and its edge looks jagged because its surface is rough.",
-          "scientist": "Amalthea is irregularly shaped. Its terminator, the line between day and night, looks scalloped, which shows that parts of its surface are very rough."
+          "explorer": "Amalthea is not round. It is lumpy and long, a bit like a potato.",
+          "scientist": "Amalthea is an irregularly shaped moon, about 250 km long."
         },
         "el": {
-          "explorer": "Η Αμάλθεια δεν είναι στρογγυλή. Είναι ακανόνιστη, και η άκρη της φαίνεται οδοντωτή επειδή η επιφάνειά της είναι τραχιά.",
-          "scientist": "Η Αμάλθεια έχει ακανόνιστο σχήμα. Ο τερματιστής της, η γραμμή ανάμεσα στη μέρα και τη νύχτα, φαίνεται οδοντωτός, κάτι που δείχνει ότι τμήματα της επιφάνειάς της είναι πολύ τραχιά."
+          "explorer": "Η Αμάλθεια δεν είναι στρογγυλή. Είναι ακανόνιστη και μακρόστενη, σαν πατάτα.",
+          "scientist": "Η Αμάλθεια είναι δορυφόρος ακανόνιστου σχήματος, μήκους περίπου 250 km."
         }
       },
-      "source": "https://science.nasa.gov/photojournal/best-images-yet-of-thebe-amalthea-and-metis"
+      "source": "https://science.nasa.gov/photojournal/best-images-yet-of-thebe-amalthea-and-metis",
+      "extraSources": [
+        "https://news.cornell.edu/stories/2000/04/best-images-yet-jupiters-inner-moons"
+      ]
     },
     {
       "id": "amalthea-bright",
@@ -72,7 +75,10 @@
           "scientist": "Οι εικόνες του Galileo δείχνουν στην Αμάλθεια το πιο φωτεινό σημείο επιφάνειας που έχει παρατηρηθεί στους μικρούς εσωτερικούς δορυφόρους του Δία Θήβη, Αμάλθεια και Μήτιδα."
         }
       },
-      "source": "https://science.nasa.gov/photojournal/best-images-yet-of-thebe-amalthea-and-metis"
+      "source": "https://science.nasa.gov/photojournal/best-images-yet-of-thebe-amalthea-and-metis",
+      "extraSources": [
+        "https://news.cornell.edu/stories/2000/04/best-images-yet-jupiters-inner-moons"
+      ]
     }
   ],
   "didYouKnow": [

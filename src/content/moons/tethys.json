@@ -7,11 +7,11 @@
   "summary": {
     "en": {
       "explorer": "Tethys is an icy moon of Saturn with a huge crater called Odysseus and a giant canyon called Ithaca Chasma.",
-      "scientist": "Tethys has a low density, which suggests it is almost entirely water ice. Its surface shows the 400 km Odysseus crater and Ithaca Chasma, a vast canyon whose origin is still debated."
+      "scientist": "Tethys has a low density, which suggests it is mainly water ice. Its surface shows the 445 km Odysseus crater and Ithaca Chasma, a vast canyon whose origin is still debated."
     },
     "el": {
       "explorer": "Η Τηθύς είναι ένας παγωμένος δορυφόρος του Κρόνου με έναν τεράστιο κρατήρα, τον Οδυσσέα, και ένα γιγάντιο φαράγγι, το Ithaca Chasma.",
-      "scientist": "Η Τηθύς έχει χαμηλή πυκνότητα, που υποδηλώνει ότι αποτελείται σχεδόν εξ ολοκλήρου από πάγο νερού. Στην επιφάνειά της φαίνονται ο κρατήρας Οδυσσέας, διαμέτρου 400 km, και το Ithaca Chasma, ένα τεράστιο φαράγγι του οποίου η προέλευση συζητείται ακόμη."
+      "scientist": "Η Τηθύς έχει χαμηλή πυκνότητα, κάτι που υποδηλώνει ότι αποτελείται κυρίως από πάγο νερού. Στην επιφάνειά της φαίνονται ο κρατήρας Οδυσσέας, διαμέτρου 445 km, και το Ithaca Chasma, ένα τεράστιο φαράγγι του οποίου η προέλευση συζητείται ακόμη."
     }
   },
   "missions": [
@@ -45,14 +45,17 @@
       "text": {
         "en": {
           "explorer": "Tethys has a giant crater called Odysseus.",
-          "scientist": "The Odysseus crater is about 400 km in diameter."
+          "scientist": "The Odysseus crater is about 445 km in diameter."
         },
         "el": {
-          "explorer": "Η Τηθύς έχει έναν τεράστιο κρατήρα, τον Οδυσσέα.",
-          "scientist": "Ο κρατήρας Οδυσσέας έχει διάμετρο περίπου 400 km."
+          "explorer": "Η Τηθύς έχει έναν γιγάντιο κρατήρα που λέγεται Οδυσσέας.",
+          "scientist": "Ο κρατήρας Οδυσσέας έχει διάμετρο περίπου 445 km."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+      "source": "https://science.nasa.gov/saturn/moons/tethys/",
+      "extraSources": [
+        "https://planetarynames.wr.usgs.gov/Feature/4406"
+      ]
     },
     {
       "id": "tethys-ithaca",
@@ -61,14 +64,17 @@
       "text": {
         "en": {
           "explorer": "A huge canyon called Ithaca Chasma runs across Tethys.",
-          "scientist": "Ithaca Chasma is a vast canyon about 100 km (62 miles) wide and 3–5 km (2–3 miles) deep."
+          "scientist": "Ithaca Chasma is a vast canyon about 100 km wide and up to about 4 km deep."
         },
         "el": {
-          "explorer": "Ένα τεράστιο φαράγγι, το Ithaca Chasma, διασχίζει την Τηθύ.",
-          "scientist": "Το Ithaca Chasma είναι ένα τεράστιο φαράγγι πλάτους περίπου 100 km και βάθους 3–5 km."
+          "explorer": "Ένα τεράστιο φαράγγι που λέγεται Ithaca Chasma διασχίζει την Τηθύ.",
+          "scientist": "Το Ithaca Chasma είναι ένα τεράστιο φαράγγι πλάτους περίπου 100 km και βάθους έως περίπου 4 km."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+      "source": "https://science.nasa.gov/saturn/moons/tethys/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia06583-the-great-rift/"
+      ]
     },
     {
       "id": "tethys-ice",
@@ -84,7 +90,10 @@
           "scientist": "Η χαμηλή πυκνότητα της Τηθύος υποδηλώνει ότι αποτελείται σχεδόν εξ ολοκλήρου από πάγο νερού."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+      "source": "https://science.nasa.gov/saturn/moons/tethys/",
+      "extraSources": [
+        "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Battered_and_grooved_Tethys"
+      ]
     },
     {
       "id": "tethys-ithaca-origin",
@@ -100,7 +109,11 @@
           "scientist": "Το Ithaca Chasma ίσως σχηματίστηκε όταν υγρό νερό στο εσωτερικό διαστάλθηκε καθώς πάγωνε. Σύμφωνα με μια εναλλακτική θεωρία, η πρόσκρουση του Οδυσσέα δημιούργησε τις δυνάμεις που το προκάλεσαν."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+      "source": "https://science.nasa.gov/saturn/moons/tethys/",
+      "extraSources": [
+        "https://sos.noaa.gov/catalog/datasets/tethys-saturns-moon/",
+        "https://www.jpl.nasa.gov/images/pia07536-tethys-mysteries/"
+      ]
     }
   ],
   "didYouKnow": [

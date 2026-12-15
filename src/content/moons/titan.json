@@ -95,14 +95,18 @@
       "text": {
         "en": {
           "explorer": "Titan has a thick atmosphere. The air pressure at the ground is higher than on Earth.",
-          "scientist": "Titan is the only moon with a thick atmosphere. It is about 95% nitrogen and 5% methane, and the surface pressure is about 60% higher than on Earth."
+          "scientist": "Titan is the only moon with a thick atmosphere. It is mostly nitrogen (about 95%) with some methane, and the surface pressure measured by Huygens is about 1.5 times that on Earth."
         },
         "el": {
-          "explorer": "Ο Τιτάνας έχει πυκνή ατμόσφαιρα. Η ατμοσφαιρική πίεση στο έδαφος είναι μεγαλύτερη από ό,τι στη Γη.",
-          "scientist": "Ο Τιτάνας είναι ο μόνος δορυφόρος με πυκνή ατμόσφαιρα. Αποτελείται περίπου κατά 95% από άζωτο και 5% από μεθάνιο, και η πίεση στην επιφάνεια είναι περίπου 60% μεγαλύτερη από ό,τι στη Γη."
+          "explorer": "Ο Τιτάνας έχει πυκνή ατμόσφαιρα. Η πίεση του αέρα στο έδαφος είναι μεγαλύτερη από ό,τι στη Γη.",
+          "scientist": "Ο Τιτάνας είναι ο μόνος δορυφόρος με πυκνή ατμόσφαιρα. Αποτελείται κυρίως από άζωτο (περίπου 95%) με λίγο μεθάνιο, και η πίεση στην επιφάνεια που μέτρησε το Huygens είναι περίπου 1,5 φορά η πίεση στη Γη."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+      "source": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "extraSources": [
+        "https://www.planetary.org/worlds/titan",
+        "https://sci.esa.int/web/cassini-huygens/-/55222"
+      ]
     },
     {
       "id": "titan-lakes",
@@ -118,7 +122,10 @@
           "scientist": "Ο Τιτάνας έχει σύννεφα, βροχή, ποτάμια, λίμνες και θάλασσες από υγρούς υδρογονάνθρακες, όπως το μεθάνιο και το αιθάνιο."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+      "source": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "extraSources": [
+        "https://www.dlr.de/en/research-and-transfer/projects-and-missions/cassini-huygens/titan-moon-with-an-atmosphere"
+      ]
     },
     {
       "id": "titan-ocean",
@@ -126,15 +133,18 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Deep under Titan's icy ground there is very likely an ocean of salty water.",
-          "scientist": "Cassini gravity measurements and Huygens radio data indicate an ocean of liquid water, probably mixed with salts and ammonia, about 55–80 km below the icy surface."
+          "explorer": "Deep under Titan's icy ground there is very likely an ocean of water.",
+          "scientist": "Cassini and Huygens data indicate an ocean of liquid water, probably mixed with ammonia, beneath Titan's icy crust. One model places it about 55–80 km below the surface, but its depth is still uncertain."
         },
         "el": {
-          "explorer": "Βαθιά κάτω από το παγωμένο έδαφος του Τιτάνα πολύ πιθανόν υπάρχει ωκεανός από αλμυρό νερό.",
-          "scientist": "Μετρήσεις βαρύτητας του Cassini και ραδιοδεδομένα του Huygens υποδεικνύουν ωκεανό υγρού νερού, πιθανώς αναμεμειγμένου με άλατα και αμμωνία, περίπου 55–80 km κάτω από την παγωμένη επιφάνεια."
+          "explorer": "Βαθιά κάτω από το παγωμένο έδαφος του Τιτάνα υπάρχει πολύ πιθανά ένας ωκεανός νερού.",
+          "scientist": "Δεδομένα του Cassini και του Huygens δείχνουν έναν ωκεανό υγρού νερού, πιθανώς αναμεμειγμένου με αμμωνία, κάτω από τον παγωμένο φλοιό του Τιτάνα. Ένα μοντέλο τον τοποθετεί περίπου 55–80 km κάτω από την επιφάνεια, αλλά το βάθος του είναι ακόμη αβέβαιο."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+      "source": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "extraSources": [
+        "https://ntrs.nasa.gov/citations/20140002248"
+      ]
     },
     {
       "id": "titan-cryovolcanism",
@@ -150,7 +160,10 @@
           "scientist": "Ο Τιτάνας ίσως έχει κρυοηφαιστειότητα, όπου το υγρό νερό παίζει τον ρόλο της «λάβας» αντί για λιωμένο πέτρωμα. Αυτό θα μπορούσε να αναπληρώνει το μεθάνιο της ατμόσφαιρας, αλλά δεν έχει επιβεβαιωθεί."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+      "source": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/news/cassini-spots-potential-ice-volcano-on-saturn-moon/"
+      ]
     },
     {
       "id": "titan-habitability",
@@ -166,7 +179,10 @@
           "scientist": "Ο Τιτάνας ίσως φιλοξενεί περιβάλλοντα με συνθήκες κατάλληλες για ζωή, αλλά μέχρι στιγμής δεν υπάρχει καμία ένδειξη ζωής."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+      "source": "https://science.nasa.gov/saturn/moons/titan/facts/",
+      "extraSources": [
+        "https://www.planetary.org/worlds/titan"
+      ]
     }
   ],
   "didYouKnow": [
@@ -223,6 +239,9 @@
         "evidence": "inferred"
       }
     ],
-    "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+    "source": "https://science.nasa.gov/saturn/moons/titan/facts/",
+    "extraSources": [
+      "https://sci.esa.int/web/cassini-huygens/-/50128-layers-of-titan"
+    ]
   }
 }

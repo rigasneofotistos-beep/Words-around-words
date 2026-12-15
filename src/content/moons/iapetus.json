@@ -7,11 +7,11 @@
   "summary": {
     "en": {
       "explorer": "Iapetus has two faces: one side is as dark as coal and the other is bright. It also has a long ridge of mountains around its middle.",
-      "scientist": "Iapetus is strikingly two-toned: its leading hemisphere is as dark as coal while the trailing side is bright. A ridge of mountains about 10 km high girdles its equator, and the origin of both features is still debated."
+      "scientist": "Iapetus is strikingly two-toned: its leading hemisphere is very dark while the trailing side is bright. A ridge of mountains more than 10 km high in places runs along much of its equator, and the origin of both features is still debated."
     },
     "el": {
       "explorer": "Ο Ιαπετός έχει δύο πρόσωπα: η μία πλευρά του είναι σκοτεινή σαν κάρβουνο και η άλλη φωτεινή. Έχει επίσης μια μακριά οροσειρά γύρω από τη «μέση» του.",
-      "scientist": "Ο Ιαπετός έχει έντονα δίχρωμη όψη: το ημισφαίριο που προπορεύεται στην τροχιά είναι σκοτεινό σαν κάρβουνο, ενώ το άλλο είναι φωτεινό. Μια οροσειρά ύψους περίπου 10 km περιβάλλει τον ισημερινό του, και η προέλευση και των δύο χαρακτηριστικών συζητείται ακόμη."
+      "scientist": "Ο Ιαπετός έχει εντυπωσιακά δύο χρώματα: το ημισφαίριο που προηγείται είναι πολύ σκοτεινό, ενώ το πίσω είναι φωτεινό. Μια οροσειρά, ψηλότερη από 10 km σε ορισμένα σημεία, εκτείνεται κατά μήκος μεγάλου μέρους του ισημερινού του, και η προέλευση και των δύο χαρακτηριστικών συζητείται ακόμη."
     }
   },
   "missions": [
@@ -49,14 +49,17 @@
       "text": {
         "en": {
           "explorer": "One side of Iapetus is as dark as coal and the other side is bright.",
-          "scientist": "Iapetus's leading hemisphere is as dark as coal (albedo 0.03–0.05, slightly reddish), while the trailing hemisphere is bright."
+          "scientist": "Iapetus's leading hemisphere is very dark (albedo about 0.03–0.05, like coal or asphalt), while the trailing hemisphere is bright."
         },
         "el": {
           "explorer": "Η μία πλευρά του Ιαπετού είναι σκοτεινή σαν κάρβουνο και η άλλη φωτεινή.",
-          "scientist": "Το ημισφαίριο του Ιαπετού που προπορεύεται στην τροχιά είναι σκοτεινό σαν κάρβουνο (λευκαύγεια 0,03–0,05, ελαφρώς κοκκινωπό), ενώ το πίσω ημισφαίριο είναι φωτεινό."
+          "scientist": "Το ημισφαίριο του Ιαπετού που προηγείται στην τροχιά είναι πολύ σκοτεινό (λευκαύγεια περίπου 0,03–0,05, σαν κάρβουνο ή άσφαλτος), ενώ το πίσω ημισφαίριο είναι φωτεινό."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/",
+      "extraSources": [
+        "https://sos.noaa.gov/catalog/datasets/iapetus-saturns-moon/"
+      ]
     },
     {
       "id": "iapetus-ridge",
@@ -64,15 +67,19 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "A line of mountains about 10 km high runs around the middle of Iapetus.",
-          "scientist": "A chain of mountains about 10 km high girdles Iapetus's equator."
+          "explorer": "A long line of mountains, more than 10 km high in places, runs along much of Iapetus's middle.",
+          "scientist": "A ridge of mountains more than 10 km high in places (some estimates reach 20 km) runs along much of Iapetus's equator, though not all the way around."
         },
         "el": {
-          "explorer": "Μια σειρά από βουνά ύψους περίπου 10 km περιτρέχει τη «μέση» του Ιαπετού.",
-          "scientist": "Μια αλυσίδα βουνών ύψους περίπου 10 km περιβάλλει τον ισημερινό του Ιαπετού."
+          "explorer": "Μια μακριά σειρά βουνών, ψηλότερη από 10 km σε ορισμένα σημεία, εκτείνεται κατά μήκος μεγάλου μέρους της «μέσης» του Ιαπετού.",
+          "scientist": "Μια οροσειρά, ψηλότερη από 10 km σε ορισμένα σημεία (κάποιες εκτιμήσεις φτάνουν τα 20 km), εκτείνεται κατά μήκος μεγάλου μέρους του ισημερινού του Ιαπετού, αλλά όχι σε όλο τον κύκλο."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/",
+      "extraSources": [
+        "https://sos.noaa.gov/catalog/datasets/iapetus-saturns-moon/",
+        "https://www.planetary.org/articles/3389"
+      ]
     },
     {
       "id": "iapetus-dark-side",
@@ -80,15 +87,18 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Scientists have different ideas about why one side is so dark. It may be dust from the moon Phoebe, with ice then escaping from the warmer dark areas.",
-          "scientist": "Several explanations exist for the dark hemisphere: Iapetus may sweep up dark particles from Phoebe, ice volcanism might spread dark material, and thermal segregation (ice evaporating from warmer dark areas) is probably the most important process."
+          "explorer": "Scientists have different ideas about why one side is so dark. It may be dust from outer moons like Phoebe, with ice then escaping from the warmer dark areas.",
+          "scientist": "Several explanations exist for the dark hemisphere: Iapetus may sweep up dark dust from Saturn's outer moons such as Phoebe, or dark material may come from inside the moon. Once a side is slightly dark, thermal segregation (ice evaporating from warmer dark areas and freezing on bright ones) quickly makes it darker."
         },
         "el": {
-          "explorer": "Οι επιστήμονες έχουν διάφορες ιδέες για το γιατί η μία πλευρά είναι τόσο σκοτεινή. Ίσως είναι σκόνη από τον δορυφόρο Φοίβη, ενώ στη συνέχεια ο πάγος διαφεύγει από τις θερμότερες σκοτεινές περιοχές.",
-          "scientist": "Υπάρχουν διάφορες εξηγήσεις για το σκοτεινό ημισφαίριο: ο Ιαπετός ίσως μαζεύει σκοτεινά σωματίδια από τη Φοίβη, ίσως παγοηφαίστεια σκορπίζουν σκοτεινό υλικό, ενώ ο θερμικός διαχωρισμός (πάγος που εξατμίζεται από τις θερμότερες σκοτεινές περιοχές) είναι πιθανότατα η σημαντικότερη διεργασία."
+          "explorer": "Οι επιστήμονες έχουν διάφορες ιδέες για το γιατί η μία πλευρά είναι τόσο σκοτεινή. Ίσως είναι σκόνη από εξωτερικούς δορυφόρους όπως η Φοίβη, ενώ στη συνέχεια ο πάγος φεύγει από τις θερμότερες σκοτεινές περιοχές.",
+          "scientist": "Υπάρχουν διάφορες εξηγήσεις για το σκοτεινό ημισφαίριο: ο Ιαπετός ίσως μαζεύει σκοτεινή σκόνη από εξωτερικούς δορυφόρους του Κρόνου, όπως η Φοίβη, ή το σκοτεινό υλικό ίσως προέρχεται από το εσωτερικό του. Μόλις μια πλευρά γίνει λίγο σκοτεινή, ο θερμικός διαχωρισμός (ο πάγος εξατμίζεται από τις θερμότερες σκοτεινές περιοχές και παγώνει στις φωτεινές) τη σκουραίνει γρήγορα."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/",
+      "extraSources": [
+        "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Cassini_on_the_trail_of_a_runaway_mystery"
+      ]
     },
     {
       "id": "iapetus-ridge-origin",
@@ -104,7 +114,10 @@
           "scientist": "Υπάρχουν δύο θεωρίες για την οροσειρά: ότι σχηματίστηκε όταν ο Ιαπετός περιστρεφόταν πολύ γρηγορότερα ή ότι είναι υλικό από την κατάρρευση ενός δακτυλίου."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/",
+      "extraSources": [
+        "https://www.planetary.org/articles/3389"
+      ]
     }
   ],
   "didYouKnow": [

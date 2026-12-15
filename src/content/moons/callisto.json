@@ -72,7 +72,10 @@
           "scientist": "Η Καλλιστώ είναι το σώμα με τους περισσότερους κρατήρες στο Ηλιακό Σύστημα. Δεν παρουσιάζει ενεργά ηφαίστεια ούτε τεκτονική δραστηριότητα."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/",
+      "extraSources": [
+        "https://sci.esa.int/web/juice/-/59907-juice-s-secondary-target-callisto"
+      ]
     },
     {
       "id": "callisto-exosphere",
@@ -81,14 +84,17 @@
       "text": {
         "en": {
           "explorer": "Callisto has an extremely thin layer of gas around it, with carbon dioxide.",
-          "scientist": "A very thin carbon dioxide exosphere was detected at Callisto in 1997, and oxygen and hydrogen have been found more recently."
+          "scientist": "A very thin carbon dioxide exosphere was detected at Callisto by the Galileo spacecraft in 1997."
         },
         "el": {
-          "explorer": "Η Καλλιστώ έχει γύρω της ένα εξαιρετικά λεπτό στρώμα αερίου, με διοξείδιο του άνθρακα.",
-          "scientist": "Το 1997 εντοπίστηκε στην Καλλιστώ πολύ λεπτή εξώσφαιρα διοξειδίου του άνθρακα, ενώ πιο πρόσφατα βρέθηκαν και οξυγόνο και υδρογόνο."
+          "explorer": "Η Καλλιστώ έχει γύρω της ένα εξαιρετικά λεπτό στρώμα αερίων, με διοξείδιο του άνθρακα.",
+          "scientist": "Μια πολύ λεπτή εξώσφαιρα διοξειδίου του άνθρακα εντοπίστηκε στην Καλλιστώ από το διαστημόπλοιο Galileo το 1997."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/news/galileo-spacecraft-finds-thin-atmosphere-on-callisto/"
+      ]
     },
     {
       "id": "callisto-interior",
@@ -104,7 +110,10 @@
           "scientist": "Το εσωτερικό της Καλλιστώς ίσως αποτελείται από πάγο αναμεμειγμένο με πετρώματα και μέταλλο, πιθανώς μέχρι το κέντρο, αντί για ξεχωριστά στρώματα."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/",
+      "extraSources": [
+        "https://www.planetary.org/articles/what-are-jupiters-galilean-moons"
+      ]
     },
     {
       "id": "callisto-ocean",
@@ -113,14 +122,17 @@
       "text": {
         "en": {
           "explorer": "Callisto might have a salty ocean deep under its surface, but scientists are not sure it exists.",
-          "scientist": "Galileo data suggest Callisto may have a salty ocean, perhaps about 250 km below the surface. It may lie deeper, or may not exist at all."
+          "scientist": "Galileo magnetometer data suggest Callisto may have a salty ocean deep below the surface, at least 10 km down and probably much deeper. The evidence is weaker than for Europa or Ganymede, and the ocean may not exist at all."
         },
         "el": {
-          "explorer": "Η Καλλιστώ ίσως έχει αλμυρό ωκεανό βαθιά κάτω από την επιφάνειά της, αλλά οι επιστήμονες δεν είναι σίγουροι ότι υπάρχει.",
-          "scientist": "Τα δεδομένα του Galileo υποδηλώνουν ότι η Καλλιστώ ίσως έχει αλμυρό ωκεανό, περίπου 250 km κάτω από την επιφάνεια. Ίσως βρίσκεται βαθύτερα ή ίσως δεν υπάρχει καθόλου."
+          "explorer": "Η Καλλιστώ ίσως έχει έναν αλμυρό ωκεανό βαθιά κάτω από την επιφάνειά της, αλλά οι επιστήμονες δεν είναι σίγουροι ότι υπάρχει.",
+          "scientist": "Δεδομένα του μαγνητόμετρου του Galileo υποδηλώνουν ότι η Καλλιστώ ίσως έχει αλμυρό ωκεανό βαθιά κάτω από την επιφάνεια, τουλάχιστον 10 km κάτω και πιθανότατα πολύ βαθύτερα. Τα στοιχεία είναι πιο αδύναμα από ό,τι για την Ευρώπη ή τον Γανυμήδη, και ο ωκεανός ίσως δεν υπάρχει καθόλου."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia01478-callisto-cutaway-with-ocean-artists-concept/"
+      ]
     },
     {
       "id": "callisto-habitability",
@@ -136,7 +148,10 @@
           "scientist": "Η Καλλιστώ βρίσκεται στη λίστα των πιθανών τόπων όπου θα μπορούσε να υπάρχει ζωή, λόγω του πιθανού ωκεανού της. Δεν έχει εντοπιστεί ζωή."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/",
+      "extraSources": [
+        "https://www.esa.int/Science_Exploration/Space_Science/Juice/Juice_factsheet"
+      ]
     }
   ],
   "didYouKnow": [

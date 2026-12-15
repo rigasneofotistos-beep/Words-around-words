@@ -110,7 +110,10 @@
           "scientist": "Την παγωμένη επιφάνεια της Ευρώπης διασχίζουν ρήγματα και ράχες, και έχει λίγους κρατήρες πρόσκρουσης."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+      "extraSources": [
+        "https://arxiv.org/html/2511.18776v1"
+      ]
     },
     {
       "id": "europa-surface-age",
@@ -118,15 +121,18 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Europa's surface is young for a world in space: no more than 40 to 90 million years old. Jupiter's strong pull bends the ice and probably makes the cracks.",
-          "scientist": "Europa's surface is geologically young, no more than 40 to 90 million years old. Tidal flexing caused by Jupiter's gravity likely produces the surface fractures."
+          "explorer": "Europa's surface is young for a world in space, perhaps only tens of millions of years old. Jupiter's strong pull bends the ice and probably makes many of the cracks.",
+          "scientist": "Europa's surface is geologically young: estimates of its average age range from about 20 to 200 million years. Tidal flexing caused by Jupiter's gravity probably produces many of the surface fractures."
         },
         "el": {
-          "explorer": "Η επιφάνεια της Ευρώπης είναι νέα για κόσμο του διαστήματος: όχι πάνω από 40 έως 90 εκατομμύρια χρόνια. Η ισχυρή έλξη του Δία λυγίζει τον πάγο και πιθανότατα δημιουργεί τις ρωγμές.",
-          "scientist": "Η επιφάνεια της Ευρώπης είναι γεωλογικά νέα, όχι πάνω από 40 έως 90 εκατομμύρια χρόνια. Οι παλιρροϊκές παραμορφώσεις που προκαλεί η βαρύτητα του Δία πιθανότατα δημιουργούν τα ρήγματα της επιφάνειας."
+          "explorer": "Η επιφάνεια της Ευρώπης είναι νέα για έναν κόσμο του διαστήματος, ίσως μόνο μερικές δεκάδες εκατομμύρια χρόνια. Η ισχυρή έλξη του Δία λυγίζει τον πάγο και πιθανότατα δημιουργεί πολλές από τις ρωγμές.",
+          "scientist": "Η επιφάνεια της Ευρώπης είναι γεωλογικά νέα: οι εκτιμήσεις για τη μέση ηλικία της κυμαίνονται από περίπου 20 έως 200 εκατομμύρια χρόνια. Η παλιρροιακή κάμψη από τη βαρύτητα του Δία πιθανότατα δημιουργεί πολλές από τις ρωγμές της επιφάνειας."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+      "extraSources": [
+        "https://arxiv.org/html/2511.18776v1"
+      ]
     },
     {
       "id": "europa-ocean",
@@ -135,14 +141,18 @@
       "text": {
         "en": {
           "explorer": "There is strong evidence for a salty ocean under Europa's ice, but nobody has seen it directly yet.",
-          "scientist": "Galileo's magnetometer detected a magnetic field induced at Europa, best explained by a global layer of salty liquid water beneath an ice shell thought to be 15–25 km thick. The evidence is strong, but the ocean still awaits confirmation by a future mission."
+          "scientist": "Galileo's magnetometer detected a magnetic field induced at Europa, best explained by a global layer of salty liquid water beneath an ice shell. The shell's thickness is uncertain, with estimates from a few kilometres to about 40 km. The evidence is strong, but the ocean still awaits confirmation by a future mission."
         },
         "el": {
-          "explorer": "Υπάρχουν ισχυρές ενδείξεις για αλμυρό ωκεανό κάτω από τον πάγο της Ευρώπης, αλλά κανείς δεν τον έχει δει άμεσα ακόμη.",
-          "scientist": "Το μαγνητόμετρο του Galileo κατέγραψε επαγόμενο μαγνητικό πεδίο στην Ευρώπη, που εξηγείται καλύτερα από ένα παγκόσμιο στρώμα αλμυρού υγρού νερού κάτω από κέλυφος πάγου με εκτιμώμενο πάχος 15–25 km. Οι ενδείξεις είναι ισχυρές, αλλά ο ωκεανός μένει να επιβεβαιωθεί από μελλοντική αποστολή."
+          "explorer": "Υπάρχουν ισχυρά στοιχεία για έναν αλμυρό ωκεανό κάτω από τον πάγο της Ευρώπης, αλλά κανείς δεν τον έχει δει ακόμη άμεσα.",
+          "scientist": "Το μαγνητόμετρο του Galileo εντόπισε επαγόμενο μαγνητικό πεδίο στην Ευρώπη, που εξηγείται καλύτερα από ένα παγκόσμιο στρώμα αλμυρού υγρού νερού κάτω από ένα κέλυφος πάγου. Το πάχος του κελύφους είναι αβέβαιο, με εκτιμήσεις από λίγα χιλιόμετρα έως περίπου 40 km. Τα στοιχεία είναι ισχυρά, αλλά ο ωκεανός περιμένει ακόμη επιβεβαίωση από μια μελλοντική αποστολή."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+      "extraSources": [
+        "https://arxiv.org/html/2511.18776v1",
+        "https://www.jpl.nasa.gov/press-kits/europa-clipper/mission/science/"
+      ]
     },
     {
       "id": "europa-water-vapour",
@@ -158,7 +168,10 @@
           "scientist": "Το 2019 μια διεθνής ομάδα με επικεφαλής τη NASA ανακοίνωσε τον πρώτο άμεσο εντοπισμό υδρατμών πάνω από την επιφάνεια της Ευρώπης."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+      "extraSources": [
+        "https://keckobservatory.org/europa-vapor/"
+      ]
     },
     {
       "id": "europa-plumes",
@@ -167,14 +180,17 @@
       "text": {
         "en": {
           "explorer": "Europa might sometimes shoot thin jets of water into space, but scientists are not sure yet.",
-          "scientist": "Hubble observations suggest that Europa may vent water into space in thin plumes. Galileo did not observe any plumes, and their existence has not been confirmed."
+          "scientist": "Hubble observations suggest that Europa may vent water into space in thin plumes. A later re-analysis of Galileo data hints that the spacecraft may have flown through one in 1997, but the plumes have not been confirmed."
         },
         "el": {
-          "explorer": "Η Ευρώπη ίσως κάποιες φορές εκτοξεύει λεπτούς πίδακες νερού στο διάστημα, αλλά οι επιστήμονες δεν είναι ακόμη σίγουροι.",
-          "scientist": "Παρατηρήσεις του Hubble υποδηλώνουν ότι η Ευρώπη ίσως απελευθερώνει νερό στο διάστημα μέσω λεπτών πιδάκων. Το Galileo δεν παρατήρησε πίδακες, και η ύπαρξή τους δεν έχει επιβεβαιωθεί."
+          "explorer": "Η Ευρώπη ίσως εκτοξεύει κάποιες φορές λεπτούς πίδακες νερού στο διάστημα, αλλά οι επιστήμονες δεν είναι ακόμη σίγουροι.",
+          "scientist": "Παρατηρήσεις του Hubble υποδηλώνουν ότι η Ευρώπη ίσως εκτοξεύει νερό στο διάστημα σε λεπτούς πίδακες. Μια μεταγενέστερη επανεξέταση δεδομένων του Galileo υποδεικνύει ότι το διαστημόπλοιο ίσως πέρασε μέσα από έναν τέτοιο πίδακα το 1997, αλλά οι πίδακες δεν έχουν επιβεβαιωθεί."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/news/old-data-reveal-new-evidence-of-europa-plumes/"
+      ]
     },
     {
       "id": "europa-habitability",
@@ -190,7 +206,10 @@
           "scientist": "Η Ευρώπη ίσως διαθέτει σήμερα περιβάλλοντα κατάλληλα για κάποια μορφή ζωής, αφού φαίνεται να έχει άφθονο νερό, τα απαραίτητα χημικά στοιχεία και πηγή ενέργειας. Δεν έχει εντοπιστεί ζωή."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/moons/europa/"
+      "source": "https://science.nasa.gov/jupiter/moons/europa/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/press-kits/europa-clipper/mission/science/"
+      ]
     }
   ],
   "didYouKnow": [
@@ -240,6 +259,9 @@
         "evidence": "inferred"
       }
     ],
-    "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/",
+    "extraSources": [
+      "https://www.planetary.org/worlds/europa"
+    ]
   }
 }

@@ -8,11 +8,11 @@
   "summary": {
     "en": {
       "explorer": "Hyperion is a strange, lumpy moon full of deep pits, like a sponge. It tumbles around unpredictably as it goes around Saturn.",
-      "scientist": "Hyperion is an irregular, low-density moon with a punched-in, sponge-like surface. It rotates chaotically, and it is probably a remnant of a larger moon destroyed by a major impact."
+      "scientist": "Hyperion is an irregular, low-density moon with a punched-in, sponge-like surface. It tumbles irregularly as it orbits, and it may have formed in a major collision."
     },
     "el": {
       "explorer": "Ο Υπερίων είναι ένας παράξενος, ακανόνιστος δορυφόρος γεμάτος βαθιές κοιλότητες, σαν σφουγγάρι. Καθώς γυρίζει γύρω από τον Κρόνο, κάνει απρόβλεπτες τούμπες.",
-      "scientist": "Ο Υπερίων είναι ένας ακανόνιστος δορυφόρος χαμηλής πυκνότητας με επιφάνεια γεμάτη κοιλότητες, σαν σφουγγάρι. Περιστρέφεται χαοτικά και πιθανότατα είναι υπόλειμμα ενός μεγαλύτερου δορυφόρου που καταστράφηκε από μια μεγάλη πρόσκρουση."
+      "scientist": "Ο Υπερίων είναι ένας ακανόνιστος δορυφόρος με χαμηλή πυκνότητα και επιφάνεια γεμάτη βαθουλώματα, σαν σφουγγάρι. Ανατρέπεται ακανόνιστα καθώς κινείται σε τροχιά και ίσως σχηματίστηκε σε μια μεγάλη σύγκρουση."
     }
   },
   "missions": [
@@ -36,14 +36,17 @@
       "text": {
         "en": {
           "explorer": "Hyperion tumbles unpredictably as it orbits Saturn.",
-          "scientist": "Hyperion rotates chaotically, tumbling unpredictably through space as it orbits Saturn."
+          "scientist": "Hyperion does not spin at a steady rate or around a fixed axis: it tumbles irregularly as it orbits Saturn. Whether this tumbling is truly chaotic is still debated."
         },
         "el": {
-          "explorer": "Ο Υπερίων κάνει απρόβλεπτες τούμπες καθώς περιφέρεται γύρω από τον Κρόνο.",
-          "scientist": "Ο Υπερίων περιστρέφεται χαοτικά, κάνοντας απρόβλεπτες τούμπες καθώς περιφέρεται γύρω από τον Κρόνο."
+          "explorer": "Ο Υπερίων περιστρέφεται απρόβλεπτα καθώς κινείται γύρω από τον Κρόνο.",
+          "scientist": "Ο Υπερίων δεν περιστρέφεται με σταθερό ρυθμό ούτε γύρω από σταθερό άξονα: ανατρέπεται ακανόνιστα καθώς κινείται γύρω από τον Κρόνο. Το αν αυτή η κίνηση είναι πραγματικά χαοτική συζητείται ακόμη."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/hyperion/"
+      "source": "https://science.nasa.gov/saturn/moons/hyperion/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia14580-spongy-hyperion/"
+      ]
     },
     {
       "id": "hyperion-sponge",
@@ -59,7 +62,10 @@
           "scientist": "Η επιφάνεια του Υπερίωνα είναι γεμάτη βαθουλώματα, κάπως σαν σφουγγάρι ή φωλιά σφήκας."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/hyperion/"
+      "source": "https://science.nasa.gov/saturn/moons/hyperion/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia14580-spongy-hyperion/"
+      ]
     },
     {
       "id": "hyperion-rubble",
@@ -75,7 +81,10 @@
           "scientist": "Η πυκνότητα του Υπερίωνα είναι λίγο πάνω από το μισό της πυκνότητας του νερού, οπότε ίσως μοιάζει με μεγάλο σωρό συντριμμάτων."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/hyperion/"
+      "source": "https://science.nasa.gov/saturn/moons/hyperion/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/news/spongy-looking-hyperion-tumbles-into-view"
+      ]
     },
     {
       "id": "hyperion-origin",
@@ -83,15 +92,18 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Hyperion may be a piece left over from a bigger moon that was smashed apart.",
-          "scientist": "Hyperion is probably a remnant of a larger moon that was destroyed by a major impact."
+          "explorer": "Hyperion may have formed from the pieces of a big crash between moons long ago.",
+          "scientist": "Hyperion may be what is left of a larger moon destroyed in a major collision, or it may have re-formed from the debris of such a collision. Its origin is still debated."
         },
         "el": {
-          "explorer": "Ο Υπερίων ίσως είναι κομμάτι που απέμεινε από έναν μεγαλύτερο δορυφόρο που διαλύθηκε.",
-          "scientist": "Ο Υπερίων πιθανότατα είναι υπόλειμμα ενός μεγαλύτερου δορυφόρου που καταστράφηκε από μια μεγάλη πρόσκρουση."
+          "explorer": "Ο Υπερίων ίσως σχηματίστηκε από τα κομμάτια μιας μεγάλης σύγκρουσης ανάμεσα σε δορυφόρους πριν από πολύ καιρό.",
+          "scientist": "Ο Υπερίων ίσως είναι ό,τι απέμεινε από έναν μεγαλύτερο δορυφόρο που καταστράφηκε σε μεγάλη σύγκρουση, ή ίσως σχηματίστηκε ξανά από τα συντρίμμια μιας τέτοιας σύγκρουσης. Η προέλευσή του συζητείται ακόμη."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/hyperion/"
+      "source": "https://science.nasa.gov/saturn/moons/hyperion/",
+      "extraSources": [
+        "https://arxiv.org/abs/2602.09281"
+      ]
     }
   ],
   "didYouKnow": [

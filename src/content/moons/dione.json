@@ -46,14 +46,17 @@
       "text": {
         "en": {
           "explorer": "The bright lines on Dione are really tall cliffs of ice.",
-          "scientist": "Cassini flybys starting in 2005 showed that the bright 'wisps' seen by Voyager are ice cliffs and canyon walls."
+          "scientist": "Cassini flybys starting in late 2004 showed that the bright 'wisps' seen by Voyager are ice cliffs and canyon walls."
         },
         "el": {
           "explorer": "Οι φωτεινές γραμμές στη Διώνη είναι στην πραγματικότητα ψηλοί γκρεμοί από πάγο.",
-          "scientist": "Τα περάσματα του Cassini από το 2005 έδειξαν ότι οι φωτεινές «νηματοειδείς» γραμμές που είχε δει το Voyager είναι γκρεμοί πάγου και τοιχώματα φαραγγιών."
+          "scientist": "Οι διελεύσεις του Cassini από τα τέλη του 2004 έδειξαν ότι οι φωτεινές «τούφες» που είχε δει το Voyager είναι γκρεμοί πάγου και τοιχώματα φαραγγιών."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/dione/"
+      "source": "https://science.nasa.gov/saturn/moons/dione/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia06162-diones-surprise/"
+      ]
     },
     {
       "id": "dione-tectonics",
@@ -62,14 +65,17 @@
       "text": {
         "en": {
           "explorer": "The cliffs show that Dione's surface once cracked and moved.",
-          "scientist": "These fracture cliffs suggest Dione experienced tectonic activity in the past, probably through subsidence cracking."
+          "scientist": "These fracture cliffs suggest Dione experienced tectonic activity, probably as its crust was pulled apart along faults."
         },
         "el": {
           "explorer": "Οι γκρεμοί δείχνουν ότι η επιφάνεια της Διώνης κάποτε ράγισε και μετακινήθηκε.",
-          "scientist": "Αυτοί οι γκρεμοί ρηγμάτων υποδηλώνουν ότι η Διώνη είχε τεκτονική δραστηριότητα στο παρελθόν, πιθανότατα λόγω ρηγμάτωσης από καθίζηση."
+          "scientist": "Αυτοί οι γκρεμοί από ρήγματα υποδηλώνουν ότι η Διώνη είχε τεκτονική δραστηριότητα, πιθανότατα καθώς ο φλοιός της τεντωνόταν και έσπαγε κατά μήκος ρηγμάτων."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/dione/"
+      "source": "https://science.nasa.gov/saturn/moons/dione/",
+      "extraSources": [
+        "https://arxiv.org/abs/2205.07040"
+      ]
     },
     {
       "id": "dione-core",
@@ -85,7 +91,10 @@
           "scientist": "Η πυκνότητα της Διώνης υποδηλώνει ότι περίπου το ένα τρίτο της είναι πυκνός πυρήνας, πιθανώς από πυριτικά πετρώματα, με πάγο νερού από πάνω."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/dione/"
+      "source": "https://science.nasa.gov/saturn/moons/dione/",
+      "extraSources": [
+        "https://pages.uoregon.edu/jschombe/ast121/lectures/dione.html"
+      ]
     },
     {
       "id": "dione-spin",
@@ -93,15 +102,18 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Dione seems to have been turned exactly halfway around at some point. Why is a mystery.",
-          "scientist": "Dione seems to have spun exactly 180 degrees at some point, which remains a mystery."
+          "explorer": "Dione seems to have been turned around at some point. Why is not known.",
+          "scientist": "Dione appears to have been turned around at some point, so that the side now leading in its orbit once trailed. Why this happened is not known."
         },
         "el": {
-          "explorer": "Η Διώνη φαίνεται ότι κάποια στιγμή γύρισε ακριβώς κατά το μισό. Το γιατί είναι μυστήριο.",
-          "scientist": "Η Διώνη φαίνεται ότι κάποια στιγμή περιστράφηκε ακριβώς κατά 180 μοίρες, κάτι που παραμένει μυστήριο."
+          "explorer": "Η Διώνη φαίνεται ότι κάποια στιγμή γύρισε ανάποδα. Γιατί, δεν το ξέρουμε.",
+          "scientist": "Η Διώνη φαίνεται ότι κάποια στιγμή γύρισε ανάποδα, έτσι ώστε η πλευρά που τώρα προηγείται στην τροχιά της κάποτε ακολουθούσε. Γιατί συνέβη αυτό δεν είναι γνωστό."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/dione/"
+      "source": "https://science.nasa.gov/saturn/moons/dione/",
+      "extraSources": [
+        "https://pages.uoregon.edu/jschombe/ast121/lectures/dione.html"
+      ]
     }
   ],
   "didYouKnow": [
@@ -141,6 +153,9 @@
         "evidence": "inferred"
       }
     ],
-    "source": "https://science.nasa.gov/saturn/moons/dione/"
+    "source": "https://science.nasa.gov/saturn/moons/dione/",
+    "extraSources": [
+      "https://pages.uoregon.edu/jschombe/ast121/lectures/dione.html"
+    ]
   }
 }

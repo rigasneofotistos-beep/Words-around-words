@@ -42,7 +42,10 @@
           "scientist": "Η τροχιά της Φοίβης είναι ανάδρομη."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/phoebe/"
+      "source": "https://science.nasa.gov/saturn/moons/phoebe/",
+      "extraSources": [
+        "https://sci.esa.int/web/cassini-huygens/-/35163-phoebe"
+      ]
     },
     {
       "id": "phoebe-dark",
@@ -51,30 +54,37 @@
       "text": {
         "en": {
           "explorer": "Phoebe is very dark: it reflects only a little of the sunlight that hits it.",
-          "scientist": "Phoebe reflects only 6 percent of the sunlight it receives."
+          "scientist": "Phoebe reflects only about 6–10 percent of the sunlight it receives (estimates differ between sources)."
         },
         "el": {
-          "explorer": "Η Φοίβη είναι πολύ σκοτεινή: ανακλά μόνο λίγο από το φως του Ήλιου που πέφτει πάνω της.",
-          "scientist": "Η Φοίβη ανακλά μόνο το 6% του ηλιακού φωτός που δέχεται."
+          "explorer": "Η Φοίβη είναι πολύ σκοτεινή: ανακλά μόνο λίγο από το ηλιακό φως που πέφτει πάνω της.",
+          "scientist": "Η Φοίβη ανακλά μόνο περίπου το 6–10% του ηλιακού φωτός που δέχεται (οι εκτιμήσεις διαφέρουν ανάλογα με την πηγή)."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/phoebe/"
+      "source": "https://science.nasa.gov/saturn/moons/phoebe/",
+      "extraSources": [
+        "https://sos.noaa.gov/catalog/datasets/phoebe-saturns-moon/",
+        "https://sci.esa.int/web/cassini-huygens/-/35163-phoebe"
+      ]
     },
     {
       "id": "phoebe-ring",
-      "kind": "observed",
+      "kind": "inferred",
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Phoebe makes one of Saturn's rings.",
-          "scientist": "Phoebe is the source of one of Saturn's rings."
+          "explorer": "Phoebe probably supplies the dust for one of Saturn's rings.",
+          "scientist": "Phoebe orbits inside Saturn's huge, faint outer ring and is probably the source of its material."
         },
         "el": {
-          "explorer": "Η Φοίβη δημιουργεί έναν από τους δακτυλίους του Κρόνου.",
-          "scientist": "Η Φοίβη είναι η πηγή ενός από τους δακτυλίους του Κρόνου."
+          "explorer": "Η Φοίβη πιθανότατα δίνει τη σκόνη για έναν από τους δακτυλίους του Κρόνου.",
+          "scientist": "Η Φοίβη κινείται μέσα στον τεράστιο, αμυδρό εξωτερικό δακτύλιο του Κρόνου και πιθανότατα είναι η πηγή του υλικού του."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/facts/"
+      "source": "https://science.nasa.gov/saturn/moons/facts/",
+      "extraSources": [
+        "https://spitzer.caltech.edu/news/ssc2009-19-nasa-space-telescope-discovers-largest-ring-around-saturn"
+      ]
     },
     {
       "id": "phoebe-origin",
@@ -90,7 +100,10 @@
           "scientist": "Η Φοίβη πιθανότατα είναι σώμα που αιχμαλωτίστηκε. Κάποιοι επιστήμονες πιστεύουν ότι ίσως είναι αιχμαλωτισμένος Κένταυρος, σώμα που πιστεύεται ότι μετακινήθηκε προς τα μέσα από τη Ζώνη Kuiper."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/phoebe/"
+      "source": "https://science.nasa.gov/saturn/moons/phoebe/",
+      "extraSources": [
+        "https://sci.esa.int/web/cassini-huygens/-/35163-phoebe"
+      ]
     }
   ],
   "didYouKnow": [

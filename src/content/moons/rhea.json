@@ -56,7 +56,10 @@
           "scientist": "Το 2010 το Cassini εντόπισε μια πολύ λεπτή ατμόσφαιρα, εξώσφαιρα, από οξυγόνο και διοξείδιο του άνθρακα. Το οξυγόνο φαίνεται να προέρχεται από το μαγνητικό πεδίο του Κρόνου που σαρώνει τη Ρέα· η πηγή του διοξειδίου του άνθρακα είναι λιγότερο βέβαιη."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/rhea/"
+      "source": "https://science.nasa.gov/saturn/moons/rhea/",
+      "extraSources": [
+        "https://sci.esa.int/web/cassini-huygens/-/48070-teolis-b-d-et-al-2010"
+      ]
     },
     {
       "id": "rhea-composition",
@@ -72,7 +75,10 @@
           "scientist": "Η πυκνότητα της Ρέας υποδηλώνει ότι είναι περίπου τρία τέταρτα πάγος και ένα τέταρτο πέτρωμα, που θεωρείται ότι είναι ομοιογενές μείγμα και όχι ξεχωριστά στρώματα."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/rhea/"
+      "source": "https://science.nasa.gov/saturn/moons/rhea/",
+      "extraSources": [
+        "https://earthref.org/ERR/98342/"
+      ]
     },
     {
       "id": "rhea-rings",
@@ -80,15 +86,18 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Rhea might have a thin ring of its own, but this has not been confirmed.",
-          "scientist": "In 2008 Cassini found evidence of material orbiting Rhea: a broad debris disk and at least one ring appear to have been detected. This has not been confirmed."
+          "explorer": "Scientists once thought Rhea might have a thin ring of its own, but a later search found none.",
+          "scientist": "In 2008 Cassini found signs that material might orbit Rhea, possibly as rings. A dedicated imaging search in 2010 found no such material, so Rhea probably has no rings."
         },
         "el": {
-          "explorer": "Η Ρέα ίσως έχει δικό της λεπτό δακτύλιο, αλλά αυτό δεν έχει επιβεβαιωθεί.",
-          "scientist": "Το 2008 το Cassini βρήκε ενδείξεις υλικού σε τροχιά γύρω από τη Ρέα: φαίνεται ότι εντοπίστηκαν ένας ευρύς δίσκος συντριμμάτων και τουλάχιστον ένας δακτύλιος. Αυτό δεν έχει επιβεβαιωθεί."
+          "explorer": "Κάποτε οι επιστήμονες πίστευαν ότι η Ρέα ίσως έχει έναν δικό της λεπτό δακτύλιο, αλλά μια μεταγενέστερη αναζήτηση δεν βρήκε κανέναν.",
+          "scientist": "Το 2008 το Cassini βρήκε ενδείξεις ότι ίσως υπάρχει υλικό σε τροχιά γύρω από τη Ρέα, πιθανώς δακτύλιοι. Μια ειδική αναζήτηση με εικόνες το 2010 δεν βρήκε τέτοιο υλικό, οπότε η Ρέα μάλλον δεν έχει δακτυλίους."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/rhea/"
+      "source": "https://science.nasa.gov/saturn/moons/rhea/",
+      "extraSources": [
+        "https://arxiv.org/abs/1008.1764"
+      ]
     }
   ],
   "didYouKnow": [

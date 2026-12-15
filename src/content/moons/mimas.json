@@ -7,11 +7,11 @@
   "summary": {
     "en": {
       "explorer": "Mimas is a small, icy moon of Saturn with one giant crater, Herschel, which makes it look a bit like the Death Star from Star Wars.",
-      "scientist": "Mimas is a small moon whose low density suggests it is made almost entirely of water ice. It is dominated by Herschel, a 130 km crater from an impact that probably came close to breaking the moon apart."
+      "scientist": "Mimas is a small moon whose low density suggests it is made mainly of water ice. It is dominated by Herschel, a 130 km crater from an impact that probably came close to breaking the moon apart."
     },
     "el": {
       "explorer": "Ο Μίμας είναι ένας μικρός, παγωμένος δορυφόρος του Κρόνου με έναν τεράστιο κρατήρα, τον Herschel, που τον κάνει να μοιάζει λίγο με το «Άστρο του Θανάτου» από τον Πόλεμο των Άστρων.",
-      "scientist": "Ο Μίμας είναι ένας μικρός δορυφόρος του οποίου η χαμηλή πυκνότητα υποδηλώνει ότι αποτελείται σχεδόν εξ ολοκλήρου από πάγο νερού. Κυριαρχεί σε αυτόν ο Herschel, ένας κρατήρας 130 km από μια πρόσκρουση που πιθανότατα παραλίγο να διαλύσει τον δορυφόρο."
+      "scientist": "Ο Μίμας είναι ένας μικρός δορυφόρος, του οποίου η χαμηλή πυκνότητα υποδηλώνει ότι αποτελείται κυρίως από πάγο νερού. Κυριαρχεί ο Herschel, ένας κρατήρας 130 km από μια πρόσκρουση που πιθανότατα παραλίγο να διαλύσει τον δορυφόρο."
     }
   },
   "missions": [
@@ -56,7 +56,10 @@
           "scientist": "Ο κρατήρας Herschel έχει διάμετρο περίπου 130 km."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/mimas/"
+      "source": "https://science.nasa.gov/saturn/moons/mimas/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia06582-herschel-dead-on/"
+      ]
     },
     {
       "id": "mimas-impact",
@@ -72,7 +75,10 @@
           "scientist": "Η πρόσκρουση που δημιούργησε τον Herschel πιθανότατα παραλίγο να θρυμματίσει τον Μίμαντα."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/mimas/"
+      "source": "https://science.nasa.gov/saturn/moons/mimas/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia06582-herschel-dead-on/"
+      ]
     },
     {
       "id": "mimas-ice",
@@ -80,15 +86,18 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Mimas is probably made almost completely of water ice.",
-          "scientist": "Mimas's low density suggests it consists almost entirely of water ice."
+          "explorer": "Mimas is probably made mostly of water ice.",
+          "scientist": "Mimas's low density suggests it is made mainly of water ice, with only a small amount of rock."
         },
         "el": {
-          "explorer": "Ο Μίμας πιθανότατα αποτελείται σχεδόν εξ ολοκλήρου από πάγο νερού.",
-          "scientist": "Η χαμηλή πυκνότητα του Μίμαντα υποδηλώνει ότι αποτελείται σχεδόν εξ ολοκλήρου από πάγο νερού."
+          "explorer": "Ο Μίμας πιθανότατα αποτελείται κυρίως από πάγο νερού.",
+          "scientist": "Η χαμηλή πυκνότητα του Μίμα υποδηλώνει ότι αποτελείται κυρίως από πάγο νερού, με μόνο λίγα πετρώματα."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/mimas/"
+      "source": "https://science.nasa.gov/saturn/moons/mimas/",
+      "extraSources": [
+        "https://sos.noaa.gov/catalog/datasets/mimas-saturns-moon/"
+      ]
     },
     {
       "id": "mimas-ocean",
@@ -96,15 +105,19 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Mimas might hide an ocean under its ice, or it might just have an oddly shaped icy core. Scientists are not sure.",
-          "scientist": "Cassini scientists found evidence that Mimas may have a subsurface ocean, or at least a football-shaped water-ice core. Yet Mimas appears to be frozen solid, which is puzzling."
+          "explorer": "Mimas might hide a young ocean under its ice. Recent studies point that way, but scientists are not certain.",
+          "scientist": "Cassini measurements of Mimas's wobble pointed either to an oddly shaped core or to a hidden ocean. A 2024 study of its orbit favours a young global ocean beneath the ice, even though the surface shows no signs of geological activity."
         },
         "el": {
-          "explorer": "Ο Μίμας ίσως κρύβει ωκεανό κάτω από τον πάγο του ή ίσως έχει απλώς έναν πυρήνα πάγου με παράξενο σχήμα. Οι επιστήμονες δεν είναι σίγουροι.",
-          "scientist": "Επιστήμονες του Cassini βρήκαν ενδείξεις ότι ο Μίμας ίσως έχει υπόγειο ωκεανό ή τουλάχιστον έναν πυρήνα πάγου σε σχήμα μπάλας του ράγκμπι. Ωστόσο ο Μίμας φαίνεται να είναι εντελώς παγωμένος, κάτι που προκαλεί απορία."
+          "explorer": "Ο Μίμας ίσως κρύβει έναν νέο ωκεανό κάτω από τον πάγο του. Πρόσφατες μελέτες δείχνουν προς αυτή την κατεύθυνση, αλλά οι επιστήμονες δεν είναι βέβαιοι.",
+          "scientist": "Οι μετρήσεις του Cassini για την ταλάντωση του Μίμα έδειχναν είτε πυρήνα με παράξενο σχήμα είτε κρυμμένο ωκεανό. Μια μελέτη του 2024 για την τροχιά του ευνοεί έναν νέο, παγκόσμιο ωκεανό κάτω από τον πάγο, παρόλο που η επιφάνεια δεν δείχνει σημάδια γεωλογικής δραστηριότητας."
         }
       },
-      "source": "https://science.nasa.gov/saturn/moons/facts/"
+      "source": "https://science.nasa.gov/saturn/moons/facts/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/news/saturn-moon-may-hide-a-fossil-core-or-an-ocean",
+        "https://www.qmul.ac.uk/news/latest-news/2024/se/mimas-surprise-tiny-moon-holds-young-ocean-beneath-icy-shell.html"
+      ]
     }
   ],
   "didYouKnow": [

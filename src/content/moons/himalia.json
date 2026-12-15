@@ -42,7 +42,10 @@
           "scientist": "Η Ιμαλία είναι ο πιο φωτεινός από τους εξωτερικούς δορυφόρους του Δία."
         }
       },
-      "source": "https://science.nasa.gov/photojournal/himalia-a-small-moon-of-jupiter"
+      "source": "https://science.nasa.gov/photojournal/himalia-a-small-moon-of-jupiter",
+      "extraSources": [
+        "https://spaceflightnow.com/news/n0101/24cassini/index.html"
+      ]
     },
     {
       "id": "himalia-shape",
@@ -58,7 +61,10 @@
           "scientist": "Οι εικόνες του Cassini δείχνουν ότι η Ιμαλία πιθανότατα έχει μη σφαιρικό σχήμα."
         }
       },
-      "source": "https://science.nasa.gov/photojournal/himalia-a-small-moon-of-jupiter"
+      "source": "https://science.nasa.gov/photojournal/himalia-a-small-moon-of-jupiter",
+      "extraSources": [
+        "https://spaceflightnow.com/news/n0101/24cassini/index.html"
+      ]
     },
     {
       "id": "himalia-origin",
@@ -74,7 +80,10 @@
           "scientist": "Οι επιστήμονες πιστεύουν ότι η Ιμαλία είναι σώμα που αιχμαλωτίστηκε σε τροχιά γύρω από τον Δία, πιθανότατα ένας ακανόνιστος αστεροειδής. Αυτό δεν έχει επιβεβαιωθεί."
         }
       },
-      "source": "https://science.nasa.gov/photojournal/himalia-a-small-moon-of-jupiter"
+      "source": "https://science.nasa.gov/photojournal/himalia-a-small-moon-of-jupiter",
+      "extraSources": [
+        "https://spaceflightnow.com/news/n0101/24cassini/index.html"
+      ]
     }
   ],
   "didYouKnow": [

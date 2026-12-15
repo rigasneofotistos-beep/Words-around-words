@@ -27,6 +27,7 @@ The app is a separate static site; the portfolio links to it.
 - **Approval rule (owner, 2026-12-15):** a claim may be set to `approved` only if it comes from a legitimate source AND a second,
   independent source confirms it (put that URL in `extraSources`). Uranus/Neptune batch: 37 of 38 passed after a deeper search (JPL captions, NSSDC, Planetary Society,
   peer-reviewed papers/arXiv, Open University). Only `larissa-future` stays `proposed` (recheck): no source names Larissa's fate directly.
+  2026-12-15: all earlier single-source approvals (75 claims, 4 interiors) now have a second source; ~30 were reworded to match both sources.
   Britannica, PMC, ADS, Nature and Elsevier pages block the fetch tool; arXiv and NTRS work.
 - **Greek not yet reviewed** (as of 2026-12-15): the owner has not checked any Greek text yet. Contested examples: oceans on Callisto, Dione and Mimas,
   and on Triton, Ariel and Miranda. The Mercury/Venus "why no moons" lines are tagged `hypothesis` for now.

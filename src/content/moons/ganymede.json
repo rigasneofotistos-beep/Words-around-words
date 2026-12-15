@@ -72,7 +72,11 @@
           "scientist": "Ο Γανυμήδης είναι ο μόνος γνωστός δορυφόρος με δικό του μαγνητικό πεδίο, που ανακάλυψε το Galileo το 1996. Το πεδίο δημιουργεί σέλας: λωρίδες φωτεινού, ηλεκτρισμένου αερίου γύρω από τους πόλους."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/news/news.php?feature=5334",
+        "https://www.esa.int/Science_Exploration/Space_Science/Juice/Spotlight_on_Ganymede_Juice_s_primary_target"
+      ]
     },
     {
       "id": "ganymede-oxygen",
@@ -88,7 +92,10 @@
           "scientist": "Το Hubble βρήκε ενδείξεις λεπτής ατμόσφαιρας οξυγόνου. Οι ερευνητές πιστεύουν ότι το οξυγόνο προέρχεται από την παγωμένη επιφάνεια του Γανυμήδη."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+      "extraSources": [
+        "https://www.eurekalert.org/news-releases/1012166"
+      ]
     },
     {
       "id": "ganymede-ocean",
@@ -97,14 +104,17 @@
       "text": {
         "en": {
           "explorer": "There is strong evidence for a salty ocean deep under Ganymede's ice. It may hold more water than all of Earth's surface.",
-          "scientist": "Hubble observed Ganymede's aurorae rocking less than expected as Jupiter's magnetic field changed, which suggests a subsurface saltwater ocean. The ocean is estimated to be about 100 km thick, under roughly 150 km of ice, and is thought to contain more water than all of Earth's surface water."
+          "scientist": "Hubble observed Ganymede's aurorae rocking less than expected as Jupiter's magnetic field changed, which suggests a subsurface saltwater ocean. The ocean may be up to about 100 km thick, under roughly 150 km of ice, and is thought to contain more water than all of Earth's surface water."
         },
         "el": {
-          "explorer": "Υπάρχουν ισχυρές ενδείξεις για αλμυρό ωκεανό βαθιά κάτω από τον πάγο του Γανυμήδη. Ίσως έχει περισσότερο νερό από όλο το νερό στην επιφάνεια της Γης.",
-          "scientist": "Το Hubble παρατήρησε ότι το σέλας του Γανυμήδη ταλαντεύεται λιγότερο από το αναμενόμενο όταν αλλάζει το μαγνητικό πεδίο του Δία, κάτι που υποδηλώνει υπόγειο ωκεανό αλμυρού νερού. Ο ωκεανός εκτιμάται ότι έχει πάχος περίπου 100 km, κάτω από περίπου 150 km πάγου, και πιστεύεται ότι περιέχει περισσότερο νερό από όλο το επιφανειακό νερό της Γης."
+          "explorer": "Υπάρχουν ισχυρά στοιχεία για έναν αλμυρό ωκεανό βαθιά κάτω από τον πάγο του Γανυμήδη. Ίσως περιέχει περισσότερο νερό από όλο το νερό στην επιφάνεια της Γης.",
+          "scientist": "Το Hubble παρατήρησε ότι το σέλας του Γανυμήδη ταλαντευόταν λιγότερο από το αναμενόμενο όταν άλλαζε το μαγνητικό πεδίο του Δία, κάτι που υποδηλώνει υπόγειο ωκεανό αλμυρού νερού. Ο ωκεανός ίσως έχει πάχος έως περίπου 100 km, κάτω από περίπου 150 km πάγου, και θεωρείται ότι περιέχει περισσότερο νερό από όλο το νερό της επιφάνειας της Γης."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+      "extraSources": [
+        "https://spaceflightnow.com/2015/03/13/hubble-observations-reveal-ocean-on-ganymede/"
+      ]
     },
     {
       "id": "ganymede-interior",
@@ -112,15 +122,19 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Inside, Ganymede has layers: a metal core, a rocky mantle and a thick shell of ice.",
-          "scientist": "Ganymede has three main layers: a metallic iron core, which generates the magnetic field, a rocky mantle and an ice shell."
+          "explorer": "Inside, Ganymede has layers: a metal core, a mantle of rock and ice, a salty ocean and a thick shell of ice.",
+          "scientist": "Ganymede is differentiated: an iron-rich core, probably liquid, which generates the magnetic field; a mantle of rock and ice; a salty ocean; and an outer ice shell."
         },
         "el": {
-          "explorer": "Στο εσωτερικό του ο Γανυμήδης έχει στρώματα: μεταλλικό πυρήνα, βραχώδη μανδύα και ένα παχύ κέλυφος πάγου.",
-          "scientist": "Ο Γανυμήδης έχει τρία κύρια στρώματα: μεταλλικό σιδερένιο πυρήνα, που παράγει το μαγνητικό πεδίο, βραχώδη μανδύα και κέλυφος πάγου."
+          "explorer": "Στο εσωτερικό του ο Γανυμήδης έχει στρώματα: μεταλλικό πυρήνα, μανδύα από πέτρωμα και πάγο, αλμυρό ωκεανό και ένα παχύ κέλυφος πάγου.",
+          "scientist": "Ο Γανυμήδης είναι διαφοροποιημένος: πυρήνας πλούσιος σε σίδηρο, πιθανότατα υγρός, που δημιουργεί το μαγνητικό πεδίο· μανδύας από πέτρωμα και πάγο· αλμυρός ωκεανός· και εξωτερικό κέλυφος πάγου."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/moons/ganymede/"
+      "source": "https://science.nasa.gov/jupiter/moons/ganymede/",
+      "extraSources": [
+        "https://www.esa.int/Science_Exploration/Space_Science/Juice/Spotlight_on_Ganymede_Juice_s_primary_target",
+        "https://arxiv.org/html/2511.18776v1"
+      ]
     },
     {
       "id": "ganymede-habitability",
@@ -136,7 +150,10 @@
           "scientist": "Ένα μοντέλο του 2014 υποστήριξε την ιδέα ότι πρωτόγονη ζωή ίσως είναι δυνατή στον ωκεανό του Γανυμήδη. Δεν έχει εντοπιστεί ζωή."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/",
+      "extraSources": [
+        "https://www.abc.net.au/science/articles/2014/05/05/3997934.htm"
+      ]
     }
   ],
   "didYouKnow": [

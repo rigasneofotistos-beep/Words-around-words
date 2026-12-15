@@ -613,5 +613,93 @@
       "title": "Who checked what",
       "body": "The data pipeline was built and checked against the JPL tables. The statements about each moon were researched with sources and then reviewed and approved one by one by the project's author, an astronomy educator. Statements still waiting for review are marked."
     }
+  },
+  "teachers": {
+    "title": "For teachers",
+    "intro": "Worlds Around Worlds is free to use in class, with no accounts and no data collection. It works on school computers, tablets and phones, in Greek and in English.",
+    "guide": {
+      "title": "One-page guide",
+      "body": "Who it is for: students aged 10–14. Two reading levels: Explorer (simpler texts) and Scientist (more detail, uncertainties shown). Switch level and language at the top of any page.\n\nWhat students can do:\n• Planets → moons: open a planet, watch its moons orbit, open a moon's profile.\n• Moon profiles: size compared with familiar things, a weight calculator, statements tagged observed / inferred / hypothesis with sources, an interior drawing (only where scientists have data), missions.\n• All moons and Compare: filter and compare moons side by side. A comparison's link can be shared with the class.\n• Quiz: a moon's quiz unlocks when the student visits its page; theme quizzes unlock after several visits. Every answer has an explanation. There is no timer.\n• Build a moon: choose a planet, distance, size and make-up; the app calculates what would happen and shows the formula.\n• Mission log: badges and progress, stored only on that device.\n\nTips: students sharing a computer share the same progress, which can be cleared in the Mission log. All values come from NASA/JPL; see About for the method and limits. The models are simplified and say so."
+    },
+    "lessonsTitle": "Three lesson ideas (45 minutes each)",
+    "worksheetLink": "Printable worksheet {n}",
+    "lesson1": {
+      "title": "1. A family of worlds: size and scale",
+      "goal": "Students compare moon sizes with each other and with familiar objects, and use real data to order them.",
+      "steps": "Starter (5 min): ask \"How big is the biggest moon?\" Collect guesses on the board.\nExplore (15 min): in pairs, open All moons, sort by size, and open three moons of different planets. Look at the size comparison on each profile.\nActivity (15 min): Worksheet 1, Moon passport: each pair completes a passport for one moon using its profile.\nCompare (5 min): use Compare to put the class's chosen moons side by side on the board.\nClose (5 min): which guess was closest? Why do some small moons look like potatoes?"
+    },
+    "lesson2": {
+      "title": "2. How do we know? Observed, inferred or hypothesis",
+      "goal": "Students tell apart what has been measured, what is inferred from evidence, and what is still an idea, and see that scientists cite sources.",
+      "steps": "Starter (5 min): \"Europa has an ocean.\" Has anyone seen it? How could we know?\nExplore (10 min): open Europa and Enceladus. Read the statements and their tags. Open a source link together.\nActivity (15 min): Worksheet 2: students decide for each statement and write one reason.\nCheck (10 min): compare answers with the tags in the app (the answer key is on the second page). Discuss the hardest ones.\nClose (5 min): try the Evidence detective quiz (unlocks after visiting 5 moons)."
+    },
+    "lesson3": {
+      "title": "3. Build a moon: gravity and orbits",
+      "goal": "Students predict, then test, how distance and size change a moon's orbit time and gravity, and meet the ideas of tidal break-up and of a planet's reach.",
+      "steps": "Starter (5 min): watch Jupiter's moons orbit at 10 days per second. Which moon is fastest? Why?\nPredict (5 min): Worksheet 3, first part: students write predictions.\nBuild (20 min): in Build a moon, students test their predictions: move the moon closer and farther, make it bigger and smaller, change what it is made of. They fill in the table.\nExplain (10 min): look at \"How do we know?\" for orbit time and the Roche limit. Why are Saturn's rings so close to Saturn?\nClose (5 min): download or print the moon cards for a class display."
+    },
+    "curriculum": {
+      "title": "Links to curricula",
+      "body": "The app fits topics found in school science curricula: the Solar System, the Earth–Moon system, gravity, and how scientists know things (evidence). The links below point to the official curriculum pages. They are described in general terms; check the current version for your class.",
+      "gr": "Greece: new science curricula (Institute of Educational Policy)",
+      "grUrl": "https://iep.edu.gr/",
+      "grNote": "to be verified",
+      "uk": "England: national curriculum, science",
+      "ukUrl": "https://www.gov.uk/",
+      "ukNote": "to be verified",
+      "us": "USA: Next Generation Science Standards",
+      "usUrl": "https://www.nextgenscience.org/",
+      "usNote": "to be verified"
+    },
+    "print": "Print",
+    "nameLine": "Name:",
+    "answerKey": "Answer key (for the teacher)",
+    "wsFooter": "Worlds Around Worlds · data: NASA/JPL · simplified for ages 10–14",
+    "ws1": {
+      "title": "Moon passport",
+      "intro": "Choose a moon. Use its page in the app to fill in its passport.",
+      "f": {
+        "moon": "Moon's name",
+        "planet": "Planet it orbits",
+        "diameter": "Diameter (km)",
+        "gravity": "Surface gravity (m/s²)",
+        "period": "Time for one orbit",
+        "discovered": "Discovered (year and by whom)",
+        "observed": "One OBSERVED fact",
+        "inferred": "One INFERRED fact",
+        "hypothesis": "One HYPOTHESIS",
+        "source": "Where does the information come from? (source)",
+        "draw": "Draw your moon here, or stick its moon card."
+      }
+    },
+    "ws2": {
+      "title": "Observed, inferred or hypothesis?",
+      "intro": "Read each statement. Tick: observed (measured or seen), inferred (strong evidence, not seen directly) or hypothesis (an idea not yet confirmed).",
+      "statement": "Statement",
+      "why": "Choose one statement. Why did you decide that?"
+    },
+    "ws3": {
+      "title": "Build a moon",
+      "intro": "Predict first, then test in Build a moon.",
+      "before": "My predictions",
+      "f": {
+        "p1": "If I move my moon farther from the planet, its orbit time will…",
+        "p2": "If I make my moon bigger, its gravity will…",
+        "p3": "If a moon is very close to its planet, it might…",
+        "reflect": "Which prediction was right? What surprised you?"
+      },
+      "build": "My moon",
+      "row": {
+        "planet": "Planet",
+        "distance": "Distance (km)",
+        "radius": "Radius (km)",
+        "composition": "Made of",
+        "period": "Time for one orbit",
+        "gravity": "Surface gravity",
+        "roche": "Would tides tear it apart?",
+        "hill": "Can the planet hold on to it?",
+        "locked": "Same side always facing the planet?"
+      }
+    }
   }
 }

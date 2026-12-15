@@ -39,3 +39,8 @@
     scroll-behavior: auto !important;
   }
 }
+
+@media print {
+  html, body { background: #fff !important; color: #000 !important; }
+  .worksheet { max-width: none; }
+}

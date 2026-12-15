@@ -31,6 +31,8 @@ export function AppShell() {
           </Link>
           <nav aria-label={t('nav.menu')} className="flex gap-1">
             <NavLink to="/" end className={navClass}>{t('nav.home')}</NavLink>
+            <NavLink to="/moons" className={navClass}>{t('nav.moons')}</NavLink>
+            <NavLink to="/compare" className={navClass}>{t('nav.compare')}</NavLink>
             <NavLink to="/sources" className={navClass}>{t('nav.sources')}</NavLink>
           </nav>
           <div className="order-last w-full sm:order-none sm:w-auto">

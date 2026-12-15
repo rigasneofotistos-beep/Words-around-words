@@ -5,7 +5,7 @@
 | 0 | Plan: information architecture, components, data schema, moon list, questions | done (2026-12-14) |
 | 1 | Data pipeline, routing, i18n, theme, layout, home page with planet picker | done (approved 2026-12-15) |
 | 2 | Moon profiles: hero image, key facts, Explorer/Scientist text, claims panel, size comparison against the Moon and a chosen country (Natural Earth, equal-area projection), weight calculator (mass vs weight in both modes), "Did you know?", interior schematic | done 2026-12-15: all 30 moons have content; last batch (Uranus, Neptune) awaiting tag review |
-| 3 | 2D orbit view with play/pause and speed, true vs log scale, compare tool, filters | |
+| 3 | 2D orbit view with play/pause and speed, true vs log scale, compare tool, filters | done 2026-12-15, awaiting review |
 | 4 | Quiz with unlocking, badges, mission log | |
 | 5 | Build your own moon (Kepler III, Roche limit, Hill radius, tidal locking), PNG moon card | |
 | 6 | Teacher corner, About/methodology, performance + accessibility pass, final data review | |

@@ -5,6 +5,7 @@ import { PlanetDisc } from '../components/planet/PlanetDisc';
 import { FactValue } from '../components/data/FactValue';
 import { formatDate } from '../lib/format';
 import { NotFoundPage } from './NotFoundPage';
+import { OrbitView } from '../components/planet/OrbitView';
 
 export function PlanetPage() {
   const { planetId = '' } = useParams();
@@ -46,7 +47,7 @@ export function PlanetPage() {
           </li>
         ))}
       </ul>
-      <p className="mt-8 rounded-lg border border-dashed border-space-600 p-4 text-sm text-ink-muted">{t('planet.orbitSoon')}</p>
+      {list.length > 0 && <OrbitView planet={planet} moons={list} />}
     </>
   );
 }

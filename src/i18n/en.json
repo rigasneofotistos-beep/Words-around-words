@@ -7,7 +7,9 @@
     "skip": "Skip to content",
     "home": "Planets",
     "sources": "Sources & Credits",
-    "menu": "Main menu"
+    "menu": "Main menu",
+    "moons": "All moons",
+    "compare": "Compare"
   },
   "settings": {
     "language": "Language",
@@ -324,5 +326,65 @@
     "none": "Nothing found",
     "moonOf": "moon of {planetOf}",
     "planet": "planet"
+  },
+  "orbit": {
+    "title": "Orbits",
+    "intro": "Watch the moons go around. Tap a moon to open its page. Seen from above; tilts of the orbits are not shown.",
+    "play": "Play",
+    "pause": "Pause",
+    "speed": "Speed",
+    "speedOpt_one": "{count} day per second",
+    "speedOpt_other": "{count} days per second",
+    "scale": "Scale",
+    "scale_log": "Fit all",
+    "scale_true": "True distances",
+    "elapsed": "{days} days",
+    "alt_one": "Diagram of {count} moon orbiting the planet",
+    "alt_other": "Diagram of {count} moons orbiting the planet",
+    "captionLog": "\"Fit all\": distances are squeezed (logarithmic scale) so near and far moons fit together. The planet is not to scale.",
+    "captionTrue": "True distances: orbits and the planet are drawn to the same scale. Moons very close to the planet crowd together, so their names are hidden; switch to \"Fit all\" to see them.",
+    "captionCommon": "Orbit shapes and periods come from JPL. Starting positions are illustrative, not where the moons are today. ↻ = moves backwards (retrograde)."
+  },
+  "compare": {
+    "title": "Compare moons",
+    "intro": "Pick up to three moons and compare their size, gravity and orbits. You can share this page's link.",
+    "slot": "Moon {n}",
+    "none": "(none)",
+    "sizeTitle": "Size, to scale",
+    "sizeAlt": "The chosen moons drawn to scale next to each other",
+    "sizeCaption": "Discs are drawn to the same scale using each moon's mean radius. A dashed ring marks a moon too small to see.",
+    "tableCaption": "Comparison of the chosen moons",
+    "property": "Property",
+    "direction": "Direction of orbit",
+    "prograde": "Same way as the planet spins",
+    "retrograde": "Backwards (retrograde)"
+  },
+  "explore": {
+    "title": "All moons",
+    "intro": "Find moons by planet, size or features.",
+    "name": "Name",
+    "planet": "Planet",
+    "all": "All planets",
+    "minSize": "Size",
+    "any": "Any size",
+    "radiusAtLeast": "Radius ≥ {km} km",
+    "sort": "Sort by",
+    "sort_size": "Size (largest first)",
+    "sort_distance": "Distance from planet",
+    "sort_discovered": "Year discovered",
+    "sort_name": "Name",
+    "features": "Features (show moons that have all selected)",
+    "tag": {
+      "rocky": "Rocky",
+      "icy": "Icy",
+      "ocean": "Ocean (likely)",
+      "volcanic": "Volcanoes",
+      "atmosphere": "Thick atmosphere",
+      "irregular": "Irregular shape"
+    },
+    "count_one": "{count} moon",
+    "count_other": "{count} moons",
+    "reset": "Clear all filters",
+    "tagsNote": "Feature labels summarise each moon's profile; see each moon's page for the evidence and sources."
   }
 }

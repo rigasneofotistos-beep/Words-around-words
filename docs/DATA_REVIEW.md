@@ -117,5 +117,5 @@ Generated 2026-12-15 by checking src/data and src/content. Re-run before each re
 - Moon-builder model constants: Roche coefficient 2.44 (fluid) and 2^(1/3) (rigid), stability at ~½ Hill radius: textbook approximations, no source stored.
 - Feature tags on the All moons page (rocky, icy, ocean, …): chosen by us from each profile, not reviewed by the owner.
 - Greek texts: not yet reviewed by the owner.
-- Curriculum links on the teacher page: see the Phase 6 report.
+- Curriculum links: gov.uk and nextgenscience.org pages read and confirmed. Greece: the ΦΕΚ numbers and contents were read on an unofficial mirror (e-nomothesia.gr), not on et.gr; the link goes to the ΙΕΠ landing page, which has no per-subject curricula.
 - Moons with no picture (no verified image found): puck, sycorax, larissa.

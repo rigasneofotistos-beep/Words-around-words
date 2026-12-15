@@ -43,6 +43,7 @@ export function TeachersPage() {
           </li>
         ))}
       </ul>
+      <p className="mt-2 text-xs text-ink-muted">{t('teachers.curriculum.checked')}</p>
       <p className="mt-8 text-sm"><Link to="/about" className="text-accent hover:underline">{t('nav.about')}</Link></p>
     </article>
   );

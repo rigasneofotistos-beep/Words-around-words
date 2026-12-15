@@ -50,7 +50,7 @@
     {
       "id": "enceladus-plumes",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Jets of icy water and gas shoot out from cracks near Enceladus's south pole.",
@@ -66,7 +66,7 @@
     {
       "id": "enceladus-ocean",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Under the ice there is an ocean that covers the whole moon. Scientists worked this out from how Enceladus wobbles.",
@@ -82,7 +82,7 @@
     {
       "id": "enceladus-vents",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "There are probably hot springs on the ocean floor, a bit like the ones deep in Earth's oceans.",
@@ -98,7 +98,7 @@
     {
       "id": "enceladus-habitability",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Enceladus has most of the ingredients that life needs, so it might be a place where life could exist. No life has been found.",
@@ -136,7 +136,7 @@
     }
   ],
   "interior": {
-    "review": "proposed",
+    "review": "approved",
     "layers": [
       {
         "key": "rockyCore",

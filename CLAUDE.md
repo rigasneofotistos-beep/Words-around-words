@@ -112,3 +112,10 @@ Vite + React + TypeScript + Tailwind v4. Static, no backend, no accounts, **no t
   "evidence" questions use only claims with `review: "approved"`. New data or approved claims add questions automatically.
 - Unlocking and badges are computed from `visited` + `quiz` in localStorage (`src/lib/progress.ts`); badges are not stored.
 - Greek quiz prompts avoid putting moon names in oblique cases (no «του Τιτάνα» templates): use "Δορυφόρος {moon}: …" forms.
+
+## Moon builder (Phase 5)
+- `src/lib/moonBuilder.ts`. Inputs only from data: planet GM, radius, orbital period (JPL); composition densities are
+  real moons' JPL densities (rocky = Io, mixed = Ganymede, icy = Tethys); G from NIST CODATA 2022 (`constants.G`).
+- Hill radius uses r_H = (GM_p T_p^2 / 12 pi^2)^(1/3) so no Sun mass is needed. Roche: rigid 2^(1/3) and fluid 2.44 coefficients.
+- Tidal locking is qualitative: compared with the farthest known locked regular moon of that planet (list in the file).
+- Created moons are saved in localStorage under `created` (max 20); "Clear my progress" removes them.

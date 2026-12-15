@@ -11,7 +11,8 @@
     "moons": "All moons",
     "compare": "Compare",
     "quiz": "Quiz",
-    "log": "Mission log"
+    "log": "Mission log",
+    "build": "Build a moon"
   },
   "settings": {
     "language": "Language",
@@ -502,5 +503,77 @@
         "how": "Finish the Ocean worlds quiz"
       }
     }
+  },
+  "builder": {
+    "title": "Build your own moon",
+    "intro": "Choose a planet, a distance, a size and what your moon is made of. The app uses real planet data and real physics to tell you what your moon would be like.",
+    "simplified": "Simplified model: real moons are more complicated.",
+    "inputs": "Your choices",
+    "name": "Name your moon",
+    "namePlaceholder": "e.g. Luna Nova",
+    "unnamed": "My moon",
+    "planet": "Host planet",
+    "distance": "Distance from the planet's centre",
+    "planetRadii": "{n} × planet radius",
+    "radius": "Radius",
+    "composition": "Made of",
+    "comp": {
+      "rocky": "Rock",
+      "mixed": "Rock and ice",
+      "icy": "Mostly ice"
+    },
+    "compLike": "like {moon}: {rho} g/cm³",
+    "zonesAlt": "Bar showing the danger zones from the planet's surface to the edge of its Hill sphere, with your moon's position",
+    "zonesCaption": "Red: breaks apart. Amber: might break apart. Green: safe. Grey: too far, the Sun would pull the moon away. The white line is your moon (log scale).",
+    "zoneSurface": "planet surface",
+    "zoneHill": "edge of Hill sphere",
+    "results": "What would happen?",
+    "insidePlanet": "Your moon would be inside {planet}! Move it farther out.",
+    "r": {
+      "period": "Time for one orbit",
+      "density": "Density",
+      "gravity": "Surface gravity",
+      "roche": "Would tides tear it apart?",
+      "hill": "Can the planet hold on to it?",
+      "locked": "Same side always facing the planet?"
+    },
+    "hours": "{n} hours",
+    "days": "{n} days",
+    "years": "{n} years",
+    "vsEarth": "{pct}% of Earth's",
+    "rocheInside": "Yes. It is inside the Roche limit: it would break apart and could form a ring.",
+    "rocheMaybe": "Maybe. A loosely packed moon would break apart here; a solid one could survive.",
+    "rocheSafe": "No. It is outside the Roche limit.",
+    "rocheValues": "Roche limit: about {rigid} (solid moon) to {fluid} (loose moon).",
+    "hillIn": "Yes. {planet} can hold it.",
+    "hillOut": "Probably not. It is beyond about half the Hill radius: {planet} couldn't hold it, and the Sun would pull it away.",
+    "hillValue": "About half the Hill radius: {half}.",
+    "lockedLikely": "Likely. Real moons at this distance or farther are locked, for example {moon}.",
+    "lockedUnsure": "Hard to say. It is farther out than this planet's known locked moons, so tides work more slowly here.",
+    "how": "How do we know?",
+    "formula": {
+      "period": "Kepler's third law: T = 2π √(a³ / GM)\na = distance from the centre of {planet}, GM = {planet}'s gravity constant (measured by JPL from spacecraft and moon orbits). The farther the moon, the longer its year.",
+      "density": "We use a real moon's measured density (JPL): rocky like Io, mixed rock and ice like Ganymede, icy like Tethys. Real moons can be more or less dense.",
+      "gravity": "Mass M = density × (4/3)πR³, then g = G·M / R²\nG = {G} m³/(kg·s²) (NIST, CODATA 2022). A bigger or denser moon pulls harder.",
+      "roche": "Roche limit: closer than this, the planet's tides pull harder on the near side of the moon than the moon's own gravity holds it together.\nSolid moon: d = Rp × (2ρp / ρm)^(1/3)\nLoose, fluid-like moon: d ≈ 2.44 × Rp × (ρp / ρm)^(1/3)\nRp = planet radius, ρp and ρm = planet and moon densities. Real moons are somewhere in between, so this is an estimate. Saturn's main rings lie inside its Roche limit.",
+      "hill": "Hill radius: r = (GM × T² / 12π²)^(1/3), from the planet's GM and the time it takes to orbit the Sun (T). Inside this region the planet's gravity wins over the Sun's. Moons are usually only stable out to about half of it (less for moons that orbit the normal way, a bit more for backwards ones).",
+      "locked": "Tides from the planet slowly slow a moon's spin until the same side always faces the planet. This works faster for moons that are close. Here we only compare with real moons: if your moon is at least as close as a known locked moon of this planet, it is likely locked too. It is a rough guess, not a calculation."
+    },
+    "download": "Download moon card (PNG)",
+    "print": "Print moon card",
+    "save": "Save on this device",
+    "yourMoons": "Your moons",
+    "delete": "Delete {name}",
+    "sources": "Planet data: JPL. Densities: real moons (JPL). G: NIST. See",
+    "cardAlt": "Moon card for {name}",
+    "cardMoonOf": "A made-up moon of {planet}",
+    "cardRocheInside": "Would break apart (inside Roche limit)",
+    "cardRocheMaybe": "Might break apart",
+    "cardRocheSafe": "Safe from tides",
+    "cardHillOut": "Too far: the planet couldn't hold it",
+    "cardHillIn": "Held by the planet",
+    "cardLockedLikely": "Likely tidally locked",
+    "cardLockedUnsure": "Hard to say",
+    "cardFooter": "Simplified model · Worlds Around Worlds · planet data: NASA/JPL"
   }
 }

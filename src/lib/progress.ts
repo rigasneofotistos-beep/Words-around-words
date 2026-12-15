@@ -31,6 +31,7 @@ export function saveQuizResult(quizId: string, score: number, total: number): vo
 export function resetProgress(): void {
   remove('visited');
   remove('quiz');
+  remove('created');
 }
 
 // --- unlocking ---

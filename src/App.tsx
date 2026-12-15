@@ -7,6 +7,7 @@ import { MoonPage } from './pages/MoonPage';
 import { SourcesPage } from './pages/SourcesPage';
 import { ExplorePage } from './pages/ExplorePage';
 import { ComparePage } from './pages/ComparePage';
+import { BuilderPage } from './pages/BuilderPage';
 import { QuizHubPage, QuizPage, MissionLogPage } from './pages/QuizPages';
 import { NotFoundPage } from './pages/NotFoundPage';
 
@@ -24,6 +25,7 @@ export default function App() {
             <Route path="compare" element={<ComparePage />} />
             <Route path="quiz" element={<QuizHubPage />} />
             <Route path="quiz/:kind/:id" element={<QuizPage />} />
+            <Route path="build" element={<BuilderPage />} />
             <Route path="log" element={<MissionLogPage />} />
             <Route path="sources" element={<SourcesPage />} />
             <Route path="*" element={<NotFoundPage />} />

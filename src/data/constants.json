@@ -9,5 +9,16 @@
       "retrieved": "2026-12-15"
     },
     "note": "Defined (exact) value. Used as 'Earth gravity' in the weight calculator."
+  },
+  "G": {
+    "value": 6.6743e-11,
+    "unit": "m^3/(kg s^2)",
+    "sigma": 1.5e-15,
+    "source": {
+      "id": "nist-G",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?bg",
+      "retrieved": "2026-12-15"
+    },
+    "note": "Newtonian constant of gravitation. Used in the moon builder to get a made-up moon's mass and surface gravity from its density and radius."
   }
 }

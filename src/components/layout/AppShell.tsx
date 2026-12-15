@@ -23,7 +23,7 @@ export function AppShell() {
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-amber focus:px-3 focus:py-2 focus:text-space-950">
         {t('nav.skip')}
       </a>
-      <header className="border-b border-space-700 bg-space-950/90 backdrop-blur sm:sticky sm:top-0 sm:z-40">
+      <header className="print:hidden border-b border-space-700 bg-space-950/90 backdrop-blur sm:sticky sm:top-0 sm:z-40">
         <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3">
           <Link to="/" className="mr-auto flex items-center gap-2 font-semibold tracking-tight">
             <img src="./favicon.svg" alt="" width={28} height={28} />
@@ -34,6 +34,7 @@ export function AppShell() {
             <NavLink to="/moons" className={navClass}>{t('nav.moons')}</NavLink>
             <NavLink to="/compare" className={navClass}>{t('nav.compare')}</NavLink>
             <NavLink to="/quiz" className={navClass}>{t('nav.quiz')}</NavLink>
+            <NavLink to="/build" className={navClass}>{t('nav.build')}</NavLink>
             <NavLink to="/log" className={navClass}>{t('nav.log')}</NavLink>
             <NavLink to="/sources" className={navClass}>{t('nav.sources')}</NavLink>
           </nav>
@@ -51,7 +52,7 @@ export function AppShell() {
         <Outlet />
       </main>
 
-      <footer className="border-t border-space-700 text-xs text-ink-muted">
+      <footer className="print:hidden border-t border-space-700 text-xs text-ink-muted">
         <div className="mx-auto max-w-5xl space-y-1 px-4 py-5">
           <p>{t('footer.independent')}</p>
           <p>{t('footer.privacy')}</p>

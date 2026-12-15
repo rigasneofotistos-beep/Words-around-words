@@ -7,7 +7,7 @@ import type { Moon, Planet, PlanetId, Quantity, SourceEntry } from './types';
 export const moons = moonsJson as Moon[];
 export const planets = planetsJson as Planet[];
 export const sources = sourcesJson.sources as SourceEntry[];
-export const constants = constantsJson as Record<'standardGravity', Quantity>;
+export const constants = constantsJson as Record<'standardGravity' | 'G', Quantity>;
 export const dataMeta = sourcesJson.meta as {
   generated: string;
   jplSatelliteTotal: number | null;

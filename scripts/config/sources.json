@@ -43,5 +43,10 @@
     "url": "https://www.naturalearthdata.com/",
     "file": null,
     "title": "Natural Earth — 1:50m countries and populated places (public domain)"
+  },
+  "nist-G": {
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?bg",
+    "file": null,
+    "title": "NIST CODATA 2022 — Newtonian constant of gravitation"
   }
 }

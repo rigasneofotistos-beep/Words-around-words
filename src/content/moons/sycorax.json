@@ -1,0 +1,97 @@
+{
+  "id": "sycorax",
+  "tags": [
+    "irregular"
+  ],
+  "image": null,
+  "summary": {
+    "en": {
+      "explorer": "Sycorax is a far-away moon of Uranus that goes around the planet backwards. It is reddish, unlike the grey moons near it.",
+      "scientist": "Sycorax is the largest of Uranus's irregular moons. It orbits retrograde, more than 20 times as far out as Oberon, and its light red colour differs from the grey of similar moons. Like Uranus's other distant moons, it is likely a captured asteroid."
+    },
+    "el": {
+      "explorer": "Η Συκόραξ είναι ένας μακρινός δορυφόρος του Ουρανού που γυρίζει γύρω από τον πλανήτη ανάποδα. Είναι κοκκινωπή, σε αντίθεση με τους γκρίζους δορυφόρους κοντά της.",
+      "scientist": "Η Συκόραξ είναι ο μεγαλύτερος από τους ακανόνιστους δορυφόρους του Ουρανού. Κινείται σε ανάδρομη τροχιά, πάνω από 20 φορές πιο μακριά από τον Όμπερον, και το ανοιχτό κόκκινο χρώμα της διαφέρει από το γκρίζο παρόμοιων δορυφόρων. Όπως οι άλλοι μακρινοί δορυφόροι του Ουρανού, πιθανότατα είναι αστεροειδής που αιχμαλωτίστηκε."
+    }
+  },
+  "missions": [
+    {
+      "name": "Hale Telescope (Palomar)",
+      "years": "1997",
+      "kind": "remote",
+      "agency": "",
+      "note": {
+        "en": "Ground-based telescope; discovered Sycorax",
+        "el": "Επίγειο τηλεσκόπιο· ανακάλυψε τη Συκόραξ"
+      },
+      "source": "https://science.nasa.gov/uranus/moons/sycorax/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "sycorax-retrograde",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Sycorax goes around Uranus backwards, very far from the planet.",
+          "scientist": "Sycorax orbits in the opposite direction from the regular moons and the planet's rotation, more than 20 times as far from Uranus as Oberon."
+        },
+        "el": {
+          "explorer": "Η Συκόραξ γυρίζει γύρω από τον Ουρανό ανάποδα, πολύ μακριά από τον πλανήτη.",
+          "scientist": "Η Συκόραξ κινείται αντίθετα από τους κανονικούς δορυφόρους και από την περιστροφή του πλανήτη, πάνω από 20 φορές πιο μακριά από τον Ουρανό σε σχέση με τον Όμπερον."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/sycorax/"
+    },
+    {
+      "id": "sycorax-colour",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Sycorax is light red, while similar moons are grey.",
+          "scientist": "Sycorax's light red colour differs from the grey of Setebos and Prospero."
+        },
+        "el": {
+          "explorer": "Η Συκόραξ είναι ανοιχτή κόκκινη, ενώ παρόμοιοι δορυφόροι είναι γκρίζοι.",
+          "scientist": "Το ανοιχτό κόκκινο χρώμα της Συκόραξ διαφέρει από το γκρίζο του Σέτεμπος και του Πρόσπερου."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/sycorax/"
+    },
+    {
+      "id": "sycorax-origin",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Sycorax is probably an asteroid that Uranus captured.",
+          "scientist": "Uranus's moons beyond Oberon are likely captured asteroids. Sycorax's orbit suggests a possible common origin with Setebos and Prospero."
+        },
+        "el": {
+          "explorer": "Η Συκόραξ πιθανότατα είναι αστεροειδής που «αιχμαλώτισε» ο Ουρανός.",
+          "scientist": "Οι δορυφόροι του Ουρανού πέρα από τον Όμπερον είναι πιθανότατα αστεροειδείς που αιχμαλωτίστηκαν. Η τροχιά της Συκόραξ υποδηλώνει πιθανή κοινή προέλευση με τον Σέτεμπος και τον Πρόσπερο."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/facts/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Sycorax was discovered in 1997 with the giant Hale Telescope at Palomar Observatory.",
+        "el": "Η Συκόραξ ανακαλύφθηκε το 1997 με το γιγάντιο τηλεσκόπιο Hale στο Αστεροσκοπείο Palomar."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/sycorax/"
+    },
+    {
+      "text": {
+        "en": "Sycorax is named after a witch, the mother of Caliban, in Shakespeare's The Tempest.",
+        "el": "Η Συκόραξ πήρε το όνομά της από μια μάγισσα, τη μητέρα του Κάλιμπαν, στην «Τρικυμία» του Σαίξπηρ."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/sycorax/"
+    }
+  ],
+  "interior": null
+}

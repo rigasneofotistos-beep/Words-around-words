@@ -1,0 +1,97 @@
+{
+  "id": "umbriel",
+  "tags": [
+    "icy"
+  ],
+  "image": "PIA00040",
+  "summary": {
+    "en": {
+      "explorer": "Umbriel is the darkest of Uranus's big moons. A mysterious bright ring sits on its dark surface.",
+      "scientist": "Umbriel is the darkest of Uranus's largest moons, reflecting only 16 percent of the light that strikes it. A bright ring about 140 km across, seen by Voyager 2, remains unexplained."
+    },
+    "el": {
+      "explorer": "Ο Ουμβριήλ είναι ο πιο σκοτεινός από τους μεγάλους δορυφόρους του Ουρανού. Στη σκοτεινή του επιφάνεια υπάρχει ένας μυστηριώδης φωτεινός δακτύλιος.",
+      "scientist": "Ο Ουμβριήλ είναι ο πιο σκοτεινός από τους μεγαλύτερους δορυφόρους του Ουρανού και ανακλά μόνο το 16% του φωτός που πέφτει πάνω του. Ένας φωτεινός δακτύλιος διαμέτρου περίπου 140 km, που είδε το Voyager 2, παραμένει ανεξήγητος."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 2",
+      "years": "1986",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Photographed Umbriel on 24 January 1986",
+        "el": "Φωτογράφισε τον Ουμβριήλ στις 24 Ιανουαρίου 1986"
+      },
+      "source": "https://science.nasa.gov/uranus/moons/umbriel/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "umbriel-dark",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Umbriel is the darkest of Uranus's big moons.",
+          "scientist": "Umbriel is the darkest of Uranus's largest moons; it reflects only 16 percent of the light that strikes its surface."
+        },
+        "el": {
+          "explorer": "Ο Ουμβριήλ είναι ο πιο σκοτεινός από τους μεγάλους δορυφόρους του Ουρανού.",
+          "scientist": "Ο Ουμβριήλ είναι ο πιο σκοτεινός από τους μεγαλύτερους δορυφόρους του Ουρανού· ανακλά μόνο το 16% του φωτός που πέφτει στην επιφάνειά του."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/umbriel/"
+    },
+    {
+      "id": "umbriel-ring",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "A bright ring stands out on Umbriel's dark surface.",
+          "scientist": "Voyager 2 images show a distinctive bright ring about 140 km across."
+        },
+        "el": {
+          "explorer": "Ένας φωτεινός δακτύλιος ξεχωρίζει στη σκοτεινή επιφάνεια του Ουμβριήλ.",
+          "scientist": "Οι εικόνες του Voyager 2 δείχνουν έναν χαρακτηριστικό φωτεινό δακτύλιο διαμέτρου περίπου 140 km."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/umbriel/"
+    },
+    {
+      "id": "umbriel-ring-origin",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "The bright ring might be frost around a crater, but nobody knows for sure.",
+          "scientist": "It is unclear what created the ring, although it may be frost deposits associated with an impact crater. What darkened Umbriel's surface also remains a mystery."
+        },
+        "el": {
+          "explorer": "Ο φωτεινός δακτύλιος ίσως είναι πάχνη γύρω από έναν κρατήρα, αλλά κανείς δεν ξέρει σίγουρα.",
+          "scientist": "Δεν είναι σαφές τι δημιούργησε τον δακτύλιο, αν και ίσως πρόκειται για αποθέσεις πάχνης γύρω από έναν κρατήρα πρόσκρουσης. Το τι σκούρυνε την επιφάνεια του Ουμβριήλ παραμένει επίσης μυστήριο."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/umbriel/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Umbriel is named after a mischievous dark spirit in Alexander Pope's poem The Rape of the Lock.",
+        "el": "Ο Ουμβριήλ πήρε το όνομά του από ένα κακόβουλο σκοτεινό πνεύμα στο ποίημα του Alexander Pope «Η αρπαγή της μπούκλας»."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/umbriel/"
+    },
+    {
+      "text": {
+        "en": "Umbriel was discovered in 1851 by William Lassell, on the same night as Ariel.",
+        "el": "Ο Ουμβριήλ ανακαλύφθηκε το 1851 από τον William Lassell, την ίδια νύχτα με την Αριήλ."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/umbriel/"
+    }
+  ],
+  "interior": null
+}

@@ -1,0 +1,97 @@
+{
+  "id": "larissa",
+  "tags": [
+    "irregular"
+  ],
+  "image": null,
+  "summary": {
+    "en": {
+      "explorer": "Larissa is a small, dark, lumpy moon close to Neptune. It is slowly spiralling inward toward the planet.",
+      "scientist": "Larissa is a dark, irregularly shaped, heavily cratered inner moon of Neptune. Its nearly circular orbit is slowly shrinking, so it may eventually hit Neptune's atmosphere or be torn apart into a ring."
+    },
+    "el": {
+      "explorer": "Η Λάρισα είναι ένας μικρός, σκοτεινός, ακανόνιστος δορυφόρος κοντά στον Ποσειδώνα. Πλησιάζει σιγά σιγά τον πλανήτη σε σπειροειδή τροχιά.",
+      "scientist": "Η Λάρισα είναι ένας σκοτεινός, ακανόνιστος εσωτερικός δορυφόρος του Ποσειδώνα, γεμάτος κρατήρες. Η σχεδόν κυκλική τροχιά της μικραίνει σιγά σιγά, οπότε ίσως τελικά πέσει στην ατμόσφαιρα του Ποσειδώνα ή διαλυθεί σχηματίζοντας δακτύλιο."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 2",
+      "years": "1989",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Officially discovered Larissa in 1989",
+        "el": "Επίσημη ανακάλυψη της Λάρισας το 1989"
+      },
+      "source": "https://science.nasa.gov/neptune/moons/larissa/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "larissa-shape",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Larissa is dark, lumpy and covered in craters.",
+          "scientist": "Larissa is a dark, irregularly shaped, heavily cratered moon."
+        },
+        "el": {
+          "explorer": "Η Λάρισα είναι σκοτεινή, ακανόνιστη και γεμάτη κρατήρες.",
+          "scientist": "Η Λάρισα είναι σκοτεινός, ακανόνιστου σχήματος δορυφόρος, γεμάτος κρατήρες."
+        }
+      },
+      "source": "https://science.nasa.gov/neptune/moons/larissa/"
+    },
+    {
+      "id": "larissa-spiral",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Larissa is slowly spiralling in toward Neptune.",
+          "scientist": "Larissa's orbit is mostly circular but slowly spiralling inward."
+        },
+        "el": {
+          "explorer": "Η Λάρισα πλησιάζει σιγά σιγά τον Ποσειδώνα σε σπειροειδή τροχιά.",
+          "scientist": "Η τροχιά της Λάρισας είναι σχεδόν κυκλική, αλλά μικραίνει σιγά σιγά σε σπείρα προς τα μέσα."
+        }
+      },
+      "source": "https://science.nasa.gov/neptune/moons/larissa/"
+    },
+    {
+      "id": "larissa-future",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "One day Larissa may crash into Neptune or break up into a ring.",
+          "scientist": "Larissa may eventually impact Neptune's atmosphere or be broken apart to form a planetary ring."
+        },
+        "el": {
+          "explorer": "Κάποια μέρα η Λάρισα ίσως πέσει στον Ποσειδώνα ή διαλυθεί σε δακτύλιο.",
+          "scientist": "Η Λάρισα ίσως τελικά πέσει στην ατμόσφαιρα του Ποσειδώνα ή διαλυθεί σχηματίζοντας πλανητικό δακτύλιο."
+        }
+      },
+      "source": "https://science.nasa.gov/neptune/moons/larissa/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Larissa goes around Neptune in about 13 hours and 20 minutes.",
+        "el": "Η Λάρισα κάνει μία περιφορά γύρω από τον Ποσειδώνα σε περίπου 13 ώρες και 20 λεπτά."
+      },
+      "source": "https://science.nasa.gov/neptune/moons/larissa/"
+    },
+    {
+      "text": {
+        "en": "Larissa was first glimpsed with telescopes on Earth in 1981, and officially discovered by the Voyager 2 team in 1989.",
+        "el": "Η Λάρισα εντοπίστηκε για πρώτη φορά με τηλεσκόπια στη Γη το 1981 και ανακαλύφθηκε επίσημα από την ομάδα του Voyager 2 το 1989."
+      },
+      "source": "https://science.nasa.gov/neptune/moons/larissa/"
+    }
+  ],
+  "interior": null
+}

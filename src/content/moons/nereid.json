@@ -1,0 +1,88 @@
+{
+  "id": "nereid",
+  "tags": [
+    "irregular"
+  ],
+  "image": "PIA00054",
+  "summary": {
+    "en": {
+      "explorer": "Nereid has one of the most stretched-out orbits of any moon. At its farthest it is almost seven times farther from Neptune than at its closest.",
+      "scientist": "Nereid has one of the most eccentric orbits of any moon in the Solar System, taking 360 days per orbit. This odd orbit suggests it may be a captured asteroid or Kuiper Belt object."
+    },
+    "el": {
+      "explorer": "Η Νηρηίδα έχει μία από τις πιο «τεντωμένες» τροχιές από όλους τους δορυφόρους. Στο πιο μακρινό της σημείο απέχει σχεδόν επτά φορές περισσότερο από τον Ποσειδώνα από ό,τι στο πιο κοντινό.",
+      "scientist": "Η Νηρηίδα έχει μία από τις πιο έκκεντρες τροχιές από όλους τους δορυφόρους του Ηλιακού Συστήματος και χρειάζεται 360 ημέρες για μία περιφορά. Αυτή η παράξενη τροχιά υποδηλώνει ότι ίσως είναι αιχμαλωτισμένος αστεροειδής ή σώμα της Ζώνης Kuiper."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 2",
+      "years": "1989",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Photographed Nereid from about 4.7 million km",
+        "el": "Φωτογράφισε τη Νηρηίδα από περίπου 4,7 εκατομμύρια km"
+      },
+      "source": "https://science.nasa.gov/photojournal/nereid"
+    }
+  ],
+  "claims": [
+    {
+      "id": "nereid-orbit",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Nereid's path around Neptune is very stretched: at one end it is almost seven times farther away than at the other.",
+          "scientist": "Nereid has one of the most eccentric orbits of any moon: it is almost seven times as far from Neptune at one end of its orbit as at the other."
+        },
+        "el": {
+          "explorer": "Η τροχιά της Νηρηίδας γύρω από τον Ποσειδώνα είναι πολύ τεντωμένη: στο ένα άκρο απέχει σχεδόν επτά φορές περισσότερο από ό,τι στο άλλο.",
+          "scientist": "Η Νηρηίδα έχει μία από τις πιο έκκεντρες τροχιές: στο ένα άκρο της τροχιάς της απέχει από τον Ποσειδώνα σχεδόν επτά φορές περισσότερο από ό,τι στο άλλο."
+        }
+      },
+      "source": "https://science.nasa.gov/neptune/moons/facts/"
+    },
+    {
+      "id": "nereid-origin",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Nereid may be a captured asteroid, or its orbit may have been disturbed when Neptune captured Triton.",
+          "scientist": "Nereid's odd orbit suggests it may be a captured asteroid or Kuiper Belt object, or that it was disturbed when Triton was captured."
+        },
+        "el": {
+          "explorer": "Η Νηρηίδα ίσως είναι αιχμαλωτισμένος αστεροειδής ή ίσως η τροχιά της διαταράχθηκε όταν ο Ποσειδώνας αιχμαλώτισε τον Τρίτωνα.",
+          "scientist": "Η παράξενη τροχιά της Νηρηίδας υποδηλώνει ότι ίσως είναι αιχμαλωτισμένος αστεροειδής ή σώμα της Ζώνης Kuiper ή ότι διαταράχθηκε όταν αιχμαλωτίστηκε ο Τρίτωνας."
+        }
+      },
+      "source": "https://science.nasa.gov/neptune/moons/nereid/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Nereid takes 360 Earth days to go once around Neptune.",
+        "el": "Η Νηρηίδα χρειάζεται 360 γήινες ημέρες για να κάνει μία περιφορά γύρω από τον Ποσειδώνα."
+      },
+      "source": "https://science.nasa.gov/neptune/moons/nereid/"
+    },
+    {
+      "text": {
+        "en": "Nereid was discovered in 1949 by Gerard Kuiper with a telescope on Earth.",
+        "el": "Η Νηρηίδα ανακαλύφθηκε το 1949 από τον Gerard Kuiper με τηλεσκόπιο στη Γη."
+      },
+      "source": "https://science.nasa.gov/neptune/moons/nereid/"
+    },
+    {
+      "text": {
+        "en": "Nereid is named after the Nereids, sea nymphs of Greek mythology.",
+        "el": "Η Νηρηίδα πήρε το όνομά της από τις Νηρηίδες, τις νύμφες της θάλασσας στην ελληνική μυθολογία."
+      },
+      "source": "https://science.nasa.gov/neptune/moons/nereid/"
+    }
+  ],
+  "interior": null
+}

@@ -1,0 +1,97 @@
+{
+  "id": "oberon",
+  "tags": [
+    "icy"
+  ],
+  "image": "PIA00034",
+  "summary": {
+    "en": {
+      "explorer": "Oberon is Uranus's second-largest moon. It is covered in craters and has at least one mountain about 6 km high.",
+      "scientist": "Oberon, the second-largest Uranian moon, is heavily cratered and shows little sign of internal activity. Like Uranus's other large moons, it is roughly half ice and half rock."
+    },
+    "el": {
+      "explorer": "Ο Όμπερον είναι ο δεύτερος μεγαλύτερος δορυφόρος του Ουρανού. Είναι γεμάτος κρατήρες και έχει τουλάχιστον ένα βουνό ύψους περίπου 6 km.",
+      "scientist": "Ο Όμπερον, ο δεύτερος μεγαλύτερος δορυφόρος του Ουρανού, είναι γεμάτος κρατήρες και δείχνει ελάχιστα σημάδια εσωτερικής δραστηριότητας. Όπως οι άλλοι μεγάλοι δορυφόροι του Ουρανού, αποτελείται περίπου κατά το ήμισυ από πάγο και κατά το ήμισυ από πετρώματα."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 2",
+      "years": "1986",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Flew past in January 1986",
+        "el": "Πέρασε κοντά τον Ιανουάριο του 1986"
+      },
+      "source": "https://science.nasa.gov/uranus/moons/oberon/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "oberon-craters",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Oberon is covered in craters, and some crater floors are dark.",
+          "scientist": "Oberon is heavily cratered, similar to Umbriel, and dark material covers some crater floors."
+        },
+        "el": {
+          "explorer": "Ο Όμπερον είναι γεμάτος κρατήρες, και ο πυθμένας μερικών είναι σκοτεινός.",
+          "scientist": "Ο Όμπερον είναι γεμάτος κρατήρες, όπως ο Ουμβριήλ, και σκοτεινό υλικό καλύπτει τον πυθμένα ορισμένων."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/oberon/"
+    },
+    {
+      "id": "oberon-mountain",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Oberon has at least one big mountain, about 6 km high.",
+          "scientist": "Oberon has at least one large mountain rising about 6 km above the surface."
+        },
+        "el": {
+          "explorer": "Ο Όμπερον έχει τουλάχιστον ένα μεγάλο βουνό, ύψους περίπου 6 km.",
+          "scientist": "Ο Όμπερον έχει τουλάχιστον ένα μεγάλο βουνό που υψώνεται περίπου 6 km πάνω από την επιφάνεια."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/oberon/"
+    },
+    {
+      "id": "oberon-composition",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Oberon is probably made of about half ice and half rock.",
+          "scientist": "Like all of Uranus's large moons, Oberon is composed of roughly half ice and half rock."
+        },
+        "el": {
+          "explorer": "Ο Όμπερον πιθανότατα αποτελείται περίπου κατά το ήμισυ από πάγο και κατά το ήμισυ από πετρώματα.",
+          "scientist": "Όπως όλοι οι μεγάλοι δορυφόροι του Ουρανού, ο Όμπερον αποτελείται περίπου κατά το ήμισυ από πάγο και κατά το ήμισυ από πετρώματα."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/oberon/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Oberon is named after the king of the fairies in Shakespeare's A Midsummer Night's Dream.",
+        "el": "Ο Όμπερον πήρε το όνομά του από τον βασιλιά των νεράιδων στο έργο του Σαίξπηρ «Όνειρο θερινής νυκτός»."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/oberon/"
+    },
+    {
+      "text": {
+        "en": "Oberon was discovered in 1787 by William Herschel, on the same day as Titania.",
+        "el": "Ο Όμπερον ανακαλύφθηκε το 1787 από τον William Herschel, την ίδια μέρα με την Τιτανία."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/oberon/"
+    }
+  ],
+  "interior": null
+}

@@ -394,5 +394,165 @@
       "el": "Ο Ιανός σε γκρίζους τόνους: ένας μικρός, ακανόνιστος δορυφόρος σε σχήμα πατάτας, γεμάτος κρατήρες, πάνω σε μαύρο φόντο."
     },
     "dateAdded": "2010-09-06"
+  },
+  {
+    "id": "PIA01490",
+    "moon": "miranda",
+    "title": "South Polar View of Miranda",
+    "mission": "Voyager 2",
+    "credit": "NASA/JPL/USGS",
+    "colour": "monochrome",
+    "colourNote": {
+      "en": "A black-and-white image.",
+      "el": "Ασπρόμαυρη εικόνα."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/south-polar-view-of-miranda",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia01/pia01490/PIA01490.jpg",
+    "file": "images/moons/miranda-PIA01490.jpg",
+    "dateAdded": "1998-10-30",
+    "alt": {
+      "en": "Miranda as a full grey disc seen from below its south pole: cratered ground next to striped, grooved patches that look like they don't fit together.",
+      "el": "Η Μιράντα ως ολόκληρος γκρίζος δίσκος, από κάτω από τον νότιο πόλο της: έδαφος με κρατήρες δίπλα σε ριγέ, αυλακωτά «μπαλώματα» που μοιάζουν να μην ταιριάζουν μεταξύ τους."
+    }
+  },
+  {
+    "id": "PIA00041",
+    "moon": "ariel",
+    "title": "Ariel – Highest Resolution Color Picture",
+    "mission": "Voyager 2",
+    "credit": "NASA/JPL",
+    "colour": "unstated",
+    "colourNote": {
+      "en": "A colour picture made from green, blue and violet filter images; the source does not say how close it is to natural colour.",
+      "el": "Έγχρωμη εικόνα από λήψεις με πράσινο, μπλε και ιώδες φίλτρο· η πηγή δεν λέει πόσο κοντά είναι στα φυσικά χρώματα."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/ariel-highest-resolution-color-picture",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00041/PIA00041.jpg",
+    "file": "images/moons/ariel-PIA00041.jpg",
+    "dateAdded": "1996-01-29",
+    "alt": {
+      "en": "Part of Ariel in soft grey-pink colour: a cratered surface crossed by long, straight valleys.",
+      "el": "Μέρος της Αριήλ σε απαλό γκριζορόζ χρώμα: επιφάνεια με κρατήρες που τη διασχίζουν μακριές, ευθείες κοιλάδες."
+    }
+  },
+  {
+    "id": "PIA00040",
+    "moon": "umbriel",
+    "title": "Umbriel at Closest Approach",
+    "mission": "Voyager 2",
+    "credit": "NASA/JPL",
+    "colour": "monochrome",
+    "colourNote": {
+      "en": "A black-and-white image.",
+      "el": "Ασπρόμαυρη εικόνα."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/umbriel-at-closest-approach",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00040/PIA00040.jpg",
+    "file": "images/moons/umbriel-PIA00040.jpg",
+    "dateAdded": "1996-01-31",
+    "alt": {
+      "en": "Umbriel in grey, about two-thirds lit: a dark, cratered surface with a small bright ring near the top edge.",
+      "el": "Ο Ουμβριήλ σε γκρίζους τόνους, φωτισμένος κατά τα δύο τρίτα περίπου: σκοτεινή επιφάνεια με κρατήρες και έναν μικρό φωτεινό δακτύλιο κοντά στο πάνω άκρο."
+    }
+  },
+  {
+    "id": "PIA00039",
+    "moon": "titania",
+    "title": "Titania – Highest Resolution Voyager Picture",
+    "mission": "Voyager 2",
+    "credit": "NASA/JPL",
+    "colour": "monochrome",
+    "colourNote": {
+      "en": "A black-and-white image.",
+      "el": "Ασπρόμαυρη εικόνα."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/titania-highest-resolution-voyager-picture",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00039/PIA00039.jpg",
+    "file": "images/moons/titania-PIA00039.jpg",
+    "dateAdded": "1996-01-29",
+    "alt": {
+      "en": "Titania in grey, partly lit: a cratered surface with a long, bright crack-like valley running down toward the shadow edge.",
+      "el": "Η Τιτανία σε γκρίζους τόνους, εν μέρει φωτισμένη: επιφάνεια με κρατήρες και μια μακριά, φωτεινή κοιλάδα σαν ρωγμή προς το όριο της σκιάς."
+    }
+  },
+  {
+    "id": "PIA00034",
+    "moon": "oberon",
+    "title": "Oberon at Voyager Closest Approach",
+    "mission": "Voyager 2",
+    "credit": "NASA/JPL",
+    "colour": "unstated",
+    "colourNote": {
+      "en": "The colour was reconstructed from violet, clear and green filter images.",
+      "el": "Το χρώμα ανασυντέθηκε από λήψεις με ιώδες, διαφανές και πράσινο φίλτρο."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/oberon-at-voyager-closest-approach",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00034/PIA00034.jpg",
+    "file": "images/moons/oberon-PIA00034.jpg",
+    "dateAdded": "1996-01-29",
+    "alt": {
+      "en": "Oberon as a small, slightly pinkish-grey disc with bright patches and a few dark spots on crater floors.",
+      "el": "Ο Όμπερον ως μικρός, ελαφρώς ροζ-γκρίζος δίσκος με φωτεινές περιοχές και λίγες σκούρες κηλίδες στον πυθμένα κρατήρων."
+    }
+  },
+  {
+    "id": "PIA00317",
+    "moon": "triton",
+    "title": "Global Color Mosaic of Triton",
+    "mission": "Voyager 2",
+    "credit": "NASA/JPL/USGS",
+    "colour": "unstated",
+    "colourNote": {
+      "en": "Colour made from orange, violet and ultraviolet filter images, so it is not exactly what your eyes would see.",
+      "el": "Το χρώμα φτιάχτηκε από λήψεις με πορτοκαλί, ιώδες και υπεριώδες φίλτρο, οπότε δεν είναι ακριβώς αυτό που θα έβλεπαν τα μάτια σου."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/global-color-mosaic-of-triton",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00317/PIA00317.jpg",
+    "file": "images/moons/triton-PIA00317.jpg",
+    "dateAdded": "1998-06-04",
+    "alt": {
+      "en": "A colour mosaic of Triton's southern half: a pinkish, frosty polar region with dark streaks below, and greenish-grey wrinkled ground above.",
+      "el": "Έγχρωμο μωσαϊκό του νότιου μισού του Τρίτωνα: ροζ, παγωμένη πολική περιοχή με σκούρες ραβδώσεις κάτω και πρασινωπό-γκρίζο, ζαρωμένο έδαφος πάνω."
+    }
+  },
+  {
+    "id": "PIA00062",
+    "moon": "proteus",
+    "title": "1989N1 Surface Detail",
+    "mission": "Voyager 2",
+    "credit": "NASA/JPL",
+    "colour": "monochrome",
+    "colourNote": {
+      "en": "A black-and-white image. NASA titles it with Proteus's early name, 1989N1.",
+      "el": "Ασπρόμαυρη εικόνα. Η NASA τη δημοσιεύει με τον πρώτο προσωρινό κωδικό του Πρωτέα, 1989N1."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/1989n1-surface-detail",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00062/PIA00062.jpg",
+    "file": "images/moons/proteus-PIA00062.jpg",
+    "dateAdded": "1996-01-29",
+    "alt": {
+      "en": "Proteus in grey, half lit: a lumpy, not-quite-round moon with a large dent near the top.",
+      "el": "Ο Πρωτέας σε γκρίζους τόνους, μισοφωτισμένος: ένας ακανόνιστος, όχι εντελώς στρογγυλός δορυφόρος με ένα μεγάλο βαθούλωμα κοντά στο πάνω μέρος."
+    }
+  },
+  {
+    "id": "PIA00054",
+    "moon": "nereid",
+    "title": "Nereid",
+    "mission": "Voyager 2",
+    "credit": "NASA/JPL",
+    "colour": "monochrome",
+    "colourNote": {
+      "en": "A black-and-white image. Voyager 2 took it from about 4.7 million km, so Nereid is only a few pixels across.",
+      "el": "Ασπρόμαυρη εικόνα. Το Voyager 2 την τράβηξε από περίπου 4,7 εκατομμύρια km, γι' αυτό η Νηρηίδα καλύπτει μόνο λίγα pixel."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/nereid",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00054/PIA00054.jpg",
+    "file": "images/moons/nereid-PIA00054.jpg",
+    "dateAdded": "1996-01-29",
+    "alt": {
+      "en": "Nereid seen from far away as a small, blurry grey blob on a black background.",
+      "el": "Η Νηρηίδα από πολύ μακριά, σαν μια μικρή, θολή γκρίζα κηλίδα σε μαύρο φόντο."
+    }
   }
 ]

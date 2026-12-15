@@ -1,0 +1,113 @@
+{
+  "id": "miranda",
+  "tags": [
+    "icy"
+  ],
+  "image": "PIA01490",
+  "summary": {
+    "en": {
+      "explorer": "Miranda looks as if it was put together from mismatched pieces. It has giant canyons up to 12 times deeper than the Grand Canyon.",
+      "scientist": "Miranda, the innermost and smallest of Uranus's five major moons, has a patchwork surface with three large 'coronae' and fault canyons up to 12 times as deep as the Grand Canyon. Scientists disagree about how these features formed."
+    },
+    "el": {
+      "explorer": "Η Μιράντα μοιάζει σαν να φτιάχτηκε από κομμάτια που δεν ταιριάζουν μεταξύ τους. Έχει γιγάντια φαράγγια έως και 12 φορές βαθύτερα από το Γκραν Κάνυον.",
+      "scientist": "Η Μιράντα, ο πιο εσωτερικός και μικρότερος από τους πέντε μεγάλους δορυφόρους του Ουρανού, έχει επιφάνεια σαν μωσαϊκό, με τρεις μεγάλες «στεφάνες» και φαράγγια ρηγμάτων έως και 12 φορές βαθύτερα από το Γκραν Κάνυον. Οι επιστήμονες διαφωνούν για το πώς σχηματίστηκαν αυτά τα χαρακτηριστικά."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 2",
+      "years": "1986",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Photographed Miranda on 24 January 1986",
+        "el": "Φωτογράφισε τη Μιράντα στις 24 Ιανουαρίου 1986"
+      },
+      "source": "https://science.nasa.gov/uranus/moons/miranda/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "miranda-canyons",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Miranda has giant canyons, up to 12 times deeper than the Grand Canyon.",
+          "scientist": "Miranda's giant fault canyons are as much as 12 times as deep as the Grand Canyon."
+        },
+        "el": {
+          "explorer": "Η Μιράντα έχει γιγάντια φαράγγια, έως και 12 φορές βαθύτερα από το Γκραν Κάνυον.",
+          "scientist": "Τα γιγάντια φαράγγια ρηγμάτων της Μιράντας είναι έως και 12 φορές βαθύτερα από το Γκραν Κάνυον."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/miranda/"
+    },
+    {
+      "id": "miranda-coronae",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Parts of Miranda's surface look completely different from each other, like patches on an old coat.",
+          "scientist": "Miranda's surface shows three large 'coronae', regions that look like mismatched patches on a moth-eaten coat."
+        },
+        "el": {
+          "explorer": "Τμήματα της επιφάνειας της Μιράντας μοιάζουν εντελώς διαφορετικά μεταξύ τους, σαν μπαλώματα σε ένα παλιό παλτό.",
+          "scientist": "Η επιφάνεια της Μιράντας έχει τρεις μεγάλες «στεφάνες», περιοχές που μοιάζουν με αταίριαστα μπαλώματα σε ένα σκοροφαγωμένο παλτό."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/miranda/"
+    },
+    {
+      "id": "miranda-composition",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Miranda is probably made of about equal amounts of ice and rock.",
+          "scientist": "Miranda is thought to consist mostly of roughly equal amounts of water ice and silicate rock."
+        },
+        "el": {
+          "explorer": "Η Μιράντα πιθανότατα αποτελείται από περίπου ίσες ποσότητες πάγου και πετρωμάτων.",
+          "scientist": "Η Μιράντα θεωρείται ότι αποτελείται κυρίως από περίπου ίσες ποσότητες πάγου νερού και πυριτικών πετρωμάτων."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/miranda/"
+    },
+    {
+      "id": "miranda-origin",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Nobody is sure how Miranda got its strange look. Maybe it was smashed apart and came back together, or maybe big impacts made the patches.",
+          "scientist": "Scientists disagree about Miranda's features. One idea is that the moon was smashed apart and reassembled; another, perhaps more likely, is that the coronae mark large rocky or metallic meteorite impacts, which may have let slushy water rise to the surface and refreeze."
+        },
+        "el": {
+          "explorer": "Κανείς δεν είναι σίγουρος πώς απέκτησε η Μιράντα την παράξενη όψη της. Ίσως διαλύθηκε και ξαναενώθηκε ή ίσως μεγάλες προσκρούσεις δημιούργησαν τα «μπαλώματα».",
+          "scientist": "Οι επιστήμονες διαφωνούν για την προέλευση των χαρακτηριστικών της Μιράντας. Σύμφωνα με μια ιδέα, ο δορυφόρος διαλύθηκε και συναρμολογήθηκε ξανά· σύμφωνα με μια άλλη, ίσως πιθανότερη, οι στεφάνες σημαδεύουν προσκρούσεις μεγάλων βραχωδών ή μεταλλικών μετεωριτών, που ίσως επέτρεψαν σε λασπώδες νερό να ανέβει στην επιφάνεια και να ξαναπαγώσει."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/miranda/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Miranda was discovered in 1948 by Gerard Kuiper, in telescope photos of Uranus's moons.",
+        "el": "Η Μιράντα ανακαλύφθηκε το 1948 από τον Gerard Kuiper, σε φωτογραφίες των δορυφόρων του Ουρανού από τηλεσκόπιο."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/miranda/"
+    },
+    {
+      "text": {
+        "en": "Miranda is named after the daughter of Prospero in Shakespeare's play The Tempest.",
+        "el": "Η Μιράντα πήρε το όνομά της από την κόρη του Πρόσπερου στο έργο του Σαίξπηρ «Η Τρικυμία»."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/miranda/"
+    }
+  ],
+  "interior": null
+}

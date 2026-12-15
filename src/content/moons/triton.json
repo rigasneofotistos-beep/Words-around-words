@@ -1,0 +1,173 @@
+{
+  "id": "triton",
+  "tags": [
+    "icy",
+    "atmosphere"
+  ],
+  "image": "PIA00317",
+  "summary": {
+    "en": {
+      "explorer": "Triton is Neptune's biggest moon and the only large moon that goes around its planet backwards. It is one of the coldest places in the Solar System, yet it has active geysers.",
+      "scientist": "Triton is the only large moon in the Solar System that orbits opposite to its planet's rotation, which suggests it is a captured Kuiper Belt object. Voyager 2 found active geysers and a thin nitrogen atmosphere on its extremely cold surface."
+    },
+    "el": {
+      "explorer": "Ο Τρίτωνας είναι ο μεγαλύτερος δορυφόρος του Ποσειδώνα και ο μόνος μεγάλος δορυφόρος που γυρίζει γύρω από τον πλανήτη του ανάποδα. Είναι ένα από τα πιο κρύα μέρη του Ηλιακού Συστήματος, κι όμως έχει ενεργούς θερμοπίδακες.",
+      "scientist": "Ο Τρίτωνας είναι ο μόνος μεγάλος δορυφόρος του Ηλιακού Συστήματος που περιφέρεται αντίθετα από την περιστροφή του πλανήτη του, κάτι που υποδηλώνει ότι είναι αιχμαλωτισμένο σώμα της Ζώνης Kuiper. Το Voyager 2 βρήκε ενεργούς θερμοπίδακες και λεπτή ατμόσφαιρα αζώτου στην εξαιρετικά κρύα επιφάνειά του."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 2",
+      "years": "1989",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "The only spacecraft to fly past Neptune and Triton",
+        "el": "Το μόνο σκάφος που πέρασε από τον Ποσειδώνα και τον Τρίτωνα"
+      },
+      "source": "https://science.nasa.gov/neptune/moons/triton/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "triton-retrograde",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Triton is the only large moon that goes around its planet backwards.",
+          "scientist": "Triton is the only large moon in the Solar System that orbits in the opposite direction of its planet's rotation."
+        },
+        "el": {
+          "explorer": "Ο Τρίτωνας είναι ο μόνος μεγάλος δορυφόρος που γυρίζει γύρω από τον πλανήτη του ανάποδα.",
+          "scientist": "Ο Τρίτωνας είναι ο μόνος μεγάλος δορυφόρος του Ηλιακού Συστήματος που περιφέρεται αντίθετα από την περιστροφή του πλανήτη του."
+        }
+      },
+      "source": "https://science.nasa.gov/neptune/moons/triton/"
+    },
+    {
+      "id": "triton-geysers",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Voyager 2 saw active geysers on Triton, shooting material about 8 km into the sky.",
+          "scientist": "Voyager 2 found active geysers on Triton, with a plume rising about 8 km. They probably erupt a mixture of liquid nitrogen, methane and dust."
+        },
+        "el": {
+          "explorer": "Το Voyager 2 είδε ενεργούς θερμοπίδακες στον Τρίτωνα, που εκτοξεύουν υλικό περίπου 8 km ψηλά.",
+          "scientist": "Το Voyager 2 βρήκε ενεργούς θερμοπίδακες στον Τρίτωνα, με έναν πίδακα ύψους περίπου 8 km. Πιθανότατα εκτοξεύουν μείγμα υγρού αζώτου, μεθανίου και σκόνης."
+        }
+      },
+      "source": "https://science.nasa.gov/neptune/moons/triton/"
+    },
+    {
+      "id": "triton-atmosphere",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Triton has a thin atmosphere, mostly nitrogen.",
+          "scientist": "Triton's thin atmosphere is composed mainly of nitrogen with small amounts of methane; it most likely comes from Triton's volcanic activity."
+        },
+        "el": {
+          "explorer": "Ο Τρίτωνας έχει λεπτή ατμόσφαιρα, κυρίως από άζωτο.",
+          "scientist": "Η λεπτή ατμόσφαιρα του Τρίτωνα αποτελείται κυρίως από άζωτο με μικρές ποσότητες μεθανίου· πιθανότατα προέρχεται από την ηφαιστειακή δραστηριότητά του."
+        }
+      },
+      "source": "https://science.nasa.gov/neptune/moons/triton/"
+    },
+    {
+      "id": "triton-interior",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Inside, Triton probably has a crust of frozen nitrogen, an icy mantle and a core of rock and metal.",
+          "scientist": "Triton is believed to have a crust of frozen nitrogen over an icy mantle, which covers a core of rock and metal. Its density is about twice that of water."
+        },
+        "el": {
+          "explorer": "Στο εσωτερικό του ο Τρίτωνας πιθανότατα έχει φλοιό από παγωμένο άζωτο, παγωμένο μανδύα και πυρήνα από πέτρωμα και μέταλλο.",
+          "scientist": "Ο Τρίτωνας πιστεύεται ότι έχει φλοιό από παγωμένο άζωτο πάνω από έναν παγωμένο μανδύα, που καλύπτει πυρήνα από πέτρωμα και μέταλλο. Η πυκνότητά του είναι περίπου διπλάσια από του νερού."
+        }
+      },
+      "source": "https://science.nasa.gov/neptune/moons/triton/"
+    },
+    {
+      "id": "triton-captured",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Triton was probably a Kuiper Belt object that Neptune captured long ago.",
+          "scientist": "Scientists think Triton is a Kuiper Belt Object captured by Neptune's gravity millions of years ago."
+        },
+        "el": {
+          "explorer": "Ο Τρίτωνας πιθανότατα ήταν σώμα της Ζώνης Kuiper που αιχμαλώτισε ο Ποσειδώνας πριν από πολύ καιρό.",
+          "scientist": "Οι επιστήμονες πιστεύουν ότι ο Τρίτωνας είναι σώμα της Ζώνης Kuiper που αιχμαλωτίστηκε από τη βαρύτητα του Ποσειδώνα πριν από εκατομμύρια χρόνια."
+        }
+      },
+      "source": "https://science.nasa.gov/neptune/moons/triton/"
+    },
+    {
+      "id": "triton-future",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Millions of years from now, Triton may get so close to Neptune that it breaks apart, perhaps forming a ring.",
+          "scientist": "Millions of years from now, Triton is expected to come close enough to Neptune for gravitational forces to break it apart, possibly forming a ring around the planet."
+        },
+        "el": {
+          "explorer": "Σε εκατομμύρια χρόνια ο Τρίτωνας ίσως πλησιάσει τόσο τον Ποσειδώνα που θα διαλυθεί, σχηματίζοντας ίσως δακτύλιο.",
+          "scientist": "Σε εκατομμύρια χρόνια ο Τρίτωνας αναμένεται να πλησιάσει αρκετά τον Ποσειδώνα ώστε οι βαρυτικές δυνάμεις να τον διαλύσουν, σχηματίζοντας ίσως δακτύλιο γύρω από τον πλανήτη."
+        }
+      },
+      "source": "https://science.nasa.gov/neptune/moons/facts/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Triton has the coldest surface known anywhere in the Solar System, about −235 °C.",
+        "el": "Ο Τρίτωνας έχει την πιο κρύα επιφάνεια που γνωρίζουμε στο Ηλιακό Σύστημα, περίπου −235 °C."
+      },
+      "source": "https://science.nasa.gov/neptune/moons/triton/"
+    },
+    {
+      "text": {
+        "en": "Part of Triton's surface looks like the rind of a cantaloupe melon.",
+        "el": "Τμήμα της επιφάνειας του Τρίτωνα μοιάζει με τη φλούδα ενός πεπονιού."
+      },
+      "source": "https://science.nasa.gov/neptune/moons/facts/"
+    },
+    {
+      "text": {
+        "en": "Triton was discovered in 1846 by William Lassell, just 17 days after Neptune itself was discovered.",
+        "el": "Ο Τρίτωνας ανακαλύφθηκε το 1846 από τον William Lassell, μόλις 17 μέρες μετά την ανακάλυψη του ίδιου του Ποσειδώνα."
+      },
+      "source": "https://science.nasa.gov/neptune/moons/triton/"
+    }
+  ],
+  "interior": {
+    "review": "proposed",
+    "layers": [
+      {
+        "key": "rockyCore",
+        "r": 0.55,
+        "evidence": "inferred"
+      },
+      {
+        "key": "mantle",
+        "r": 0.85,
+        "evidence": "inferred"
+      },
+      {
+        "key": "crust",
+        "r": 1,
+        "evidence": "inferred"
+      }
+    ],
+    "source": "https://science.nasa.gov/neptune/moons/triton/"
+  }
+}

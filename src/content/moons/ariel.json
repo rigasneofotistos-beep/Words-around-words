@@ -1,0 +1,125 @@
+{
+  "id": "ariel",
+  "tags": [
+    "icy"
+  ],
+  "image": "PIA00041",
+  "summary": {
+    "en": {
+      "explorer": "Ariel has the brightest surface of Uranus's five big moons, and it may also be the youngest. Long valleys cross its surface.",
+      "scientist": "Ariel has the brightest and apparently youngest surface of Uranus's major moons, crossed by grabens (fault-bounded valleys). Carbon dioxide has been detected on its surface."
+    },
+    "el": {
+      "explorer": "Η Αριήλ έχει την πιο φωτεινή επιφάνεια από τους πέντε μεγάλους δορυφόρους του Ουρανού, και ίσως και την πιο νέα. Μακριές κοιλάδες διασχίζουν την επιφάνειά της.",
+      "scientist": "Η Αριήλ έχει την πιο φωτεινή και, όπως φαίνεται, την πιο νέα επιφάνεια από τους μεγάλους δορυφόρους του Ουρανού, που τη διασχίζουν τάφροι (κοιλάδες ανάμεσα σε ρήγματα). Στην επιφάνειά της έχει εντοπιστεί διοξείδιο του άνθρακα."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 2",
+      "years": "1986",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/photojournal/ariel-highest-resolution-color-picture"
+    }
+  ],
+  "claims": [
+    {
+      "id": "ariel-bright",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Ariel's surface is the brightest of Uranus's five big moons.",
+          "scientist": "Ariel has the brightest surface of the five largest Uranian moons."
+        },
+        "el": {
+          "explorer": "Η επιφάνεια της Αριήλ είναι η πιο φωτεινή από τους πέντε μεγάλους δορυφόρους του Ουρανού.",
+          "scientist": "Η Αριήλ έχει την πιο φωτεινή επιφάνεια από τους πέντε μεγαλύτερους δορυφόρους του Ουρανού."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/ariel/"
+    },
+    {
+      "id": "ariel-valleys",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Long valleys, dotted with craters, cross Ariel's surface.",
+          "scientist": "Ariel is transected by grabens, fault-bounded valleys, pitted with craters."
+        },
+        "el": {
+          "explorer": "Μακριές κοιλάδες με κρατήρες διασχίζουν την επιφάνεια της Αριήλ.",
+          "scientist": "Την Αριήλ διασχίζουν τάφροι, κοιλάδες ανάμεσα σε ρήγματα, με κρατήρες."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/ariel/"
+    },
+    {
+      "id": "ariel-co2",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Scientists have found carbon dioxide on Ariel.",
+          "scientist": "Carbon dioxide has been detected on Ariel."
+        },
+        "el": {
+          "explorer": "Οι επιστήμονες έχουν βρει διοξείδιο του άνθρακα στην Αριήλ.",
+          "scientist": "Στην Αριήλ έχει εντοπιστεί διοξείδιο του άνθρακα."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/ariel/"
+    },
+    {
+      "id": "ariel-young",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Ariel's surface seems to be the youngest of all Uranus's moons.",
+          "scientist": "Ariel's surface appears to be the youngest of all the moons of Uranus."
+        },
+        "el": {
+          "explorer": "Η επιφάνεια της Αριήλ φαίνεται να είναι η πιο νέα από όλους τους δορυφόρους του Ουρανού.",
+          "scientist": "Η επιφάνεια της Αριήλ φαίνεται να είναι η νεότερη από όλους τους δορυφόρους του Ουρανού."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/ariel/"
+    },
+    {
+      "id": "ariel-heating",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Ariel was probably heated inside in the past, perhaps by the pull of Uranus.",
+          "scientist": "Ariel appears to have been heated enough to differentiate, and models indicate that tidal interactions with Uranus may have been an important heat source."
+        },
+        "el": {
+          "explorer": "Η Αριήλ πιθανότατα θερμάνθηκε εσωτερικά στο παρελθόν, ίσως από την έλξη του Ουρανού.",
+          "scientist": "Η Αριήλ φαίνεται ότι θερμάνθηκε αρκετά ώστε να διαφοροποιηθεί, και μοντέλα δείχνουν ότι οι παλιρροιακές αλληλεπιδράσεις με τον Ουρανό ίσως ήταν σημαντική πηγή θερμότητας."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/ariel/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Ariel always keeps the same face toward Uranus, just as our Moon does with Earth.",
+        "el": "Η Αριήλ δείχνει πάντα την ίδια πλευρά της στον Ουρανό, όπως η Σελήνη μας στη Γη."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/ariel/"
+    },
+    {
+      "text": {
+        "en": "Ariel was discovered in 1851 by William Lassell. Its name comes from Shakespeare's The Tempest and Pope's The Rape of the Lock.",
+        "el": "Η Αριήλ ανακαλύφθηκε το 1851 από τον William Lassell. Το όνομά της προέρχεται από την «Τρικυμία» του Σαίξπηρ και το «Η αρπαγή της μπούκλας» του Pope."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/ariel/"
+    }
+  ],
+  "interior": null
+}

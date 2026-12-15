@@ -1,0 +1,97 @@
+{
+  "id": "titania",
+  "tags": [
+    "icy"
+  ],
+  "image": "PIA00039",
+  "summary": {
+    "en": {
+      "explorer": "Titania is Uranus's biggest moon. Huge valleys, some nearly 1,600 km long, show that its icy crust once stretched and cracked.",
+      "scientist": "Titania, the largest moon of Uranus, has a prominent system of fault valleys, some nearly 1,600 km long, indicating tectonic extension of its crust. Voyager 2 images revealed signs of past geological activity."
+    },
+    "el": {
+      "explorer": "Η Τιτανία είναι ο μεγαλύτερος δορυφόρος του Ουρανού. Τεράστιες κοιλάδες, μερικές σχεδόν 1.600 km μακριές, δείχνουν ότι ο παγωμένος φλοιός της κάποτε τεντώθηκε και ράγισε.",
+      "scientist": "Η Τιτανία, ο μεγαλύτερος δορυφόρος του Ουρανού, έχει ένα εντυπωσιακό σύστημα κοιλάδων ρηγμάτων, μερικές σχεδόν 1.600 km μακριές, που δείχνει τεκτονική διαστολή του φλοιού της. Οι εικόνες του Voyager 2 αποκάλυψαν σημάδια γεωλογικής δραστηριότητας στο παρελθόν."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 2",
+      "years": "1986",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Photographed Titania on 24 January 1986",
+        "el": "Φωτογράφισε την Τιτανία στις 24 Ιανουαρίου 1986"
+      },
+      "source": "https://science.nasa.gov/uranus/moons/titania/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "titania-valleys",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Titania has huge valleys, some nearly 1,600 km long.",
+          "scientist": "Titania has a prominent system of fault valleys, some nearly 1,600 km long."
+        },
+        "el": {
+          "explorer": "Η Τιτανία έχει τεράστιες κοιλάδες, μερικές σχεδόν 1.600 km μακριές.",
+          "scientist": "Η Τιτανία έχει ένα εντυπωσιακό σύστημα κοιλάδων ρηγμάτων, μερικές σχεδόν 1.600 km μακριές."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/titania/"
+    },
+    {
+      "id": "titania-tectonics",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "The valleys show that Titania's crust once stretched and cracked.",
+          "scientist": "The fault valleys indicate some tectonic extension of Titania's crust, a sign that the moon was geologically active."
+        },
+        "el": {
+          "explorer": "Οι κοιλάδες δείχνουν ότι ο φλοιός της Τιτανίας κάποτε τεντώθηκε και ράγισε.",
+          "scientist": "Οι κοιλάδες ρηγμάτων δείχνουν τεκτονική διαστολή του φλοιού της Τιτανίας, ένδειξη ότι ο δορυφόρος ήταν γεωλογικά ενεργός."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/titania/"
+    },
+    {
+      "id": "titania-frost",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Some very bright patches on Titania may be frost.",
+          "scientist": "Deposits of highly reflective material on Titania may represent frost."
+        },
+        "el": {
+          "explorer": "Μερικά πολύ φωτεινά σημεία στην Τιτανία ίσως είναι πάχνη.",
+          "scientist": "Αποθέσεις υλικού με υψηλή ανακλαστικότητα στην Τιτανία ίσως είναι πάχνη."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/titania/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Titania is named after the queen of the fairies in Shakespeare's A Midsummer Night's Dream.",
+        "el": "Η Τιτανία πήρε το όνομά της από τη βασίλισσα των νεράιδων στο έργο του Σαίξπηρ «Όνειρο θερινής νυκτός»."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/titania/"
+    },
+    {
+      "text": {
+        "en": "Titania was discovered in 1787 by William Herschel.",
+        "el": "Η Τιτανία ανακαλύφθηκε το 1787 από τον William Herschel."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/titania/"
+    }
+  ],
+  "interior": null
+}

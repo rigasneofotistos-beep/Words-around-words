@@ -1,0 +1,81 @@
+{
+  "id": "puck",
+  "tags": [
+    "icy"
+  ],
+  "image": null,
+  "summary": {
+    "en": {
+      "explorer": "Puck is the largest of Uranus's small inner moons. It was discovered in 1985 in pictures sent back by Voyager 2.",
+      "scientist": "Puck, about 150 km across, is the largest of Uranus's lesser satellites. It was discovered in Voyager 2 images in December 1985 and orbits Uranus in less than one Earth day."
+    },
+    "el": {
+      "explorer": "Ο Πακ είναι ο μεγαλύτερος από τους μικρούς εσωτερικούς δορυφόρους του Ουρανού. Ανακαλύφθηκε το 1985 σε φωτογραφίες που έστειλε το Voyager 2.",
+      "scientist": "Ο Πακ, διαμέτρου περίπου 150 km, είναι ο μεγαλύτερος από τους μικρότερους δορυφόρους του Ουρανού. Ανακαλύφθηκε σε εικόνες του Voyager 2 τον Δεκέμβριο του 1985 και κάνει μία περιφορά γύρω από τον Ουρανό σε λιγότερο από μία γήινη ημέρα."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 2",
+      "years": "1985–1986",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Discovered Puck in its images",
+        "el": "Ανακάλυψε τον Πακ στις εικόνες του"
+      },
+      "source": "https://science.nasa.gov/uranus/moons/puck/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "puck-orbit",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Puck goes around Uranus in less than one day.",
+          "scientist": "Puck orbits Uranus in less than one Earth day."
+        },
+        "el": {
+          "explorer": "Ο Πακ κάνει τον γύρο του Ουρανού σε λιγότερο από μία μέρα.",
+          "scientist": "Ο Πακ κάνει μία περιφορά γύρω από τον Ουρανό σε λιγότερο από μία γήινη ημέρα."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/puck/"
+    },
+    {
+      "id": "puck-composition",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Puck is probably made of about half ice and half rock.",
+          "scientist": "Uranus's inner moons observed by Voyager appear to be roughly half water ice and half rock."
+        },
+        "el": {
+          "explorer": "Ο Πακ πιθανότατα αποτελείται περίπου κατά το ήμισυ από πάγο και κατά το ήμισυ από πετρώματα.",
+          "scientist": "Οι εσωτερικοί δορυφόροι του Ουρανού που παρατήρησε το Voyager φαίνεται να αποτελούνται περίπου κατά το ήμισυ από πάγο νερού και κατά το ήμισυ από πετρώματα."
+        }
+      },
+      "source": "https://science.nasa.gov/uranus/moons/facts/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Puck is named after a mischievous sprite in Shakespeare's A Midsummer Night's Dream.",
+        "el": "Ο Πακ πήρε το όνομά του από ένα σκανταλιάρικο ξωτικό στο έργο του Σαίξπηρ «Όνειρο θερινής νυκτός»."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/puck/"
+    },
+    {
+      "text": {
+        "en": "Before it got its name, Puck was called S/1985 U1.",
+        "el": "Πριν πάρει όνομα, ο Πακ λεγόταν S/1985 U1."
+      },
+      "source": "https://science.nasa.gov/uranus/moons/puck/"
+    }
+  ],
+  "interior": null
+}

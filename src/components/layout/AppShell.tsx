@@ -2,6 +2,7 @@ import { NavLink, Outlet, Link, useLocation } from 'react-router-dom';
 import { useEffect, useRef } from 'react';
 import { useI18n } from '../../i18n/I18nProvider';
 import { LangToggle, LevelToggle } from './Toggles';
+import { GlobalSearch } from './GlobalSearch';
 
 export function AppShell() {
   const { t } = useI18n();
@@ -32,6 +33,9 @@ export function AppShell() {
             <NavLink to="/" end className={navClass}>{t('nav.home')}</NavLink>
             <NavLink to="/sources" className={navClass}>{t('nav.sources')}</NavLink>
           </nav>
+          <div className="order-last w-full sm:order-none sm:w-auto">
+            <GlobalSearch />
+          </div>
           <div className="flex gap-2">
             <LevelToggle />
             <LangToggle />

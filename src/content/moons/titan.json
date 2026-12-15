@@ -1,6 +1,10 @@
 {
   "id": "titan",
-  "tags": ["icy", "ocean", "atmosphere"],
+  "tags": [
+    "icy",
+    "ocean",
+    "atmosphere"
+  ],
   "image": "PIA14602",
   "summary": {
     "en": {
@@ -13,74 +17,211 @@
     }
   },
   "missions": [
-    { "name": "Pioneer 11", "years": "1979", "kind": "flyby", "agency": "NASA", "source": "https://science.nasa.gov/saturn/moons/titan/exploration/" },
-    { "name": "Voyager 1", "years": "1980", "kind": "flyby", "agency": "NASA",
-      "note": { "en": "Saw the haze, not the surface", "el": "Είδε την ομίχλη, όχι την επιφάνεια" }, "source": "https://science.nasa.gov/saturn/moons/titan/exploration/" },
-    { "name": "Voyager 2", "years": "1981", "kind": "flyby", "agency": "NASA", "source": "https://science.nasa.gov/saturn/moons/titan/exploration/" },
-    { "name": "Hubble Space Telescope", "years": "1994", "kind": "remote", "agency": "NASA",
-      "note": { "en": "Infrared images through the haze", "el": "Υπέρυθρες εικόνες μέσα από την ομίχλη" }, "source": "https://science.nasa.gov/saturn/moons/titan/exploration/" },
-    { "name": "Cassini", "years": "2004–2017", "kind": "orbiter", "agency": "NASA",
-      "note": { "en": "127 close flybys of Titan", "el": "127 κοντινά περάσματα από τον Τιτάνα" }, "source": "https://science.nasa.gov/saturn/moons/titan/exploration/" },
-    { "name": "Huygens", "years": "2005", "kind": "lander", "agency": "ESA",
-      "note": { "en": "First landing in the outer Solar System", "el": "Η πρώτη προσεδάφιση στο εξωτερικό Ηλιακό Σύστημα" }, "source": "https://science.nasa.gov/saturn/moons/titan/exploration/" },
-    { "name": "Dragonfly", "years": "2028", "kind": "planned", "agency": "NASA",
-      "note": { "en": "Planned launch; a flying lander", "el": "Προγραμματισμένη εκτόξευση· ιπτάμενο σκάφος προσεδάφισης" }, "source": "https://science.nasa.gov/saturn/moons/titan/exploration/" }
+    {
+      "name": "Pioneer 11",
+      "years": "1979",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/saturn/moons/titan/exploration/"
+    },
+    {
+      "name": "Voyager 1",
+      "years": "1980",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Saw the haze, not the surface",
+        "el": "Είδε την ομίχλη, όχι την επιφάνεια"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/titan/exploration/"
+    },
+    {
+      "name": "Voyager 2",
+      "years": "1981",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/saturn/moons/titan/exploration/"
+    },
+    {
+      "name": "Hubble Space Telescope",
+      "years": "1994",
+      "kind": "remote",
+      "agency": "NASA",
+      "note": {
+        "en": "Infrared images through the haze",
+        "el": "Υπέρυθρες εικόνες μέσα από την ομίχλη"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/titan/exploration/"
+    },
+    {
+      "name": "Cassini",
+      "years": "2004–2017",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "127 close flybys of Titan",
+        "el": "127 κοντινά περάσματα από τον Τιτάνα"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/titan/exploration/"
+    },
+    {
+      "name": "Huygens",
+      "years": "2005",
+      "kind": "lander",
+      "agency": "ESA",
+      "note": {
+        "en": "First landing in the outer Solar System",
+        "el": "Η πρώτη προσεδάφιση στο εξωτερικό Ηλιακό Σύστημα"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/titan/exploration/"
+    },
+    {
+      "name": "Dragonfly",
+      "years": "2028",
+      "kind": "planned",
+      "agency": "NASA",
+      "note": {
+        "en": "Planned launch; a flying lander",
+        "el": "Προγραμματισμένη εκτόξευση· ιπτάμενο σκάφος προσεδάφισης"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/titan/exploration/"
+    }
   ],
   "claims": [
     {
-      "id": "titan-atmosphere", "kind": "observed", "review": "proposed",
+      "id": "titan-atmosphere",
+      "kind": "observed",
+      "review": "approved",
       "text": {
-        "en": { "explorer": "Titan has a thick atmosphere. The air pressure on the ground is higher than on Earth.", "scientist": "Titan's atmosphere is about 95% nitrogen and 5% methane, and the surface pressure is about 60% greater than on Earth. It is the only moon with a thick atmosphere." },
-        "el": { "explorer": "Ο Τιτάνας έχει πυκνή ατμόσφαιρα. Η πίεση του αέρα στο έδαφος είναι μεγαλύτερη από ό,τι στη Γη.", "scientist": "Η ατμόσφαιρα του Τιτάνα αποτελείται περίπου κατά 95% από άζωτο και 5% από μεθάνιο, και η πίεση στην επιφάνεια είναι περίπου 60% μεγαλύτερη από της Γης. Είναι ο μόνος δορυφόρος με πυκνή ατμόσφαιρα." }
+        "en": {
+          "explorer": "Titan has a thick atmosphere. The air pressure at the ground is higher than on Earth.",
+          "scientist": "Titan is the only moon with a thick atmosphere. It is about 95% nitrogen and 5% methane, and the surface pressure is about 60% higher than on Earth."
+        },
+        "el": {
+          "explorer": "Ο Τιτάνας έχει πυκνή ατμόσφαιρα. Η ατμοσφαιρική πίεση στο έδαφος είναι μεγαλύτερη από ό,τι στη Γη.",
+          "scientist": "Ο Τιτάνας είναι ο μόνος δορυφόρος με πυκνή ατμόσφαιρα. Αποτελείται περίπου κατά 95% από άζωτο και 5% από μεθάνιο, και η πίεση στην επιφάνεια είναι περίπου 60% μεγαλύτερη από ό,τι στη Γη."
+        }
       },
       "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
     },
     {
-      "id": "titan-lakes", "kind": "observed", "review": "proposed",
+      "id": "titan-lakes",
+      "kind": "observed",
+      "review": "approved",
       "text": {
-        "en": { "explorer": "Titan has clouds, rain, rivers, lakes and seas, but they are made of liquid methane and ethane, not water.", "scientist": "Titan has clouds, rain, rivers, lakes and seas of liquid hydrocarbons such as methane and ethane." },
-        "el": { "explorer": "Ο Τιτάνας έχει σύννεφα, βροχή, ποτάμια, λίμνες και θάλασσες, αλλά από υγρό μεθάνιο και αιθάνιο, όχι από νερό.", "scientist": "Ο Τιτάνας έχει σύννεφα, βροχή, ποτάμια, λίμνες και θάλασσες από υγρούς υδρογονάνθρακες όπως το μεθάνιο και το αιθάνιο." }
+        "en": {
+          "explorer": "Titan has clouds, rain, rivers, lakes and seas, but they are made of liquid methane and ethane, not water.",
+          "scientist": "Titan has clouds, rain, rivers, lakes and seas made of liquid hydrocarbons such as methane and ethane."
+        },
+        "el": {
+          "explorer": "Ο Τιτάνας έχει σύννεφα, βροχή, ποτάμια, λίμνες και θάλασσες, αλλά από υγρό μεθάνιο και αιθάνιο, όχι από νερό.",
+          "scientist": "Ο Τιτάνας έχει σύννεφα, βροχή, ποτάμια, λίμνες και θάλασσες από υγρούς υδρογονάνθρακες, όπως το μεθάνιο και το αιθάνιο."
+        }
       },
       "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
     },
     {
-      "id": "titan-ocean", "kind": "inferred", "review": "proposed",
+      "id": "titan-ocean",
+      "kind": "inferred",
+      "review": "approved",
       "text": {
-        "en": { "explorer": "Deep under Titan's icy ground there is very likely an ocean of salty water.", "scientist": "Cassini gravity measurements and Huygens radio data indicate an ocean of liquid water, probably mixed with salts and ammonia, about 55–80 km below the icy surface." },
-        "el": { "explorer": "Βαθιά κάτω από το παγωμένο έδαφος του Τιτάνα πολύ πιθανόν υπάρχει ένας ωκεανός από αλμυρό νερό.", "scientist": "Μετρήσεις βαρύτητας του Cassini και ραδιοδεδομένα του Huygens δείχνουν ωκεανό από υγρό νερό, πιθανώς αναμεμειγμένο με άλατα και αμμωνία, περίπου 55–80 km κάτω από την παγωμένη επιφάνεια." }
+        "en": {
+          "explorer": "Deep under Titan's icy ground there is very likely an ocean of salty water.",
+          "scientist": "Cassini gravity measurements and Huygens radio data indicate an ocean of liquid water, probably mixed with salts and ammonia, about 55–80 km below the icy surface."
+        },
+        "el": {
+          "explorer": "Βαθιά κάτω από το παγωμένο έδαφος του Τιτάνα πολύ πιθανόν υπάρχει ωκεανός από αλμυρό νερό.",
+          "scientist": "Μετρήσεις βαρύτητας του Cassini και ραδιοδεδομένα του Huygens υποδεικνύουν ωκεανό υγρού νερού, πιθανώς αναμεμειγμένου με άλατα και αμμωνία, περίπου 55–80 km κάτω από την παγωμένη επιφάνεια."
+        }
       },
       "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
     },
     {
-      "id": "titan-cryovolcanism", "kind": "hypothesis", "review": "proposed",
+      "id": "titan-cryovolcanism",
+      "kind": "hypothesis",
+      "review": "approved",
       "text": {
-        "en": { "explorer": "Titan might have \"ice volcanoes\" that erupt watery slush instead of hot lava. Scientists are not sure.", "scientist": "Titan may have cryovolcanism, with liquid water \"lava\" instead of molten rock, which could resupply methane to the atmosphere. This is not confirmed." },
-        "el": { "explorer": "Ο Τιτάνας ίσως έχει «παγοηφαίστεια» που βγάζουν νερουλή λάσπη πάγου αντί για καυτή λάβα. Οι επιστήμονες δεν είναι σίγουροι.", "scientist": "Ο Τιτάνας ίσως έχει κρυοηφαιστειότητα, με «λάβα» από υγρό νερό αντί για λιωμένο πέτρωμα, που θα μπορούσε να αναπληρώνει το μεθάνιο της ατμόσφαιρας. Αυτό δεν έχει επιβεβαιωθεί." }
+        "en": {
+          "explorer": "Titan might have \"ice volcanoes\" that erupt liquid water instead of molten rock. Scientists are not sure.",
+          "scientist": "Titan may have cryovolcanism, in which liquid water acts as \"lava\" instead of molten rock. This could resupply methane to the atmosphere, but it has not been confirmed."
+        },
+        "el": {
+          "explorer": "Ο Τιτάνας ίσως έχει «παγοηφαίστεια» που βγάζουν υγρό νερό αντί για λιωμένο πέτρωμα. Οι επιστήμονες δεν είναι σίγουροι.",
+          "scientist": "Ο Τιτάνας ίσως έχει κρυοηφαιστειότητα, όπου το υγρό νερό παίζει τον ρόλο της «λάβας» αντί για λιωμένο πέτρωμα. Αυτό θα μπορούσε να αναπληρώνει το μεθάνιο της ατμόσφαιρας, αλλά δεν έχει επιβεβαιωθεί."
+        }
       },
       "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
     },
     {
-      "id": "titan-habitability", "kind": "hypothesis", "review": "proposed",
+      "id": "titan-habitability",
+      "kind": "hypothesis",
+      "review": "approved",
       "text": {
-        "en": { "explorer": "Some places on Titan might have conditions suitable for life. So far there is no evidence of life.", "scientist": "Titan could potentially harbour environments with conditions suitable for life, but there is so far no evidence of life." },
-        "el": { "explorer": "Κάποια σημεία του Τιτάνα ίσως έχουν συνθήκες κατάλληλες για ζωή. Μέχρι στιγμής δεν υπάρχει καμία ένδειξη ζωής.", "scientist": "Ο Τιτάνας ίσως φιλοξενεί περιβάλλοντα με συνθήκες κατάλληλες για ζωή, αλλά μέχρι στιγμής δεν υπάρχει καμία ένδειξη ζωής." }
+        "en": {
+          "explorer": "Some places on Titan might have conditions suitable for life. So far there is no evidence of life.",
+          "scientist": "Titan could potentially harbour environments with conditions suitable for life, but so far there is no evidence of life."
+        },
+        "el": {
+          "explorer": "Κάποια σημεία του Τιτάνα ίσως έχουν συνθήκες κατάλληλες για ζωή. Μέχρι στιγμής δεν υπάρχει καμία ένδειξη ζωής.",
+          "scientist": "Ο Τιτάνας ίσως φιλοξενεί περιβάλλοντα με συνθήκες κατάλληλες για ζωή, αλλά μέχρι στιγμής δεν υπάρχει καμία ένδειξη ζωής."
+        }
       },
       "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
     }
   ],
   "didYouKnow": [
-    { "text": { "en": "The \"sand\" in Titan's dunes is thought to look something like coffee grounds.", "el": "Η «άμμος» στους αμμόλοφους του Τιτάνα πιστεύεται ότι μοιάζει κάπως με κατακάθι καφέ." }, "source": "https://science.nasa.gov/saturn/moons/titan/facts/" },
-    { "text": { "en": "Each season on Titan lasts more than seven Earth years.", "el": "Κάθε εποχή στον Τιτάνα διαρκεί πάνω από επτά γήινα χρόνια." }, "source": "https://science.nasa.gov/saturn/moons/titan/facts/" },
-    { "text": { "en": "In 2005 the Huygens probe landed on Titan: the first landing ever in the outer Solar System.", "el": "Το 2005 το σκάφος Huygens προσεδαφίστηκε στον Τιτάνα: η πρώτη προσεδάφιση στο εξωτερικό Ηλιακό Σύστημα." }, "source": "https://science.nasa.gov/saturn/moons/titan/exploration/" },
-    { "text": { "en": "Titan was discovered in 1655 by Christiaan Huygens.", "el": "Ο Τιτάνας ανακαλύφθηκε το 1655 από τον Christiaan Huygens." }, "source": "https://science.nasa.gov/saturn/moons/titan/facts/" }
+    {
+      "text": {
+        "en": "The \"sand\" in Titan's dunes is thought to look something like coffee grounds.",
+        "el": "Η «άμμος» στους αμμόλοφους του Τιτάνα πιστεύεται ότι μοιάζει κάπως με κατακάθι καφέ."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+    },
+    {
+      "text": {
+        "en": "Each season on Titan lasts more than seven Earth years.",
+        "el": "Κάθε εποχή στον Τιτάνα διαρκεί πάνω από επτά γήινα χρόνια."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+    },
+    {
+      "text": {
+        "en": "In 2005 the Huygens probe landed on Titan: the first landing ever in the outer Solar System.",
+        "el": "Το 2005 το σκάφος Huygens προσεδαφίστηκε στον Τιτάνα: η πρώτη προσεδάφιση στο εξωτερικό Ηλιακό Σύστημα."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/titan/exploration/"
+    },
+    {
+      "text": {
+        "en": "Titan was discovered in 1655 by Christiaan Huygens.",
+        "el": "Ο Τιτάνας ανακαλύφθηκε το 1655 από τον Christiaan Huygens."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
+    }
   ],
   "interior": {
-    "review": "proposed",
+    "review": "approved",
     "layers": [
-      { "key": "rockyCore", "r": 0.6, "evidence": "inferred" },
-      { "key": "highPressureIce", "r": 0.76, "evidence": "inferred" },
-      { "key": "ocean", "r": 0.9, "evidence": "inferred" },
-      { "key": "iceShell", "r": 1, "evidence": "inferred" }
+      {
+        "key": "rockyCore",
+        "r": 0.6,
+        "evidence": "inferred"
+      },
+      {
+        "key": "highPressureIce",
+        "r": 0.76,
+        "evidence": "inferred"
+      },
+      {
+        "key": "ocean",
+        "r": 0.9,
+        "evidence": "inferred"
+      },
+      {
+        "key": "iceShell",
+        "r": 1,
+        "evidence": "inferred"
+      }
     ],
     "source": "https://science.nasa.gov/saturn/moons/titan/facts/"
   }

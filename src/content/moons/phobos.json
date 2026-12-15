@@ -1,6 +1,9 @@
 {
   "id": "phobos",
-  "tags": ["rocky", "irregular"],
+  "tags": [
+    "rocky",
+    "irregular"
+  ],
   "image": "PIA10368",
   "summary": {
     "en": {
@@ -13,51 +16,116 @@
     }
   },
   "missions": [
-    { "name": "Mars Global Surveyor", "kind": "remote", "agency": "NASA",
-      "note": { "en": "Observed it from orbit around Mars", "el": "Τον παρατήρησε από τροχιά γύρω από τον Άρη" },
-      "source": "https://science.nasa.gov/mars/moons/phobos/" },
-    { "name": "Mars Reconnaissance Orbiter", "years": "2008", "kind": "remote", "agency": "NASA",
-      "note": { "en": "Photographed it from orbit around Mars (HiRISE camera)", "el": "Τον φωτογράφισε από τροχιά γύρω από τον Άρη (κάμερα HiRISE)" },
-      "source": "https://science.nasa.gov/photojournal/phobos-from-6800-kilometers-color" }
+    {
+      "name": "Mars Global Surveyor",
+      "kind": "remote",
+      "agency": "NASA",
+      "note": {
+        "en": "Observed it from orbit around Mars",
+        "el": "Τον παρατήρησε από τροχιά γύρω από τον Άρη"
+      },
+      "source": "https://science.nasa.gov/mars/moons/phobos/"
+    },
+    {
+      "name": "Mars Reconnaissance Orbiter",
+      "years": "2008",
+      "kind": "remote",
+      "agency": "NASA",
+      "note": {
+        "en": "Photographed it from orbit around Mars (HiRISE camera)",
+        "el": "Τον φωτογράφισε από τροχιά γύρω από τον Άρη (κάμερα HiRISE)"
+      },
+      "source": "https://science.nasa.gov/photojournal/phobos-from-6800-kilometers-color"
+    }
   ],
   "claims": [
     {
-      "id": "phobos-no-atmosphere", "kind": "observed", "review": "proposed",
+      "id": "phobos-no-atmosphere",
+      "kind": "observed",
+      "review": "approved",
       "text": {
-        "en": { "explorer": "Phobos has no air at all.", "scientist": "Phobos has no atmosphere." },
-        "el": { "explorer": "Ο Φόβος δεν έχει καθόλου αέρα.", "scientist": "Ο Φόβος δεν έχει ατμόσφαιρα." }
+        "en": {
+          "explorer": "Phobos has no atmosphere: there is no air around it.",
+          "scientist": "Phobos has no atmosphere."
+        },
+        "el": {
+          "explorer": "Ο Φόβος δεν έχει ατμόσφαιρα: γύρω του δεν υπάρχει αέρας.",
+          "scientist": "Ο Φόβος δεν έχει ατμόσφαιρα."
+        }
       },
       "source": "https://science.nasa.gov/mars/moons/phobos/"
     },
     {
-      "id": "phobos-impacts", "kind": "observed", "review": "proposed",
+      "id": "phobos-impacts",
+      "kind": "observed",
+      "review": "approved",
       "text": {
-        "en": { "explorer": "Phobos is covered in craters. One huge crater, Stickney, comes from a crash that nearly broke it apart.", "scientist": "Phobos bears thousands of impact craters. The giant crater Stickney records an impact that nearly shattered the moon." },
-        "el": { "explorer": "Ο Φόβος είναι γεμάτος κρατήρες. Ένας τεράστιος κρατήρας, ο Stickney, προέρχεται από μια σύγκρουση που παραλίγο να τον διαλύσει.", "scientist": "Ο Φόβος φέρει χιλιάδες κρατήρες πρόσκρουσης. Ο γιγάντιος κρατήρας Stickney καταγράφει μια πρόσκρουση που παραλίγο να θρυμματίσει τον δορυφόρο." }
+        "en": {
+          "explorer": "Phobos is covered in craters made by impacts. A giant impact, which left the huge crater Stickney, almost broke it apart.",
+          "scientist": "Phobos's surface bears thousands of meteorite impact craters. A giant impact, recorded by the large crater Stickney, nearly shattered the moon."
+        },
+        "el": {
+          "explorer": "Ο Φόβος είναι γεμάτος κρατήρες από προσκρούσεις. Μια γιγαντιαία πρόσκρουση, που άφησε τον τεράστιο κρατήρα Stickney, παραλίγο να τον διαλύσει.",
+          "scientist": "Η επιφάνεια του Φόβου φέρει χιλιάδες κρατήρες από προσκρούσεις μετεωριτών. Μια γιγαντιαία πρόσκρουση, που καταγράφεται στον μεγάλο κρατήρα Stickney, παραλίγο να θρυμματίσει τον δορυφόρο."
+        }
       },
       "source": "https://science.nasa.gov/mars/moons/phobos/"
     },
     {
-      "id": "phobos-future", "kind": "inferred", "review": "proposed",
+      "id": "phobos-future",
+      "kind": "inferred",
+      "review": "approved",
       "text": {
-        "en": { "explorer": "Phobos is slowly falling towards Mars. In about 50 million years it may crash into Mars or break up into a ring.", "scientist": "Phobos's orbit is decaying. Projections suggest it will either hit Mars or be torn apart into a ring in about 50 million years." },
-        "el": { "explorer": "Ο Φόβος πέφτει σιγά σιγά προς τον Άρη. Σε περίπου 50 εκατομμύρια χρόνια μπορεί να συγκρουστεί με τον Άρη ή να διαλυθεί σε δακτύλιο.", "scientist": "Η τροχιά του Φόβου συρρικνώνεται. Οι προβλέψεις δείχνουν ότι σε περίπου 50 εκατομμύρια χρόνια είτε θα πέσει στον Άρη είτε θα διαλυθεί σχηματίζοντας δακτύλιο." }
+        "en": {
+          "explorer": "Phobos is slowly getting closer to Mars. In about 50 million years it will either crash into Mars or break up and form a ring.",
+          "scientist": "Phobos's orbit is gradually shrinking. If this continues, in about 50 million years Phobos will either collide with Mars or break up into a ring around the planet."
+        },
+        "el": {
+          "explorer": "Ο Φόβος πλησιάζει σιγά σιγά τον Άρη. Σε περίπου 50 εκατομμύρια χρόνια είτε θα πέσει πάνω στον Άρη είτε θα διαλυθεί και θα σχηματίσει δακτύλιο.",
+          "scientist": "Η τροχιά του Φόβου μικραίνει σταδιακά. Αν αυτό συνεχιστεί, σε περίπου 50 εκατομμύρια χρόνια ο Φόβος είτε θα συγκρουστεί με τον Άρη είτε θα διαλυθεί σχηματίζοντας δακτύλιο γύρω από τον πλανήτη."
+        }
       },
       "source": "https://science.nasa.gov/mars/moons/phobos/"
     },
     {
-      "id": "phobos-origin", "kind": "hypothesis", "review": "proposed",
+      "id": "phobos-origin",
+      "kind": "hypothesis",
+      "review": "approved",
       "text": {
-        "en": { "explorer": "Phobos may be an asteroid that Mars captured long ago, but scientists disagree about this.", "scientist": "Phobos may be a captured asteroid; its surface resembles dark carbonaceous asteroids. Some evidence contradicts this idea, and its origin is still debated." },
-        "el": { "explorer": "Ο Φόβος μπορεί να είναι ένας αστεροειδής που «έπιασε» ο Άρης πριν από πολύ καιρό, αλλά οι επιστήμονες διαφωνούν γι' αυτό.", "scientist": "Ο Φόβος ίσως είναι αστεροειδής που αιχμαλωτίστηκε· η επιφάνειά του μοιάζει με σκοτεινούς ανθρακούχους αστεροειδείς. Ορισμένα στοιχεία έρχονται σε αντίθεση με αυτή την ιδέα, και η προέλευσή του παραμένει ανοιχτό ερώτημα." }
+        "en": {
+          "explorer": "Phobos may be an asteroid that Mars captured long ago, but some scientists have found evidence against this idea.",
+          "scientist": "Phobos's surface appears to be made of C-type material, similar to dark carbonaceous chondrite asteroids, which suggests it may be a captured asteroid. Other evidence contradicts this, so its origin remains debated."
+        },
+        "el": {
+          "explorer": "Ο Φόβος ίσως είναι ένας αστεροειδής που «αιχμαλώτισε» ο Άρης πριν από πολύ καιρό, αλλά κάποιοι επιστήμονες έχουν βρει στοιχεία που αντικρούουν αυτή την ιδέα.",
+          "scientist": "Η επιφάνεια του Φόβου φαίνεται να αποτελείται από υλικό τύπου C, παρόμοιο με τους σκοτεινούς αστεροειδείς ανθρακούχων χονδριτών, κάτι που υποδηλώνει ότι ίσως είναι αστεροειδής που αιχμαλωτίστηκε. Άλλα στοιχεία έρχονται σε αντίθεση με αυτό, οπότε η προέλευσή του παραμένει ανοιχτό ερώτημα."
+        }
       },
       "source": "https://science.nasa.gov/mars/moons/phobos/"
     }
   ],
   "didYouKnow": [
-    { "text": { "en": "Phobos goes around Mars three times every day.", "el": "Ο Φόβος κάνει τρεις γύρους γύρω από τον Άρη κάθε μέρα." }, "source": "https://science.nasa.gov/mars/moons/phobos/" },
-    { "text": { "en": "Phobos orbits so close to Mars that from some places on the planet it cannot always be seen.", "el": "Ο Φόβος βρίσκεται τόσο κοντά στον Άρη, που από ορισμένα σημεία του πλανήτη δεν φαίνεται πάντα." }, "source": "https://science.nasa.gov/mars/moons/phobos/" },
-    { "text": { "en": "Phobos was discovered in 1877 by the astronomer Asaph Hall.", "el": "Ο Φόβος ανακαλύφθηκε το 1877 από τον αστρονόμο Asaph Hall." }, "source": "https://science.nasa.gov/mars/moons/phobos/" }
+    {
+      "text": {
+        "en": "Phobos goes around Mars three times every day.",
+        "el": "Ο Φόβος κάνει τρεις γύρους γύρω από τον Άρη κάθε μέρα."
+      },
+      "source": "https://science.nasa.gov/mars/moons/phobos/"
+    },
+    {
+      "text": {
+        "en": "Phobos orbits so close to Mars that from some places on the planet it cannot always be seen.",
+        "el": "Ο Φόβος βρίσκεται τόσο κοντά στον Άρη, που από ορισμένα σημεία του πλανήτη δεν φαίνεται πάντα."
+      },
+      "source": "https://science.nasa.gov/mars/moons/phobos/"
+    },
+    {
+      "text": {
+        "en": "Phobos was discovered in 1877 by the astronomer Asaph Hall.",
+        "el": "Ο Φόβος ανακαλύφθηκε το 1877 από τον αστρονόμο Asaph Hall."
+      },
+      "source": "https://science.nasa.gov/mars/moons/phobos/"
+    }
   ],
   "interior": null
 }

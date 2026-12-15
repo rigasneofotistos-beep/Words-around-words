@@ -314,5 +314,13 @@
     "proteus": "on Proteus",
     "nereid": "on Nereid",
     "larissa": "on Larissa"
+  },
+  "search": {
+    "label": "Search for a moon or planet",
+    "placeholder": "Find a moon…",
+    "results": "Search results",
+    "none": "Nothing found",
+    "moonOf": "moon of {planetOf}",
+    "planet": "planet"
   }
 }

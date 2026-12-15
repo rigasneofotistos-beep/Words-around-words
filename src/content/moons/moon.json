@@ -1,82 +1,192 @@
 {
   "id": "moon",
-  "tags": ["rocky"],
+  "tags": [
+    "rocky"
+  ],
   "image": "PIA00405",
   "summary": {
     "en": {
-      "explorer": "Our Moon is the only world beyond Earth where people have walked. It is rocky, dusty and covered in craters, and it always shows us the same face.",
-      "scientist": "Earth's only natural satellite is a differentiated rocky body with a crust, mantle and iron-rich core. It is tidally locked to Earth, and samples returned by Apollo are still being studied today."
+      "explorer": "Our Moon is the only world beyond Earth where people have walked. It is rocky, dusty and covered in craters, and from Earth we always see the same side of it.",
+      "scientist": "Earth's only natural satellite is a rocky, differentiated body with a crust, a mantle and an iron-rich core. It is tidally locked to Earth, and the samples returned by Apollo are still being studied."
     },
     "el": {
-      "explorer": "Η Σελήνη μας είναι ο μόνος κόσμος έξω από τη Γη όπου έχουν περπατήσει άνθρωποι. Είναι βραχώδης, σκονισμένη και γεμάτη κρατήρες, και μας δείχνει πάντα την ίδια πλευρά της.",
-      "scientist": "Ο μοναδικός φυσικός δορυφόρος της Γης είναι ένα βραχώδες σώμα με διαφοροποιημένο εσωτερικό: φλοιό, μανδύα και πυρήνα πλούσιο σε σίδηρο. Είναι παλιρροιακά κλειδωμένη με τη Γη, και τα δείγματα που έφερε το πρόγραμμα Apollo μελετώνται ακόμη."
+      "explorer": "Η Σελήνη μας είναι ο μόνος κόσμος έξω από τη Γη όπου έχουν περπατήσει άνθρωποι. Είναι βραχώδης, σκονισμένη και γεμάτη κρατήρες, και από τη Γη βλέπουμε πάντα την ίδια πλευρά της.",
+      "scientist": "Ο μοναδικός φυσικός δορυφόρος της Γης είναι ένα βραχώδες σώμα με διαφοροποιημένο εσωτερικό: φλοιό, μανδύα και πυρήνα πλούσιο σε σίδηρο. Είναι παλιρροιακά κλειδωμένος με τη Γη, και τα δείγματα που έφερε το πρόγραμμα Apollo μελετώνται ακόμη."
     }
   },
   "missions": [
-    { "name": "Soviet flyby", "years": "1959", "kind": "flyby", "agency": "USSR",
-      "note": { "en": "First view of the far side", "el": "Πρώτη ματιά στην αθέατη πλευρά" },
-      "source": "https://science.nasa.gov/moon/facts/" },
-    { "name": "Apollo", "years": "1969–1972", "kind": "crewed", "agency": "NASA",
-      "note": { "en": "12 astronauts walked on the Moon", "el": "12 αστροναύτες περπάτησαν στη Σελήνη" },
-      "source": "https://science.nasa.gov/solar-system/moons/facts/" },
-    { "name": "Chandrayaan-1", "years": "2008", "kind": "orbiter", "agency": "ISRO",
-      "note": { "en": "First definite discovery of water", "el": "Πρώτη βέβαιη ανακάλυψη νερού" },
-      "source": "https://science.nasa.gov/moon/facts/" },
-    { "name": "GRAIL", "years": "2011–2012", "kind": "orbiter", "agency": "NASA",
-      "note": { "en": "Mapped the Moon's gravity to study its interior", "el": "Χαρτογράφησε τη βαρύτητα της Σελήνης για να μελετήσει το εσωτερικό της" },
-      "source": "https://science.nasa.gov/mission/grail/" },
-    { "name": "Artemis II", "years": "2026", "kind": "crewed", "agency": "NASA",
-      "note": { "en": "Crewed flyby around the Moon", "el": "Πτήση με πλήρωμα γύρω από τη Σελήνη" },
-      "source": "https://science.nasa.gov/moon/" }
+    {
+      "name": "Soviet flyby",
+      "years": "1959",
+      "kind": "flyby",
+      "agency": "USSR",
+      "note": {
+        "en": "First view of the far side",
+        "el": "Πρώτη ματιά στην αθέατη πλευρά"
+      },
+      "source": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "name": "Apollo",
+      "years": "1969–1972",
+      "kind": "crewed",
+      "agency": "NASA",
+      "note": {
+        "en": "12 astronauts walked on the Moon",
+        "el": "12 αστροναύτες περπάτησαν στη Σελήνη"
+      },
+      "source": "https://science.nasa.gov/solar-system/moons/facts/"
+    },
+    {
+      "name": "Chandrayaan-1",
+      "years": "2008",
+      "kind": "orbiter",
+      "agency": "ISRO",
+      "note": {
+        "en": "First definite discovery of water",
+        "el": "Πρώτη βέβαιη ανακάλυψη νερού"
+      },
+      "source": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "name": "GRAIL",
+      "years": "2011–2012",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Mapped the Moon's gravity to study its interior",
+        "el": "Χαρτογράφησε τη βαρύτητα της Σελήνης για να μελετήσει το εσωτερικό της"
+      },
+      "source": "https://science.nasa.gov/mission/grail/"
+    },
+    {
+      "name": "Artemis II",
+      "years": "2026",
+      "kind": "crewed",
+      "agency": "NASA",
+      "note": {
+        "en": "Crewed flyby around the Moon",
+        "el": "Πτήση με πλήρωμα γύρω από τη Σελήνη"
+      },
+      "source": "https://science.nasa.gov/moon/"
+    }
   ],
   "claims": [
     {
-      "id": "moon-same-face", "kind": "observed", "review": "proposed",
+      "id": "moon-same-face",
+      "kind": "observed",
+      "review": "approved",
       "text": {
-        "en": { "explorer": "The Moon always shows Earth the same side.", "scientist": "The Moon is tidally locked: it spins once on its axis for every orbit around Earth, so the same hemisphere always faces us." },
-        "el": { "explorer": "Η Σελήνη δείχνει πάντα στη Γη την ίδια πλευρά της.", "scientist": "Η Σελήνη είναι παλιρροιακά κλειδωμένη: κάνει μία περιστροφή γύρω από τον άξονά της σε κάθε περιφορά γύρω από τη Γη, οπότε βλέπουμε πάντα το ίδιο ημισφαίριο." }
+        "en": {
+          "explorer": "From Earth we always see the same side of the Moon.",
+          "scientist": "The Moon is tidally locked to Earth: it takes the same time to rotate once on its axis as to orbit Earth once. As a result, we always see the same hemisphere, the near side."
+        },
+        "el": {
+          "explorer": "Από τη Γη βλέπουμε πάντα την ίδια πλευρά της Σελήνης.",
+          "scientist": "Η Σελήνη είναι παλιρροιακά κλειδωμένη με τη Γη: χρειάζεται τον ίδιο χρόνο για να περιστραφεί μία φορά γύρω από τον άξονά της και για να κάνει μία περιφορά γύρω από τη Γη. Γι' αυτό βλέπουμε πάντα το ίδιο ημισφαίριο, την ορατή πλευρά της."
+        }
       },
       "source": "https://science.nasa.gov/moon/facts/"
     },
     {
-      "id": "moon-water", "kind": "observed", "review": "proposed",
+      "id": "moon-water",
+      "kind": "observed",
+      "review": "approved",
       "text": {
-        "en": { "explorer": "There is water on the Moon, mostly as ice in very cold, dark craters near the poles.", "scientist": "Water was first definitively detected in 2008 (Chandrayaan-1). Ice sits in permanently shadowed polar craters, and in 2020 SOFIA confirmed water on the sunlit surface too." },
-        "el": { "explorer": "Στη Σελήνη υπάρχει νερό, κυρίως σαν πάγος σε πολύ κρύους και σκοτεινούς κρατήρες κοντά στους πόλους.", "scientist": "Νερό εντοπίστηκε με βεβαιότητα για πρώτη φορά το 2008 (Chandrayaan-1). Πάγος υπάρχει σε πολικούς κρατήρες που δεν φωτίζονται ποτέ, και το 2020 το SOFIA επιβεβαίωσε νερό και στη φωτισμένη επιφάνεια." }
+        "en": {
+          "explorer": "There is water on the Moon, mostly as ice inside very cold craters near the poles that sunlight never reaches.",
+          "scientist": "Water on the Moon was first definitively detected in 2008 by India's Chandrayaan-1. Water ice persists in permanently shadowed craters near the poles, and in 2020 NASA's airborne observatory SOFIA confirmed water on the sunlit surface as well."
+        },
+        "el": {
+          "explorer": "Στη Σελήνη υπάρχει νερό, κυρίως σαν πάγος μέσα σε πολύ κρύους κρατήρες κοντά στους πόλους, όπου δεν φτάνει ποτέ το φως του Ήλιου.",
+          "scientist": "Νερό στη Σελήνη εντοπίστηκε με βεβαιότητα για πρώτη φορά το 2008 από το ινδικό Chandrayaan-1. Πάγος νερού διατηρείται σε μόνιμα σκιασμένους κρατήρες κοντά στους πόλους, και το 2020 το αερομεταφερόμενο αστεροσκοπείο SOFIA της NASA επιβεβαίωσε νερό και στη φωτισμένη επιφάνεια."
+        }
       },
       "source": "https://science.nasa.gov/moon/facts/"
     },
     {
-      "id": "moon-interior", "kind": "inferred", "review": "proposed",
+      "id": "moon-interior",
+      "kind": "inferred",
+      "review": "approved",
       "text": {
-        "en": { "explorer": "Inside, the Moon has layers: a crust, a mantle and a small iron core.", "scientist": "The Moon has a crust, a mantle and an iron-rich core, partly molten around a solid centre. Its interior is studied indirectly, for example by mapping its gravity (GRAIL)." },
-        "el": { "explorer": "Μέσα της η Σελήνη έχει στρώματα: φλοιό, μανδύα και έναν μικρό σιδερένιο πυρήνα.", "scientist": "Η Σελήνη έχει φλοιό, μανδύα και πυρήνα πλούσιο σε σίδηρο, με λιωμένο στρώμα γύρω από ένα στερεό κέντρο. Το εσωτερικό της μελετάται έμμεσα, για παράδειγμα με χαρτογράφηση της βαρύτητάς της (GRAIL)." }
+        "en": {
+          "explorer": "Inside, the Moon has layers: a crust, a mantle and a core that is rich in iron.",
+          "scientist": "The Moon is differentiated into a crust, a mantle and an iron-rich core, which consists of a solid inner core surrounded by a liquid outer layer. These layers are inferred indirectly, for example from high-resolution mapping of the Moon's gravity field (GRAIL)."
+        },
+        "el": {
+          "explorer": "Στο εσωτερικό της η Σελήνη έχει στρώματα: φλοιό, μανδύα και πυρήνα πλούσιο σε σίδηρο.",
+          "scientist": "Το εσωτερικό της Σελήνης είναι διαφοροποιημένο σε φλοιό, μανδύα και πυρήνα πλούσιο σε σίδηρο, ο οποίος αποτελείται από έναν στερεό εσωτερικό πυρήνα που περιβάλλεται από ένα υγρό εξωτερικό στρώμα. Τα στρώματα αυτά συμπεραίνονται έμμεσα, για παράδειγμα από τη λεπτομερή χαρτογράφηση του βαρυτικού πεδίου της Σελήνης (GRAIL)."
+        }
       },
       "source": "https://science.nasa.gov/moon/facts/"
     },
     {
-      "id": "moon-giant-impact", "kind": "hypothesis", "review": "proposed",
+      "id": "moon-giant-impact",
+      "kind": "hypothesis",
+      "review": "approved",
       "text": {
-        "en": { "explorer": "Scientists think the Moon formed when a body about the size of Mars crashed into the young Earth.", "scientist": "The leading explanation is a giant impact: a Mars-sized body hit the early Earth and the debris gathered into the Moon about 4.5 billion years ago." },
-        "el": { "explorer": "Οι επιστήμονες πιστεύουν ότι η Σελήνη σχηματίστηκε όταν ένα σώμα περίπου στο μέγεθος του Άρη συγκρούστηκε με τη νεαρή Γη.", "scientist": "Η επικρατέστερη εξήγηση είναι μια γιγαντιαία σύγκρουση: ένα σώμα στο μέγεθος του Άρη χτύπησε την πρώιμη Γη και τα θραύσματα συγκεντρώθηκαν σχηματίζοντας τη Σελήνη πριν από περίπου 4,5 δισεκατομμύρια χρόνια." }
+        "en": {
+          "explorer": "Scientists think the Moon formed after a body about the size of Mars crashed into the young Earth.",
+          "scientist": "The leading hypothesis is a giant impact: a body roughly the size of Mars collided with the early Earth, and the debris thrown into orbit gathered to form the Moon about 4.5 billion years ago."
+        },
+        "el": {
+          "explorer": "Οι επιστήμονες πιστεύουν ότι η Σελήνη σχηματίστηκε όταν ένα σώμα περίπου στο μέγεθος του Άρη συγκρούστηκε με τη νεαρή Γη.",
+          "scientist": "Η επικρατέστερη υπόθεση είναι μια γιγαντιαία σύγκρουση: ένα σώμα περίπου στο μέγεθος του Άρη συγκρούστηκε με την πρώιμη Γη, και τα συντρίμμια που εκτινάχθηκαν σε τροχιά συσσωματώθηκαν σχηματίζοντας τη Σελήνη πριν από περίπου 4,5 δισεκατομμύρια χρόνια."
+        }
       },
       "source": "https://science.nasa.gov/moon/facts/"
     }
   ],
   "didYouKnow": [
-    { "text": { "en": "The Moon is slowly moving away from Earth, by about 2.5 cm (one inch) every year.", "el": "Η Σελήνη απομακρύνεται σιγά σιγά από τη Γη, περίπου 2,5 εκατοστά τον χρόνο." }, "source": "https://science.nasa.gov/moon/facts/" },
-    { "text": { "en": "The Moon has no moons of its own, and no rings.", "el": "Η Σελήνη δεν έχει δικούς της δορυφόρους ούτε δακτυλίους." }, "source": "https://science.nasa.gov/moon/facts/" },
-    { "text": { "en": "Its volcanoes erupted long ago, but none has erupted for millions of years.", "el": "Τα ηφαίστειά της έδρασαν πριν από πολύ καιρό, αλλά κανένα δεν έχει εκραγεί εδώ και εκατομμύρια χρόνια." }, "source": "https://science.nasa.gov/moon/facts/" }
+    {
+      "text": {
+        "en": "The Moon is slowly moving away from Earth, by about 2.5 cm (one inch) every year.",
+        "el": "Η Σελήνη απομακρύνεται σιγά σιγά από τη Γη, περίπου 2,5 εκατοστά τον χρόνο."
+      },
+      "source": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "text": {
+        "en": "The Moon has no moons of its own, and no rings.",
+        "el": "Η Σελήνη δεν έχει δικούς της δορυφόρους ούτε δακτυλίους."
+      },
+      "source": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "text": {
+        "en": "Its volcanoes erupted long ago, but none has erupted for millions of years.",
+        "el": "Τα ηφαίστειά της έδρασαν πριν από πολύ καιρό, αλλά κανένα δεν έχει εκραγεί εδώ και εκατομμύρια χρόνια."
+      },
+      "source": "https://science.nasa.gov/moon/facts/"
+    }
   ],
   "interior": {
-    "review": "proposed",
+    "review": "approved",
     "layers": [
-      { "key": "innerCore", "r": 0.14, "evidence": "inferred" },
-      { "key": "outerCore", "r": 0.22, "evidence": "inferred" },
-      { "key": "mantle", "r": 0.9, "evidence": "inferred" },
-      { "key": "crust", "r": 1, "evidence": "inferred" }
+      {
+        "key": "innerCore",
+        "r": 0.14,
+        "evidence": "inferred"
+      },
+      {
+        "key": "outerCore",
+        "r": 0.22,
+        "evidence": "inferred"
+      },
+      {
+        "key": "mantle",
+        "r": 0.9,
+        "evidence": "inferred"
+      },
+      {
+        "key": "crust",
+        "r": 1,
+        "evidence": "inferred"
+      }
     ],
     "source": "https://science.nasa.gov/moon/facts/",
-    "extraSources": ["https://science.nasa.gov/mission/grail/"]
+    "extraSources": [
+      "https://science.nasa.gov/mission/grail/"
+    ]
   }
 }

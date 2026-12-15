@@ -17,7 +17,11 @@ The app is a separate static site; the portfolio links to it.
   («στον Τιτάνα»), plus `planetsOf` and `planetsTo`.
 - **Claim tags (observed / inferred / hypothesis).** The owner hasn't researched these yet. Every claim and interior
   in `src/content/moons/*.json` has `"review": "proposed"` until the owner approves it; set it to `"approved"` only on their word.
-  In dev mode the UI shows a "draft" badge for proposed items. Contested examples: oceans on Callisto, Dione and Mimas,
+  In dev mode the UI shows a "draft" badge for proposed items.
+  2026-12-15: the owner approved the claims and interiors for the Moon, Phobos, Europa and Titan, on two conditions: each source is legitimate (all are NASA Science pages)
+  and the text is reworded scientifically without changing the content. Enceladus is still `proposed`. For Phase 2b, the owner expects the same standard:
+  NASA Science, JPL or ESA sources, and precise wording. Keep observed facts separate from inferences inside one claim; e.g. Europa's surface age was split into its own inferred claim.
+- **Greek not yet reviewed** (as of 2026-12-15): the owner has not checked any Greek text yet. Contested examples: oceans on Callisto, Dione and Mimas,
   and on Triton, Ariel and Miranda. The Mercury/Venus "why no moons" lines are tagged `hypothesis` for now.
 - **Usage.** Ask the owner before continuing once weekly usage reaches 50%.
 

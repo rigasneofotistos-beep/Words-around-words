@@ -7,4 +7,7 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   base: './',
   plugins: [react(), tailwindcss()],
+  // The main chunk (~700 kB, ~190 kB gzipped) is mostly moon data and both languages' texts,
+  // which every page needs. Secondary pages are lazy-loaded in App.tsx.
+  build: { chunkSizeWarningLimit: 800 },
 })

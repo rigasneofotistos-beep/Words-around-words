@@ -1,0 +1,109 @@
+{
+  "id": "janus",
+  "tags": [
+    "icy",
+    "irregular"
+  ],
+  "image": "PIA12714",
+  "summary": {
+    "en": {
+      "explorer": "Janus is a potato-shaped moon that shares its orbit with another moon, Epimetheus. About every four years they swap places.",
+      "scientist": "Janus is a small, potato-shaped moon that shares its orbit with Epimetheus; about every four years their gravitational interaction makes them trade inner and outer orbits. It is probably a rubble pile made largely of water ice."
+    },
+    "el": {
+      "explorer": "Ο Ιανός είναι ένας δορυφόρος σε σχήμα πατάτας που μοιράζεται την τροχιά του με έναν άλλο δορυφόρο, τον Επιμηθέα. Περίπου κάθε τέσσερα χρόνια αλλάζουν θέσεις.",
+      "scientist": "Ο Ιανός είναι ένας μικρός δορυφόρος σε σχήμα πατάτας που μοιράζεται την τροχιά του με τον Επιμηθέα· περίπου κάθε τέσσερα χρόνια η βαρυτική τους αλληλεπίδραση τους κάνει να ανταλλάσσουν εσωτερική και εξωτερική τροχιά. Πιθανότατα είναι σωρός συντριμμάτων, κυρίως από πάγο νερού."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 1",
+      "years": "1980",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Confirmed that two moons share the orbit",
+        "el": "Επιβεβαίωσε ότι δύο δορυφόροι μοιράζονται την τροχιά"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/janus/"
+    },
+    {
+      "name": "Cassini",
+      "years": "2004–2017",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Several close approaches",
+        "el": "Αρκετές κοντινές προσεγγίσεις"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/janus/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "janus-swap",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Janus and Epimetheus share an orbit and swap places about every four years.",
+          "scientist": "Janus shares its orbit with Epimetheus; their gravitational interaction makes them trade inner and outer orbits about every four years. This is the only such configuration known in the Solar System."
+        },
+        "el": {
+          "explorer": "Ο Ιανός και ο Επιμηθέας μοιράζονται μια τροχιά και αλλάζουν θέσεις περίπου κάθε τέσσερα χρόνια.",
+          "scientist": "Ο Ιανός μοιράζεται την τροχιά του με τον Επιμηθέα· η βαρυτική τους αλληλεπίδραση τους κάνει να ανταλλάσσουν εσωτερική και εξωτερική τροχιά περίπου κάθε τέσσερα χρόνια. Είναι η μόνη τέτοια διάταξη που γνωρίζουμε στο Ηλιακό Σύστημα."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/janus/"
+    },
+    {
+      "id": "janus-rubble",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Janus is probably a loose pile of icy rubble.",
+          "scientist": "Janus is thought to be composed largely of water ice and is probably a rubble pile."
+        },
+        "el": {
+          "explorer": "Ο Ιανός πιθανότατα είναι ένας χαλαρός σωρός από παγωμένα συντρίμμια.",
+          "scientist": "Ο Ιανός θεωρείται ότι αποτελείται κυρίως από πάγο νερού και πιθανότατα είναι σωρός συντριμμάτων."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/janus/"
+    },
+    {
+      "id": "janus-origin",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Janus and Epimetheus may once have been one moon that broke apart.",
+          "scientist": "Janus and Epimetheus may have formed by the break-up of a single moon."
+        },
+        "el": {
+          "explorer": "Ο Ιανός και ο Επιμηθέας ίσως κάποτε ήταν ένας δορυφόρος που διαλύθηκε.",
+          "scientist": "Ο Ιανός και ο Επιμηθέας ίσως σχηματίστηκαν από τη διάσπαση ενός μόνο δορυφόρου."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/janus/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Janus is named after a Roman god usually shown with two faces, one looking forward and one looking back.",
+        "el": "Ο Ιανός πήρε το όνομά του από έναν Ρωμαίο θεό που συνήθως απεικονίζεται με δύο πρόσωπα, ένα που κοιτάζει μπροστά και ένα πίσω."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/janus/"
+    },
+    {
+      "text": {
+        "en": "In 1966 Audouin Dollfus observed a moon he named Janus. In 1978 astronomers realised there were actually two moons in the same orbit, and Voyager 1 confirmed it in 1980.",
+        "el": "Το 1966 ο Audouin Dollfus παρατήρησε έναν δορυφόρο που ονόμασε Ιανό. Το 1978 οι αστρονόμοι κατάλαβαν ότι στην ίδια τροχιά υπήρχαν στην πραγματικότητα δύο δορυφόροι, και το Voyager 1 το επιβεβαίωσε το 1980."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/janus/"
+    }
+  ],
+  "interior": null
+}

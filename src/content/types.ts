@@ -27,6 +27,9 @@ export type Claim = {
   review: Review;
   text: Bi<Levels>;
   source: string;
+  extraSources?: string[];
+  /** Owner asked to look at this again later (sources disagree or are thin). */
+  recheck?: boolean;
 };
 
 export type InteriorLayerKey =

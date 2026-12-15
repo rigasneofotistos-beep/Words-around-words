@@ -17,6 +17,39 @@
   },
   "missions": [
     {
+      "name": "Mariner 9",
+      "years": "1971–1972",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Mars orbiter; at least 80 photos of Phobos and Deimos",
+        "el": "Σε τροχιά γύρω από τον Άρη· τουλάχιστον 80 φωτογραφίες του Φόβου και του Δείμου"
+      },
+      "source": "https://science.nasa.gov/mission/mariner-9/"
+    },
+    {
+      "name": "Viking 1",
+      "years": "1976–1980",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Mars orbiter; images of both moons",
+        "el": "Σε τροχιά γύρω από τον Άρη· εικόνες και των δύο δορυφόρων"
+      },
+      "source": "https://science.nasa.gov/mission/viking-1/"
+    },
+    {
+      "name": "Viking 2",
+      "years": "1977",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Came within 28 km of Deimos",
+        "el": "Πέρασε σε απόσταση 28 km από τον Δείμο"
+      },
+      "source": "https://science.nasa.gov/mission/viking-2/"
+    },
+    {
       "name": "Mars Reconnaissance Orbiter",
       "years": "2009",
       "kind": "orbiter",

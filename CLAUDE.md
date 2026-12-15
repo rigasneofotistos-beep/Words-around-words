@@ -21,6 +21,9 @@ The app is a separate static site; the portfolio links to it.
   2026-12-15: the owner approved the claims and interiors for the Moon, Phobos, Europa and Titan, on two conditions: each source is legitimate (all are NASA Science pages)
   and the text is reworded scientifically without changing the content. Enceladus approved too (2026-12-15). For Phase 2b, the owner expects the same standard:
   NASA Science, JPL or ESA sources, and precise wording. Keep observed facts separate from inferences inside one claim; e.g. Europa's surface age was split into its own inferred claim.
+- **Re-check later: Io's magnetic field.** NASA's Io facts page says Io has its own magnetic field; NASA's Ganymede pages say
+  Ganymede is the only moon known to have one. Shown as a hypothesis with `"recheck": true` in `src/content/moons/io.json`.
+  Any claim with `recheck: true` is on this list.
 - **Greek not yet reviewed** (as of 2026-12-15): the owner has not checked any Greek text yet. Contested examples: oceans on Callisto, Dione and Mimas,
   and on Triton, Ariel and Miranda. The Mercury/Venus "why no moons" lines are tagged `hypothesis` for now.
 - **Usage.** Ask the owner before continuing once weekly usage reaches 50%.
@@ -57,7 +60,7 @@ Vite + React + TypeScript + Tailwind v4. Static, no backend, no accounts, **no t
 
   `npm run images:build` downloads each image and saves a 900 px JPEG to `public/images/moons/`.
   Look at each image before writing its alt text.
-- Interior schematics are drawn only where a source describes the layers, and they are always labelled "schematic, not to scale".
+- Interior schematics are drawn only where there is scientific data on the layers (owner, 2026-12-15),, and they are always labelled "schematic, not to scale".
   When there is no evidence, set `interior: null` (e.g. Phobos).
 - Size comparison:
   - `npm run geo:build` builds `public/geo/` from Natural Earth 1:50m (in `data-raw/naturalearth/`).

@@ -1,0 +1,130 @@
+{
+  "id": "tethys",
+  "tags": [
+    "icy"
+  ],
+  "image": "PIA07738",
+  "summary": {
+    "en": {
+      "explorer": "Tethys is an icy moon of Saturn with a huge crater called Odysseus and a giant canyon called Ithaca Chasma.",
+      "scientist": "Tethys has a low density, which suggests it is almost entirely water ice. Its surface shows the 400 km Odysseus crater and Ithaca Chasma, a vast canyon whose origin is still debated."
+    },
+    "el": {
+      "explorer": "Η Τηθύς είναι ένας παγωμένος δορυφόρος του Κρόνου με έναν τεράστιο κρατήρα, τον Οδυσσέα, και ένα γιγάντιο φαράγγι, το Ithaca Chasma.",
+      "scientist": "Η Τηθύς έχει χαμηλή πυκνότητα, που υποδηλώνει ότι αποτελείται σχεδόν εξ ολοκλήρου από πάγο νερού. Στην επιφάνειά της φαίνονται ο κρατήρας Οδυσσέας, διαμέτρου 400 km, και το Ithaca Chasma, ένα τεράστιο φαράγγι του οποίου η προέλευση συζητείται ακόμη."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 1",
+      "years": "1980",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+    },
+    {
+      "name": "Voyager 2",
+      "years": "1981",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+    },
+    {
+      "name": "Cassini",
+      "years": "2004–2017",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "tethys-odysseus",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Tethys has a giant crater called Odysseus.",
+          "scientist": "The Odysseus crater is about 400 km in diameter."
+        },
+        "el": {
+          "explorer": "Η Τηθύς έχει έναν τεράστιο κρατήρα, τον Οδυσσέα.",
+          "scientist": "Ο κρατήρας Οδυσσέας έχει διάμετρο περίπου 400 km."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+    },
+    {
+      "id": "tethys-ithaca",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "A huge canyon called Ithaca Chasma runs across Tethys.",
+          "scientist": "Ithaca Chasma is a vast canyon about 100 km (62 miles) wide and 3–5 km (2–3 miles) deep."
+        },
+        "el": {
+          "explorer": "Ένα τεράστιο φαράγγι, το Ithaca Chasma, διασχίζει την Τηθύ.",
+          "scientist": "Το Ithaca Chasma είναι ένα τεράστιο φαράγγι πλάτους περίπου 100 km και βάθους 3–5 km."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+    },
+    {
+      "id": "tethys-ice",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Tethys is probably made almost completely of water ice.",
+          "scientist": "Tethys's low density suggests it is composed almost entirely of water ice."
+        },
+        "el": {
+          "explorer": "Η Τηθύς πιθανότατα αποτελείται σχεδόν εξ ολοκλήρου από πάγο νερού.",
+          "scientist": "Η χαμηλή πυκνότητα της Τηθύος υποδηλώνει ότι αποτελείται σχεδόν εξ ολοκλήρου από πάγο νερού."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+    },
+    {
+      "id": "tethys-ithaca-origin",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Nobody knows for sure how the giant canyon formed. Maybe water inside Tethys froze and expanded, or maybe the crash that made Odysseus cracked it.",
+          "scientist": "Ithaca Chasma may have formed when internal liquid water expanded as it froze. An alternative theory is that the Odysseus impact generated the forces that created it."
+        },
+        "el": {
+          "explorer": "Κανείς δεν ξέρει σίγουρα πώς σχηματίστηκε το γιγάντιο φαράγγι. Ίσως νερό στο εσωτερικό της Τηθύος πάγωσε και διαστάλθηκε ή ίσως τη ράγισε η σύγκρουση που δημιούργησε τον Οδυσσέα.",
+          "scientist": "Το Ithaca Chasma ίσως σχηματίστηκε όταν υγρό νερό στο εσωτερικό διαστάλθηκε καθώς πάγωνε. Σύμφωνα με μια εναλλακτική θεωρία, η πρόσκρουση του Οδυσσέα δημιούργησε τις δυνάμεις που το προκάλεσαν."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Tethys is Saturn's fifth-largest moon.",
+        "el": "Η Τηθύς είναι ο πέμπτος μεγαλύτερος δορυφόρος του Κρόνου."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+    },
+    {
+      "text": {
+        "en": "Two smaller moons share Tethys's orbit, held in place by its gravity.",
+        "el": "Δύο μικρότεροι δορυφόροι μοιράζονται την τροχιά της Τηθύος, κρατημένοι στη θέση τους από τη βαρύτητά της."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+    },
+    {
+      "text": {
+        "en": "Tethys was discovered in 1684 by Giovanni Cassini.",
+        "el": "Η Τηθύς ανακαλύφθηκε το 1684 από τον Giovanni Cassini."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/tethys/"
+    }
+  ],
+  "interior": null
+}

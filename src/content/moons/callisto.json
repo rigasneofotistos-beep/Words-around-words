@@ -44,6 +44,17 @@
       "kind": "flyby",
       "agency": "NASA",
       "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+    },
+    {
+      "name": "JUICE",
+      "years": "2023–2031",
+      "kind": "enRoute",
+      "agency": "ESA",
+      "note": {
+        "en": "Launched 2023, reaches Jupiter 2031; will fly by Callisto",
+        "el": "Εκτοξεύτηκε το 2023, φτάνει στον Δία το 2031· θα περάσει κοντά από την Καλλιστώ"
+      },
+      "source": "https://www.esa.int/Science_Exploration/Space_Science/Juice/Juice_factsheet"
     }
   ],
   "claims": [
@@ -81,7 +92,7 @@
     },
     {
       "id": "callisto-interior",
-      "kind": "inferred",
+      "kind": "hypothesis",
       "review": "proposed",
       "text": {
         "en": {

@@ -1,0 +1,134 @@
+{
+  "id": "iapetus",
+  "tags": [
+    "icy"
+  ],
+  "image": "PIA06166",
+  "summary": {
+    "en": {
+      "explorer": "Iapetus has two faces: one side is as dark as coal and the other is bright. It also has a long ridge of mountains around its middle.",
+      "scientist": "Iapetus is strikingly two-toned: its leading hemisphere is as dark as coal while the trailing side is bright. A ridge of mountains about 10 km high girdles its equator, and the origin of both features is still debated."
+    },
+    "el": {
+      "explorer": "Ο Ιαπετός έχει δύο πρόσωπα: η μία πλευρά του είναι σκοτεινή σαν κάρβουνο και η άλλη φωτεινή. Έχει επίσης μια μακριά οροσειρά γύρω από τη «μέση» του.",
+      "scientist": "Ο Ιαπετός έχει έντονα δίχρωμη όψη: το ημισφαίριο που προπορεύεται στην τροχιά είναι σκοτεινό σαν κάρβουνο, ενώ το άλλο είναι φωτεινό. Μια οροσειρά ύψους περίπου 10 km περιβάλλει τον ισημερινό του, και η προέλευση και των δύο χαρακτηριστικών συζητείται ακόμη."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 1",
+      "years": "1980",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+    },
+    {
+      "name": "Voyager 2",
+      "years": "1981",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+    },
+    {
+      "name": "Cassini",
+      "years": "2004–2017",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Close flyby in September 2007",
+        "el": "Κοντινό πέρασμα τον Σεπτέμβριο του 2007"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "iapetus-two-tone",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "One side of Iapetus is as dark as coal and the other side is bright.",
+          "scientist": "Iapetus's leading hemisphere is as dark as coal (albedo 0.03–0.05, slightly reddish), while the trailing hemisphere is bright."
+        },
+        "el": {
+          "explorer": "Η μία πλευρά του Ιαπετού είναι σκοτεινή σαν κάρβουνο και η άλλη φωτεινή.",
+          "scientist": "Το ημισφαίριο του Ιαπετού που προπορεύεται στην τροχιά είναι σκοτεινό σαν κάρβουνο (λευκαύγεια 0,03–0,05, ελαφρώς κοκκινωπό), ενώ το πίσω ημισφαίριο είναι φωτεινό."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+    },
+    {
+      "id": "iapetus-ridge",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "A line of mountains about 10 km high runs around the middle of Iapetus.",
+          "scientist": "A chain of mountains about 10 km high girdles Iapetus's equator."
+        },
+        "el": {
+          "explorer": "Μια σειρά από βουνά ύψους περίπου 10 km περιτρέχει τη «μέση» του Ιαπετού.",
+          "scientist": "Μια αλυσίδα βουνών ύψους περίπου 10 km περιβάλλει τον ισημερινό του Ιαπετού."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+    },
+    {
+      "id": "iapetus-dark-side",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Scientists have different ideas about why one side is so dark. It may be dust from the moon Phoebe, with ice then escaping from the warmer dark areas.",
+          "scientist": "Several explanations exist for the dark hemisphere: Iapetus may sweep up dark particles from Phoebe, ice volcanism might spread dark material, and thermal segregation (ice evaporating from warmer dark areas) is probably the most important process."
+        },
+        "el": {
+          "explorer": "Οι επιστήμονες έχουν διάφορες ιδέες για το γιατί η μία πλευρά είναι τόσο σκοτεινή. Ίσως είναι σκόνη από τον δορυφόρο Φοίβη, ενώ στη συνέχεια ο πάγος διαφεύγει από τις θερμότερες σκοτεινές περιοχές.",
+          "scientist": "Υπάρχουν διάφορες εξηγήσεις για το σκοτεινό ημισφαίριο: ο Ιαπετός ίσως μαζεύει σκοτεινά σωματίδια από τη Φοίβη, ίσως παγοηφαίστεια σκορπίζουν σκοτεινό υλικό, ενώ ο θερμικός διαχωρισμός (πάγος που εξατμίζεται από τις θερμότερες σκοτεινές περιοχές) είναι πιθανότατα η σημαντικότερη διεργασία."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+    },
+    {
+      "id": "iapetus-ridge-origin",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Nobody is sure how the mountain ridge formed.",
+          "scientist": "There are two theories for the ridge: it formed when Iapetus rotated much faster, or it is material left from the collapse of a ring."
+        },
+        "el": {
+          "explorer": "Κανείς δεν είναι σίγουρος πώς σχηματίστηκε η οροσειρά.",
+          "scientist": "Υπάρχουν δύο θεωρίες για την οροσειρά: ότι σχηματίστηκε όταν ο Ιαπετός περιστρεφόταν πολύ γρηγορότερα ή ότι είναι υλικό από την κατάρρευση ενός δακτυλίου."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Iapetus is the only large moon of Saturn with a nice view of Saturn's rings.",
+        "el": "Ο Ιαπετός είναι ο μόνος μεγάλος δορυφόρος του Κρόνου από όπου φαίνονται ωραία οι δακτύλιοι του Κρόνου."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+    },
+    {
+      "text": {
+        "en": "Iapetus has been called the yin and yang of Saturn's moons.",
+        "el": "Τον Ιαπετό τον έχουν αποκαλέσει το «γιν και γιανγκ» των δορυφόρων του Κρόνου."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+    },
+    {
+      "text": {
+        "en": "Iapetus was discovered in 1671 by Giovanni Cassini.",
+        "el": "Ο Ιαπετός ανακαλύφθηκε το 1671 από τον Giovanni Cassini."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/iapetus/"
+    }
+  ],
+  "interior": null
+}

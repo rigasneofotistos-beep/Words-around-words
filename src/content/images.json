@@ -227,5 +227,172 @@
       "en": "A dark star field with a yellow arrow pointing to a tiny dot: Himalia. An inset shows the dot enlarged into a blur of a few pixels, next to a wireframe globe.",
       "el": "Ένα σκοτεινό πεδίο με αστέρια και ένα κίτρινο βέλος που δείχνει μια μικροσκοπική κουκκίδα: την Ιμαλία. Ένα ένθετο δείχνει την κουκκίδα μεγεθυμένη, σαν θολό σύνολο λίγων pixel, δίπλα σε μια σφαίρα από πλέγμα."
     }
+  },
+  {
+    "id": "PIA12570",
+    "moon": "mimas",
+    "title": "Flying by the \"Death Star\" Moon",
+    "mission": "Cassini",
+    "instrument": "Imaging Science Subsystem - Narrow Angle",
+    "credit": "NASA/JPL-Caltech/Space Science Institute",
+    "colour": "monochrome",
+    "colourNote": {
+      "en": "A black-and-white image. The source does not describe it as colour.",
+      "el": "Ασπρόμαυρη εικόνα. Η πηγή δεν την περιγράφει ως έγχρωμη."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/flying-by-the-death-star-moon",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia12/pia12570/PIA12570.jpg",
+    "file": "images/moons/mimas-PIA12570.jpg",
+    "alt": {
+      "en": "Mimas, grey and covered in craters, with the huge crater Herschel on the right side of its disc.",
+      "el": "Ο Μίμας, γκρίζος και γεμάτος κρατήρες, με τον τεράστιο κρατήρα Herschel στη δεξιά πλευρά του δίσκου."
+    },
+    "dateAdded": "2010-03-29"
+  },
+  {
+    "id": "PIA07738",
+    "moon": "tethys",
+    "title": "Tethys in Full View",
+    "mission": "Cassini",
+    "instrument": "Imaging Science Subsystem",
+    "credit": "NASA/JPL/Space Science Institute",
+    "colour": "monochrome",
+    "colourNote": {
+      "en": "A black-and-white image. The source does not describe it as colour.",
+      "el": "Ασπρόμαυρη εικόνα. Η πηγή δεν την περιγράφει ως έγχρωμη."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/tethys-in-full-view",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia07/pia07738/PIA07738.jpg",
+    "file": "images/moons/tethys-PIA07738.jpg",
+    "alt": {
+      "en": "Tethys as a full grey disc covered in craters, with long grooves across the lower left part.",
+      "el": "Η Τηθύς ως ολόκληρος γκρίζος δίσκος γεμάτος κρατήρες, με μακριές αυλακώσεις στο κάτω αριστερό μέρος."
+    },
+    "dateAdded": "2005-09-29"
+  },
+  {
+    "id": "PIA07745",
+    "moon": "dione",
+    "title": "Icy Crescent",
+    "mission": "Cassini",
+    "instrument": "Imaging Science Subsystem",
+    "credit": "NASA/JPL/Space Science Institute",
+    "colour": "monochrome",
+    "colourNote": {
+      "en": "A black-and-white image. The source does not describe it as colour.",
+      "el": "Ασπρόμαυρη εικόνα. Η πηγή δεν την περιγράφει ως έγχρωμη."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/icy-crescent",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia07/pia07745/PIA07745.jpg",
+    "file": "images/moons/dione-PIA07745.jpg",
+    "alt": {
+      "en": "A thin grey crescent along the edge of Dione, showing rough, cratered ground against black space.",
+      "el": "Μια λεπτή γκρίζα ημισέληνος στην άκρη της Διώνης, που δείχνει τραχύ έδαφος με κρατήρες πάνω σε μαύρο φόντο."
+    },
+    "dateAdded": "2005-10-17"
+  },
+  {
+    "id": "PIA07763",
+    "moon": "rhea",
+    "title": "Rhea: Full Moon",
+    "mission": "Cassini",
+    "instrument": "Imaging Science Subsystem",
+    "credit": "NASA/JPL/Space Science Institute",
+    "colour": "monochrome",
+    "colourNote": {
+      "en": "A black-and-white image. The source does not describe it as colour.",
+      "el": "Ασπρόμαυρη εικόνα. Η πηγή δεν την περιγράφει ως έγχρωμη."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/rhea-full-moon",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia07/pia07763/PIA07763.jpg",
+    "file": "images/moons/rhea-PIA07763.jpg",
+    "alt": {
+      "en": "Rhea as a full grey disc densely covered in craters of many sizes.",
+      "el": "Η Ρέα ως ολόκληρος γκρίζος δίσκος, πυκνά καλυμμένος με κρατήρες κάθε μεγέθους."
+    },
+    "dateAdded": "2005-12-06"
+  },
+  {
+    "id": "PIA06166",
+    "moon": "iapetus",
+    "title": "Encountering Iapetus",
+    "mission": "Cassini",
+    "instrument": "Imaging Science Subsystem",
+    "credit": "NASA/JPL/Space Science Institute",
+    "colour": "monochrome",
+    "colourNote": {
+      "en": "A black-and-white image. The source does not describe it as colour.",
+      "el": "Ασπρόμαυρη εικόνα. Η πηγή δεν την περιγράφει ως έγχρωμη."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/encountering-iapetus",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia06/pia06166/PIA06166.jpg",
+    "file": "images/moons/iapetus-PIA06166.jpg",
+    "alt": {
+      "en": "Iapetus in grey: a dark surface with a bright, snowy-looking area at the top and a straight ridge running across the middle.",
+      "el": "Ο Ιαπετός σε γκρίζους τόνους: σκοτεινή επιφάνεια με μια φωτεινή περιοχή που μοιάζει χιονισμένη στο πάνω μέρος και μια ευθεία οροσειρά που διασχίζει τη μέση."
+    },
+    "dateAdded": "2005-01-07"
+  },
+  {
+    "id": "PIA07740",
+    "moon": "hyperion",
+    "title": "Odd World",
+    "mission": "Cassini",
+    "instrument": "Imaging Science Subsystem",
+    "credit": "NASA/JPL/Space Science Institute",
+    "colour": "false",
+    "colourNote": {
+      "en": "False colour: the colours show differences in surface material, not what your eyes would see.",
+      "el": "Ψευδοχρώματα: τα χρώματα δείχνουν διαφορές στο υλικό της επιφάνειας, όχι αυτό που θα έβλεπαν τα μάτια σου."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/odd-world",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia07/pia07740/PIA07740.jpg",
+    "file": "images/moons/hyperion-PIA07740.jpg",
+    "alt": {
+      "en": "Hyperion, a lumpy, potato-shaped moon whose surface is packed with deep pits like a sponge, in false colour.",
+      "el": "Ο Υπερίων, ένας ακανόνιστος δορυφόρος σε σχήμα πατάτας, με επιφάνεια γεμάτη βαθιές κοιλότητες σαν σφουγγάρι, σε ψευδοχρώματα."
+    }
+  },
+  {
+    "id": "PIA06073",
+    "moon": "phoebe",
+    "title": "Phoebe Hi-Resolution Mosaic",
+    "mission": "Cassini",
+    "instrument": "Imaging Science Subsystem",
+    "credit": "NASA/JPL/Space Science Institute",
+    "colour": "monochrome",
+    "colourNote": {
+      "en": "A black-and-white image. The source does not describe it as colour.",
+      "el": "Ασπρόμαυρη εικόνα. Η πηγή δεν την περιγράφει ως έγχρωμη."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/phoebe-hi-resolution-mosaic",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia06/pia06073/PIA06073.jpg",
+    "file": "images/moons/phoebe-PIA06073.jpg",
+    "alt": {
+      "en": "A close-up of part of Phoebe in grey: a battered surface with many craters of all sizes, some with bright walls.",
+      "el": "Κοντινή εικόνα μέρους της Φοίβης σε γκρίζους τόνους: χτυπημένη επιφάνεια με πολλούς κρατήρες κάθε μεγέθους, μερικούς με φωτεινά τοιχώματα."
+    },
+    "dateAdded": "2004-06-23"
+  },
+  {
+    "id": "PIA12714",
+    "moon": "janus",
+    "title": "Blasted Janus",
+    "mission": "Cassini",
+    "instrument": "Imaging Science Subsystem",
+    "credit": "NASA/JPL/Space Science Institute",
+    "colour": "monochrome",
+    "colourNote": {
+      "en": "A black-and-white image. The source does not describe it as colour.",
+      "el": "Ασπρόμαυρη εικόνα. Η πηγή δεν την περιγράφει ως έγχρωμη."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/blasted-janus",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia12/pia12714/PIA12714.jpg",
+    "file": "images/moons/janus-PIA12714.jpg",
+    "alt": {
+      "en": "Janus in grey: a small, lumpy, potato-shaped moon covered in craters, against black space.",
+      "el": "Ο Ιανός σε γκρίζους τόνους: ένας μικρός, ακανόνιστος δορυφόρος σε σχήμα πατάτας, γεμάτος κρατήρες, πάνω σε μαύρο φόντο."
+    },
+    "dateAdded": "2010-09-06"
   }
 ]

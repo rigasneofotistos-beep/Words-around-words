@@ -82,6 +82,17 @@
         "el": "Καθ' οδόν προς την Ευρώπη"
       },
       "source": "https://science.nasa.gov/jupiter/moons/europa/"
+    },
+    {
+      "name": "JUICE",
+      "years": "2023–2031",
+      "kind": "enRoute",
+      "agency": "ESA",
+      "note": {
+        "en": "Launched 2023, reaches Jupiter 2031; will fly by Europa",
+        "el": "Εκτοξεύτηκε το 2023, φτάνει στον Δία το 2031· θα περάσει κοντά από την Ευρώπη"
+      },
+      "source": "https://www.esa.int/Science_Exploration/Space_Science/Juice/Juice_factsheet"
     }
   ],
   "claims": [

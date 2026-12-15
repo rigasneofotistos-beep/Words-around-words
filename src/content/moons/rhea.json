@@ -1,0 +1,111 @@
+{
+  "id": "rhea",
+  "tags": [
+    "icy"
+  ],
+  "image": "PIA07763",
+  "summary": {
+    "en": {
+      "explorer": "Rhea is Saturn's second-largest moon, a cold mix of ice and rock like a dirty snowball. It has a very thin layer of oxygen and carbon dioxide around it.",
+      "scientist": "Rhea, Saturn's second-largest moon, is thought to be a homogeneous mixture of about three quarters ice and one quarter rock. Cassini detected a tenuous exosphere of oxygen and carbon dioxide."
+    },
+    "el": {
+      "explorer": "Η Ρέα είναι ο δεύτερος μεγαλύτερος δορυφόρος του Κρόνου, ένα κρύο μείγμα πάγου και πετρωμάτων σαν βρόμικη χιονόμπαλα. Έχει γύρω της ένα πολύ λεπτό στρώμα οξυγόνου και διοξειδίου του άνθρακα.",
+      "scientist": "Η Ρέα, ο δεύτερος μεγαλύτερος δορυφόρος του Κρόνου, θεωρείται ομοιογενές μείγμα περίπου τριών τετάρτων πάγου και ενός τετάρτου πετρωμάτων. Το Cassini εντόπισε μια αραιή εξώσφαιρα από οξυγόνο και διοξείδιο του άνθρακα."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 1",
+      "years": "1980",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/saturn/moons/rhea/"
+    },
+    {
+      "name": "Voyager 2",
+      "years": "1981",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/saturn/moons/rhea/"
+    },
+    {
+      "name": "Cassini",
+      "years": "2004–2017",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Found a thin atmosphere in 2010",
+        "el": "Βρήκε λεπτή ατμόσφαιρα το 2010"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/rhea/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "rhea-exosphere",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Rhea has an extremely thin layer of oxygen and carbon dioxide around it.",
+          "scientist": "In 2010 Cassini detected a very thin atmosphere, an exosphere, of oxygen and carbon dioxide. The oxygen appears to come from Saturn's magnetic field sweeping over Rhea; the source of the carbon dioxide is less certain."
+        },
+        "el": {
+          "explorer": "Η Ρέα έχει γύρω της ένα εξαιρετικά λεπτό στρώμα οξυγόνου και διοξειδίου του άνθρακα.",
+          "scientist": "Το 2010 το Cassini εντόπισε μια πολύ λεπτή ατμόσφαιρα, εξώσφαιρα, από οξυγόνο και διοξείδιο του άνθρακα. Το οξυγόνο φαίνεται να προέρχεται από το μαγνητικό πεδίο του Κρόνου που σαρώνει τη Ρέα· η πηγή του διοξειδίου του άνθρακα είναι λιγότερο βέβαιη."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/rhea/"
+    },
+    {
+      "id": "rhea-composition",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Rhea is probably about three quarters ice and one quarter rock, all mixed together.",
+          "scientist": "Rhea's density suggests it is about three quarters ice and one quarter rock, thought to be a homogeneous mixture rather than separate layers."
+        },
+        "el": {
+          "explorer": "Η Ρέα πιθανότατα είναι περίπου τρία τέταρτα πάγος και ένα τέταρτο πέτρωμα, όλα αναμεμειγμένα.",
+          "scientist": "Η πυκνότητα της Ρέας υποδηλώνει ότι είναι περίπου τρία τέταρτα πάγος και ένα τέταρτο πέτρωμα, που θεωρείται ότι είναι ομοιογενές μείγμα και όχι ξεχωριστά στρώματα."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/rhea/"
+    },
+    {
+      "id": "rhea-rings",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Rhea might have a thin ring of its own, but this has not been confirmed.",
+          "scientist": "In 2008 Cassini found evidence of material orbiting Rhea: a broad debris disk and at least one ring appear to have been detected. This has not been confirmed."
+        },
+        "el": {
+          "explorer": "Η Ρέα ίσως έχει δικό της λεπτό δακτύλιο, αλλά αυτό δεν έχει επιβεβαιωθεί.",
+          "scientist": "Το 2008 το Cassini βρήκε ενδείξεις υλικού σε τροχιά γύρω από τη Ρέα: φαίνεται ότι εντοπίστηκαν ένας ευρύς δίσκος συντριμμάτων και τουλάχιστον ένας δακτύλιος. Αυτό δεν έχει επιβεβαιωθεί."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/rhea/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Rhea goes once around Saturn in about 4.5 Earth days.",
+        "el": "Η Ρέα κάνει μία περιφορά γύρω από τον Κρόνο σε περίπου 4,5 γήινες ημέρες."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/rhea/"
+    },
+    {
+      "text": {
+        "en": "Rhea was discovered in 1672 by Giovanni Cassini.",
+        "el": "Η Ρέα ανακαλύφθηκε το 1672 από τον Giovanni Cassini."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/rhea/"
+    }
+  ],
+  "interior": null
+}

@@ -44,6 +44,17 @@
         "el": "Κοντινό πέρασμα από τον Γανυμήδη"
       },
       "source": "https://science.nasa.gov/jupiter/moons/ganymede/"
+    },
+    {
+      "name": "JUICE",
+      "years": "2023–2031",
+      "kind": "enRoute",
+      "agency": "ESA",
+      "note": {
+        "en": "Launched 2023, reaches Jupiter 2031; will be the first spacecraft to orbit a moon in the outer Solar System",
+        "el": "Εκτοξεύτηκε το 2023, φτάνει στον Δία το 2031· θα είναι το πρώτο σκάφος σε τροχιά γύρω από δορυφόρο στο εξωτερικό Ηλιακό Σύστημα"
+      },
+      "source": "https://www.esa.int/Science_Exploration/Space_Science/Juice/Juice_factsheet"
     }
   ],
   "claims": [

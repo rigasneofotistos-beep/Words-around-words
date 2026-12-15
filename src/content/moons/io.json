@@ -133,6 +133,26 @@
       "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
     },
     {
+      "id": "io-magnetic-field",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "recheck": true,
+      "text": {
+        "en": {
+          "explorer": "Io might have its own magnetic field, but NASA's information about this does not agree, so it is still an open question.",
+          "scientist": "NASA's Io facts page states that Io's iron core gives it its own magnetic field, while NASA's Ganymede pages call Ganymede the only moon known to have one. Whether Io has an intrinsic magnetic field is therefore treated here as unresolved."
+        },
+        "el": {
+          "explorer": "Η Ιώ ίσως έχει δικό της μαγνητικό πεδίο, αλλά οι πληροφορίες της NASA γι' αυτό δεν συμφωνούν, οπότε παραμένει ανοιχτό ερώτημα.",
+          "scientist": "Η σελίδα της NASA για την Ιώ αναφέρει ότι ο σιδερένιος πυρήνας της της δίνει δικό της μαγνητικό πεδίο, ενώ οι σελίδες της NASA για τον Γανυμήδη τον χαρακτηρίζουν τον μόνο γνωστό δορυφόρο με δικό του πεδίο. Γι' αυτό το αν η Ιώ έχει εγγενές μαγνητικό πεδίο θεωρείται εδώ ανοιχτό ερώτημα."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/",
+      "extraSources": [
+        "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+      ]
+    },
+    {
       "id": "io-life",
       "kind": "inferred",
       "review": "proposed",

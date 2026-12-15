@@ -1,0 +1,146 @@
+{
+  "id": "dione",
+  "tags": [
+    "icy"
+  ],
+  "image": "PIA07745",
+  "summary": {
+    "en": {
+      "explorer": "Dione is an icy moon of Saturn. Bright lines across its surface turned out to be huge cliffs of ice.",
+      "scientist": "Dione is an icy moon whose density suggests that about a third of it is a dense core, probably silicate rock. Its bright 'wispy' terrain consists of ice cliffs that point to past tectonic activity."
+    },
+    "el": {
+      "explorer": "Η Διώνη είναι ένας παγωμένος δορυφόρος του Κρόνου. Φωτεινές γραμμές στην επιφάνειά της αποδείχτηκε ότι είναι τεράστιοι γκρεμοί από πάγο.",
+      "scientist": "Η Διώνη είναι ένας παγωμένος δορυφόρος του οποίου η πυκνότητα υποδηλώνει ότι περίπου το ένα τρίτο του είναι πυκνός πυρήνας, πιθανώς από πυριτικά πετρώματα. Το φωτεινό «νηματοειδές» έδαφός της αποτελείται από γκρεμούς πάγου που δείχνουν τεκτονική δραστηριότητα στο παρελθόν."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager",
+      "years": "1980–1981",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Saw bright, wispy lines",
+        "el": "Είδε φωτεινές, νηματοειδείς γραμμές"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/dione/"
+    },
+    {
+      "name": "Cassini",
+      "years": "2004–2017",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Flybys from 2005 showed the wisps are ice cliffs",
+        "el": "Τα περάσματα από το 2005 έδειξαν ότι οι γραμμές είναι γκρεμοί πάγου"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/dione/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "dione-wisps",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "The bright lines on Dione are really tall cliffs of ice.",
+          "scientist": "Cassini flybys starting in 2005 showed that the bright 'wisps' seen by Voyager are ice cliffs and canyon walls."
+        },
+        "el": {
+          "explorer": "Οι φωτεινές γραμμές στη Διώνη είναι στην πραγματικότητα ψηλοί γκρεμοί από πάγο.",
+          "scientist": "Τα περάσματα του Cassini από το 2005 έδειξαν ότι οι φωτεινές «νηματοειδείς» γραμμές που είχε δει το Voyager είναι γκρεμοί πάγου και τοιχώματα φαραγγιών."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/dione/"
+    },
+    {
+      "id": "dione-tectonics",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "The cliffs show that Dione's surface once cracked and moved.",
+          "scientist": "These fracture cliffs suggest Dione experienced tectonic activity in the past, probably through subsidence cracking."
+        },
+        "el": {
+          "explorer": "Οι γκρεμοί δείχνουν ότι η επιφάνεια της Διώνης κάποτε ράγισε και μετακινήθηκε.",
+          "scientist": "Αυτοί οι γκρεμοί ρηγμάτων υποδηλώνουν ότι η Διώνη είχε τεκτονική δραστηριότητα στο παρελθόν, πιθανότατα λόγω ρηγμάτωσης από καθίζηση."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/dione/"
+    },
+    {
+      "id": "dione-core",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Inside Dione there is probably a rocky core, under a thick layer of ice.",
+          "scientist": "Dione's density suggests that about a third of it is a dense core, probably silicate rock, with water ice above."
+        },
+        "el": {
+          "explorer": "Στο εσωτερικό της Διώνης υπάρχει πιθανότατα βραχώδης πυρήνας, κάτω από ένα παχύ στρώμα πάγου.",
+          "scientist": "Η πυκνότητα της Διώνης υποδηλώνει ότι περίπου το ένα τρίτο της είναι πυκνός πυρήνας, πιθανώς από πυριτικά πετρώματα, με πάγο νερού από πάνω."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/dione/"
+    },
+    {
+      "id": "dione-spin",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Dione seems to have been turned exactly halfway around at some point. Why is a mystery.",
+          "scientist": "Dione seems to have spun exactly 180 degrees at some point, which remains a mystery."
+        },
+        "el": {
+          "explorer": "Η Διώνη φαίνεται ότι κάποια στιγμή γύρισε ακριβώς κατά το μισό. Το γιατί είναι μυστήριο.",
+          "scientist": "Η Διώνη φαίνεται ότι κάποια στιγμή περιστράφηκε ακριβώς κατά 180 μοίρες, κάτι που παραμένει μυστήριο."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/dione/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Dione goes around Saturn every 2.7 days, and its gravity keeps Enceladus in step: Enceladus goes around exactly twice for each orbit of Dione.",
+        "el": "Η Διώνη κάνει μία περιφορά γύρω από τον Κρόνο κάθε 2,7 ημέρες, και η βαρύτητά της κρατά τον Εγκέλαδο σε συγχρονισμό: ο Εγκέλαδος κάνει ακριβώς δύο περιφορές για κάθε μία της Διώνης."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/dione/"
+    },
+    {
+      "text": {
+        "en": "A tiny moon called Helene travels around Saturn ahead of Dione, in the same orbit.",
+        "el": "Ένας μικροσκοπικός δορυφόρος, η Ελένη, κινείται γύρω από τον Κρόνο μπροστά από τη Διώνη, στην ίδια τροχιά."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/dione/"
+    },
+    {
+      "text": {
+        "en": "Dione was discovered in 1684 by Giovanni Cassini.",
+        "el": "Η Διώνη ανακαλύφθηκε το 1684 από τον Giovanni Cassini."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/dione/"
+    }
+  ],
+  "interior": {
+    "review": "proposed",
+    "layers": [
+      {
+        "key": "rockyCore",
+        "r": 0.6,
+        "evidence": "inferred"
+      },
+      {
+        "key": "iceShell",
+        "r": 1,
+        "evidence": "inferred"
+      }
+    ],
+    "source": "https://science.nasa.gov/saturn/moons/dione/"
+  }
+}

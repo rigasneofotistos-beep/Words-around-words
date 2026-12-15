@@ -1,0 +1,134 @@
+{
+  "id": "mimas",
+  "tags": [
+    "icy"
+  ],
+  "image": "PIA12570",
+  "summary": {
+    "en": {
+      "explorer": "Mimas is a small, icy moon of Saturn with one giant crater, Herschel, which makes it look a bit like the Death Star from Star Wars.",
+      "scientist": "Mimas is a small moon whose low density suggests it is made almost entirely of water ice. It is dominated by Herschel, a 130 km crater from an impact that probably came close to breaking the moon apart."
+    },
+    "el": {
+      "explorer": "Ο Μίμας είναι ένας μικρός, παγωμένος δορυφόρος του Κρόνου με έναν τεράστιο κρατήρα, τον Herschel, που τον κάνει να μοιάζει λίγο με το «Άστρο του Θανάτου» από τον Πόλεμο των Άστρων.",
+      "scientist": "Ο Μίμας είναι ένας μικρός δορυφόρος του οποίου η χαμηλή πυκνότητα υποδηλώνει ότι αποτελείται σχεδόν εξ ολοκλήρου από πάγο νερού. Κυριαρχεί σε αυτόν ο Herschel, ένας κρατήρας 130 km από μια πρόσκρουση που πιθανότατα παραλίγο να διαλύσει τον δορυφόρο."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 1",
+      "years": "1980",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/saturn/moons/mimas/"
+    },
+    {
+      "name": "Voyager 2",
+      "years": "1980",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/saturn/moons/mimas/"
+    },
+    {
+      "name": "Cassini",
+      "years": "2004–2017",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Several close approaches",
+        "el": "Αρκετές κοντινές προσεγγίσεις"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/mimas/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "mimas-herschel",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Mimas has a giant crater called Herschel.",
+          "scientist": "The Herschel crater is about 130 km across."
+        },
+        "el": {
+          "explorer": "Ο Μίμας έχει έναν τεράστιο κρατήρα, τον Herschel.",
+          "scientist": "Ο κρατήρας Herschel έχει διάμετρο περίπου 130 km."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/mimas/"
+    },
+    {
+      "id": "mimas-impact",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "The crash that made Herschel probably almost broke Mimas apart.",
+          "scientist": "The impact that excavated Herschel probably came close to breaking Mimas apart."
+        },
+        "el": {
+          "explorer": "Η σύγκρουση που δημιούργησε τον Herschel πιθανότατα παραλίγο να διαλύσει τον Μίμαντα.",
+          "scientist": "Η πρόσκρουση που δημιούργησε τον Herschel πιθανότατα παραλίγο να θρυμματίσει τον Μίμαντα."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/mimas/"
+    },
+    {
+      "id": "mimas-ice",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Mimas is probably made almost completely of water ice.",
+          "scientist": "Mimas's low density suggests it consists almost entirely of water ice."
+        },
+        "el": {
+          "explorer": "Ο Μίμας πιθανότατα αποτελείται σχεδόν εξ ολοκλήρου από πάγο νερού.",
+          "scientist": "Η χαμηλή πυκνότητα του Μίμαντα υποδηλώνει ότι αποτελείται σχεδόν εξ ολοκλήρου από πάγο νερού."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/mimas/"
+    },
+    {
+      "id": "mimas-ocean",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Mimas might hide an ocean under its ice, or it might just have an oddly shaped icy core. Scientists are not sure.",
+          "scientist": "Cassini scientists found evidence that Mimas may have a subsurface ocean, or at least a football-shaped water-ice core. Yet Mimas appears to be frozen solid, which is puzzling."
+        },
+        "el": {
+          "explorer": "Ο Μίμας ίσως κρύβει ωκεανό κάτω από τον πάγο του ή ίσως έχει απλώς έναν πυρήνα πάγου με παράξενο σχήμα. Οι επιστήμονες δεν είναι σίγουροι.",
+          "scientist": "Επιστήμονες του Cassini βρήκαν ενδείξεις ότι ο Μίμας ίσως έχει υπόγειο ωκεανό ή τουλάχιστον έναν πυρήνα πάγου σε σχήμα μπάλας του ράγκμπι. Ωστόσο ο Μίμας φαίνεται να είναι εντελώς παγωμένος, κάτι που προκαλεί απορία."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/facts/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Mimas goes once around Saturn in only 22 hours and 36 minutes.",
+        "el": "Ο Μίμας κάνει μία περιφορά γύρω από τον Κρόνο σε μόλις 22 ώρες και 36 λεπτά."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/mimas/"
+    },
+    {
+      "text": {
+        "en": "Mimas always keeps the same face toward Saturn.",
+        "el": "Ο Μίμας δείχνει πάντα την ίδια πλευρά του στον Κρόνο."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/mimas/"
+    },
+    {
+      "text": {
+        "en": "Mimas was discovered in 1789 by William Herschel; its giant crater is named after him.",
+        "el": "Ο Μίμας ανακαλύφθηκε το 1789 από τον William Herschel· ο τεράστιος κρατήρας του πήρε το όνομά του."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/mimas/"
+    }
+  ],
+  "interior": null
+}

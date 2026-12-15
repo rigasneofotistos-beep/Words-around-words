@@ -1,0 +1,120 @@
+{
+  "id": "phoebe",
+  "tags": [
+    "irregular"
+  ],
+  "image": "PIA06073",
+  "summary": {
+    "en": {
+      "explorer": "Phoebe is a dark, battered moon that goes around Saturn backwards, far away from the planet. It may have come from the outer Solar System.",
+      "scientist": "Phoebe is a dark, distant moon on a retrograde orbit. It is most likely a captured object, possibly a Centaur from the Kuiper Belt, and it was Cassini's first target at Saturn in 2004."
+    },
+    "el": {
+      "explorer": "Η Φοίβη είναι ένας σκοτεινός, χτυπημένος δορυφόρος που γυρίζει γύρω από τον Κρόνο ανάποδα, πολύ μακριά από τον πλανήτη. Ίσως ήρθε από το εξωτερικό Ηλιακό Σύστημα.",
+      "scientist": "Η Φοίβη είναι ένας σκοτεινός, μακρινός δορυφόρος με ανάδρομη τροχιά. Πιθανότατα είναι σώμα που αιχμαλωτίστηκε, ίσως ένας Κένταυρος από τη Ζώνη Kuiper, και ήταν ο πρώτος στόχος του Cassini στον Κρόνο το 2004."
+    }
+  },
+  "missions": [
+    {
+      "name": "Cassini",
+      "years": "2004",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Flyby on 11 June 2004, its first target at Saturn",
+        "el": "Πέρασμα στις 11 Ιουνίου 2004, ο πρώτος του στόχος στον Κρόνο"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/phoebe/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "phoebe-retrograde",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Phoebe goes around Saturn in the opposite direction to most of Saturn's moons.",
+          "scientist": "Phoebe's orbit is retrograde."
+        },
+        "el": {
+          "explorer": "Η Φοίβη γυρίζει γύρω από τον Κρόνο αντίθετα από τους περισσότερους δορυφόρους του.",
+          "scientist": "Η τροχιά της Φοίβης είναι ανάδρομη."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/phoebe/"
+    },
+    {
+      "id": "phoebe-dark",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Phoebe is very dark: it reflects only a little of the sunlight that hits it.",
+          "scientist": "Phoebe reflects only 6 percent of the sunlight it receives."
+        },
+        "el": {
+          "explorer": "Η Φοίβη είναι πολύ σκοτεινή: ανακλά μόνο λίγο από το φως του Ήλιου που πέφτει πάνω της.",
+          "scientist": "Η Φοίβη ανακλά μόνο το 6% του ηλιακού φωτός που δέχεται."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/phoebe/"
+    },
+    {
+      "id": "phoebe-ring",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Phoebe makes one of Saturn's rings.",
+          "scientist": "Phoebe is the source of one of Saturn's rings."
+        },
+        "el": {
+          "explorer": "Η Φοίβη δημιουργεί έναν από τους δακτυλίους του Κρόνου.",
+          "scientist": "Η Φοίβη είναι η πηγή ενός από τους δακτυλίους του Κρόνου."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/facts/"
+    },
+    {
+      "id": "phoebe-origin",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Phoebe was probably captured by Saturn. It may have come from the Kuiper Belt, far beyond Neptune.",
+          "scientist": "Phoebe is most likely a captured object. Some scientists think it could be a captured Centaur, a body believed to have migrated inward from the Kuiper Belt."
+        },
+        "el": {
+          "explorer": "Η Φοίβη πιθανότατα αιχμαλωτίστηκε από τον Κρόνο. Ίσως ήρθε από τη Ζώνη Kuiper, πολύ πέρα από τον Ποσειδώνα.",
+          "scientist": "Η Φοίβη πιθανότατα είναι σώμα που αιχμαλωτίστηκε. Κάποιοι επιστήμονες πιστεύουν ότι ίσως είναι αιχμαλωτισμένος Κένταυρος, σώμα που πιστεύεται ότι μετακινήθηκε προς τα μέσα από τη Ζώνη Kuiper."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/phoebe/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Phoebe spins once on its axis every nine hours.",
+        "el": "Η Φοίβη περιστρέφεται μία φορά γύρω από τον άξονά της κάθε εννέα ώρες."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/phoebe/"
+    },
+    {
+      "text": {
+        "en": "Phoebe is another name for the goddess the Greeks called Artemis.",
+        "el": "Φοίβη είναι ένα άλλο όνομα για τη θεά που οι Έλληνες ονόμαζαν Άρτεμη."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/phoebe/"
+    },
+    {
+      "text": {
+        "en": "Phoebe was discovered in 1898 by William Pickering.",
+        "el": "Η Φοίβη ανακαλύφθηκε το 1898 από τον William Pickering."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/phoebe/"
+    }
+  ],
+  "interior": null
+}

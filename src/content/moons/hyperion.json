@@ -1,0 +1,114 @@
+{
+  "id": "hyperion",
+  "tags": [
+    "icy",
+    "irregular"
+  ],
+  "image": "PIA07740",
+  "summary": {
+    "en": {
+      "explorer": "Hyperion is a strange, lumpy moon full of deep pits, like a sponge. It tumbles around unpredictably as it goes around Saturn.",
+      "scientist": "Hyperion is an irregular, low-density moon with a punched-in, sponge-like surface. It rotates chaotically, and it is probably a remnant of a larger moon destroyed by a major impact."
+    },
+    "el": {
+      "explorer": "Ο Υπερίων είναι ένας παράξενος, ακανόνιστος δορυφόρος γεμάτος βαθιές κοιλότητες, σαν σφουγγάρι. Καθώς γυρίζει γύρω από τον Κρόνο, κάνει απρόβλεπτες τούμπες.",
+      "scientist": "Ο Υπερίων είναι ένας ακανόνιστος δορυφόρος χαμηλής πυκνότητας με επιφάνεια γεμάτη κοιλότητες, σαν σφουγγάρι. Περιστρέφεται χαοτικά και πιθανότατα είναι υπόλειμμα ενός μεγαλύτερου δορυφόρου που καταστράφηκε από μια μεγάλη πρόσκρουση."
+    }
+  },
+  "missions": [
+    {
+      "name": "Cassini",
+      "years": "2004–2017",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Close flyby on 26 September 2005",
+        "el": "Κοντινό πέρασμα στις 26 Σεπτεμβρίου 2005"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/hyperion/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "hyperion-chaotic",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Hyperion tumbles unpredictably as it orbits Saturn.",
+          "scientist": "Hyperion rotates chaotically, tumbling unpredictably through space as it orbits Saturn."
+        },
+        "el": {
+          "explorer": "Ο Υπερίων κάνει απρόβλεπτες τούμπες καθώς περιφέρεται γύρω από τον Κρόνο.",
+          "scientist": "Ο Υπερίων περιστρέφεται χαοτικά, κάνοντας απρόβλεπτες τούμπες καθώς περιφέρεται γύρω από τον Κρόνο."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/hyperion/"
+    },
+    {
+      "id": "hyperion-sponge",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Hyperion's surface is full of deep pits, so it looks like a sponge.",
+          "scientist": "Hyperion's surface has a punched-in look, somewhat like a sponge or a wasp nest."
+        },
+        "el": {
+          "explorer": "Η επιφάνεια του Υπερίωνα είναι γεμάτη βαθιές κοιλότητες και μοιάζει με σφουγγάρι.",
+          "scientist": "Η επιφάνεια του Υπερίωνα είναι γεμάτη βαθουλώματα, κάπως σαν σφουγγάρι ή φωλιά σφήκας."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/hyperion/"
+    },
+    {
+      "id": "hyperion-rubble",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Hyperion is so light for its size that it may be a loose pile of rubble.",
+          "scientist": "Hyperion's density is slightly more than half that of water, so it might be similar to a large rubble pile."
+        },
+        "el": {
+          "explorer": "Ο Υπερίων είναι τόσο ελαφρύς για το μέγεθός του που ίσως είναι ένας χαλαρός σωρός από συντρίμμια.",
+          "scientist": "Η πυκνότητα του Υπερίωνα είναι λίγο πάνω από το μισό της πυκνότητας του νερού, οπότε ίσως μοιάζει με μεγάλο σωρό συντριμμάτων."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/hyperion/"
+    },
+    {
+      "id": "hyperion-origin",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Hyperion may be a piece left over from a bigger moon that was smashed apart.",
+          "scientist": "Hyperion is probably a remnant of a larger moon that was destroyed by a major impact."
+        },
+        "el": {
+          "explorer": "Ο Υπερίων ίσως είναι κομμάτι που απέμεινε από έναν μεγαλύτερο δορυφόρο που διαλύθηκε.",
+          "scientist": "Ο Υπερίων πιθανότατα είναι υπόλειμμα ενός μεγαλύτερου δορυφόρου που καταστράφηκε από μια μεγάλη πρόσκρουση."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/hyperion/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Hyperion's surface builds up a charge of static electricity.",
+        "el": "Η επιφάνεια του Υπερίωνα φορτίζεται με στατικό ηλεκτρισμό."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/facts/"
+    },
+    {
+      "text": {
+        "en": "Hyperion was discovered in 1848, independently by William Lassell and by William and George Bond, who are jointly credited.",
+        "el": "Ο Υπερίων ανακαλύφθηκε το 1848, ανεξάρτητα από τον William Lassell και από τους William και George Bond, στους οποίους πιστώνεται από κοινού."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/hyperion/"
+    }
+  ],
+  "interior": null
+}

@@ -60,7 +60,7 @@ export type MoonContent = {
   interior: Interior | null; // null = no evidence -> no schematic
 };
 
-export type ImageColour = 'true' | 'approxTrue' | 'enhanced' | 'false';
+export type ImageColour = 'true' | 'approxTrue' | 'enhanced' | 'false' | 'monochrome' | 'unstated';
 
 export type ImageRecord = {
   id: string; // PIA or NASA ID

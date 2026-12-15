@@ -1,0 +1,82 @@
+{
+  "id": "deimos",
+  "tags": [
+    "rocky",
+    "irregular"
+  ],
+  "image": "PIA11826",
+  "summary": {
+    "en": {
+      "explorer": "Deimos is the smaller and more distant of Mars's two little moons. It is lumpy, not round, and covered in a thick layer of dust and broken rock.",
+      "scientist": "Deimos is the outer of Mars's two small, irregular moons. Its surface is mantled by a thick regolith and appears to be made of C-type material, like dark carbon-rich asteroids."
+    },
+    "el": {
+      "explorer": "Ο Δείμος είναι ο μικρότερος και πιο μακρινός από τους δύο μικρούς δορυφόρους του Άρη. Είναι ακανόνιστος, όχι στρογγυλός, και καλύπτεται από ένα παχύ στρώμα σκόνης και θρυμματισμένων πετρωμάτων.",
+      "scientist": "Ο Δείμος είναι ο εξωτερικός από τους δύο μικρούς, ακανόνιστους δορυφόρους του Άρη. Την επιφάνειά του καλύπτει παχύς ρηγόλιθος και φαίνεται να αποτελείται από υλικό τύπου C, όπως οι σκοτεινοί αστεροειδείς που είναι πλούσιοι σε άνθρακα."
+    }
+  },
+  "missions": [
+    {
+      "name": "Mars Reconnaissance Orbiter",
+      "years": "2009",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Mars orbiter; its HiRISE camera photographed Deimos",
+        "el": "Σε τροχιά γύρω από τον Άρη· η κάμερα HiRISE φωτογράφισε τον Δείμο"
+      },
+      "source": "https://science.nasa.gov/mars/moons/deimos/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "deimos-regolith",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Deimos is covered by a thick layer of dust and broken rock.",
+          "scientist": "Deimos is covered by a thick regolith, which may be as deep as about 100 m."
+        },
+        "el": {
+          "explorer": "Ο Δείμος καλύπτεται από ένα παχύ στρώμα σκόνης και θρυμματισμένων πετρωμάτων.",
+          "scientist": "Ο Δείμος καλύπτεται από παχύ ρηγόλιθο, που ίσως φτάνει σε βάθος περίπου 100 m."
+        }
+      },
+      "source": "https://science.nasa.gov/mars/moons/deimos/"
+    },
+    {
+      "id": "deimos-origin",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Deimos may be an asteroid that Mars captured long ago.",
+          "scientist": "Deimos's surface appears to be made of C-type material, similar to dark carbon-rich asteroids. Like Phobos, it is thought to be a captured asteroid, but this has not been confirmed."
+        },
+        "el": {
+          "explorer": "Ο Δείμος ίσως είναι ένας αστεροειδής που «αιχμαλώτισε» ο Άρης πριν από πολύ καιρό.",
+          "scientist": "Η επιφάνεια του Δείμου φαίνεται να αποτελείται από υλικό τύπου C, παρόμοιο με τους σκοτεινούς αστεροειδείς που είναι πλούσιοι σε άνθρακα. Όπως και ο Φόβος, θεωρείται αστεροειδής που αιχμαλωτίστηκε, αλλά αυτό δεν έχει επιβεβαιωθεί."
+        }
+      },
+      "source": "https://science.nasa.gov/mars/moons/deimos/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Deimos goes once around Mars in about 30 hours.",
+        "el": "Ο Δείμος κάνει μία περιφορά γύρω από τον Άρη σε περίπου 30 ώρες."
+      },
+      "source": "https://science.nasa.gov/mars/moons/deimos/"
+    },
+    {
+      "text": {
+        "en": "Deimos was discovered in 1877 by Asaph Hall. Its name means \"dread\": in Greek myth, Deimos was the brother of Phobos.",
+        "el": "Ο Δείμος ανακαλύφθηκε το 1877 από τον Asaph Hall. Στην ελληνική μυθολογία ο Δείμος ήταν αδελφός του Φόβου."
+      },
+      "source": "https://science.nasa.gov/mars/moons/deimos/"
+    }
+  ],
+  "interior": null
+}

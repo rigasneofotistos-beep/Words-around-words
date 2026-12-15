@@ -1,0 +1,97 @@
+{
+  "id": "himalia",
+  "tags": [
+    "irregular"
+  ],
+  "image": "PIA02881",
+  "summary": {
+    "en": {
+      "explorer": "Himalia is the brightest of Jupiter's far-away outer moons. It is so far and so small that even a spacecraft has only seen it as a few blurry pixels.",
+      "scientist": "Himalia is the brightest of Jupiter's outer moons. It is probably non-spherical, and scientists believe it is a captured body, most likely an irregularly shaped asteroid."
+    },
+    "el": {
+      "explorer": "Η Ιμαλία είναι ο πιο φωτεινός από τους μακρινούς εξωτερικούς δορυφόρους του Δία. Είναι τόσο μακριά και τόσο μικρή που ακόμη και ένα διαστημόπλοιο την έχει δει μόνο σαν λίγα θολά pixel.",
+      "scientist": "Η Ιμαλία είναι ο πιο φωτεινός από τους εξωτερικούς δορυφόρους του Δία. Πιθανότατα δεν είναι σφαιρική, και οι επιστήμονες πιστεύουν ότι είναι σώμα που αιχμαλωτίστηκε, πιθανότατα ένας ακανόνιστος αστεροειδής."
+    }
+  },
+  "missions": [
+    {
+      "name": "Cassini",
+      "years": "2000",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Photographed Himalia on its way to Saturn",
+        "el": "Φωτογράφισε την Ιμαλία καθ' οδόν προς τον Κρόνο"
+      },
+      "source": "https://science.nasa.gov/photojournal/himalia-a-small-moon-of-jupiter"
+    }
+  ],
+  "claims": [
+    {
+      "id": "himalia-bright",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Himalia is the brightest of Jupiter's outer moons.",
+          "scientist": "Himalia is the brightest of Jupiter's outer moons."
+        },
+        "el": {
+          "explorer": "Η Ιμαλία είναι ο πιο φωτεινός από τους εξωτερικούς δορυφόρους του Δία.",
+          "scientist": "Η Ιμαλία είναι ο πιο φωτεινός από τους εξωτερικούς δορυφόρους του Δία."
+        }
+      },
+      "source": "https://science.nasa.gov/photojournal/himalia-a-small-moon-of-jupiter"
+    },
+    {
+      "id": "himalia-shape",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Himalia is probably not round.",
+          "scientist": "Cassini images indicate that Himalia probably has a non-spherical shape."
+        },
+        "el": {
+          "explorer": "Η Ιμαλία πιθανότατα δεν είναι στρογγυλή.",
+          "scientist": "Οι εικόνες του Cassini δείχνουν ότι η Ιμαλία πιθανότατα έχει μη σφαιρικό σχήμα."
+        }
+      },
+      "source": "https://science.nasa.gov/photojournal/himalia-a-small-moon-of-jupiter"
+    },
+    {
+      "id": "himalia-origin",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Himalia may be an asteroid that Jupiter captured.",
+          "scientist": "Scientists believe Himalia is a body captured into orbit around Jupiter, most likely an irregularly shaped asteroid. This has not been confirmed."
+        },
+        "el": {
+          "explorer": "Η Ιμαλία ίσως είναι ένας αστεροειδής που «αιχμαλώτισε» ο Δίας.",
+          "scientist": "Οι επιστήμονες πιστεύουν ότι η Ιμαλία είναι σώμα που αιχμαλωτίστηκε σε τροχιά γύρω από τον Δία, πιθανότατα ένας ακανόνιστος αστεροειδής. Αυτό δεν έχει επιβεβαιωθεί."
+        }
+      },
+      "source": "https://science.nasa.gov/photojournal/himalia-a-small-moon-of-jupiter"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Before Cassini's picture in December 2000, no spacecraft or telescope had shown any of Jupiter's outer moons as more than a star-like dot.",
+        "el": "Πριν από τη φωτογραφία του Cassini τον Δεκέμβριο του 2000, κανένα διαστημόπλοιο ή τηλεσκόπιο δεν είχε δείξει κάποιον από τους εξωτερικούς δορυφόρους του Δία σαν κάτι περισσότερο από μια κουκκίδα σαν αστέρι."
+      },
+      "source": "https://science.nasa.gov/photojournal/himalia-a-small-moon-of-jupiter"
+    },
+    {
+      "text": {
+        "en": "Himalia was discovered in 1904 by C. D. Perrine.",
+        "el": "Η Ιμαλία ανακαλύφθηκε το 1904 από τον C. D. Perrine."
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/all-jupiter-moons/"
+    }
+  ],
+  "interior": null
+}

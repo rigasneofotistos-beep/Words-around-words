@@ -26,9 +26,9 @@ for (const m of moons) {
 
 for (const img of images) {
   if (!fs.existsSync(path.join(root, 'public', img.file))) err(`image ${img.id}: ${img.file} missing (run npm run images:build)`);
-  if (!filled(img.alt?.en) || !filled(img.alt?.el)) err(`image ${img.id}: alt text missing`);
+  if (!filled(img.alt?.en) || !filled(img.alt?.el) || img.alt.en === 'TODO' || img.alt.el === 'TODO') err(`image ${img.id}: alt text missing`);
   if (!filled(img.credit)) err(`image ${img.id}: credit missing`);
-  if (!['true', 'approxTrue', 'enhanced', 'false'].includes(img.colour)) err(`image ${img.id}: colour type invalid`);
+  if (!['true', 'approxTrue', 'enhanced', 'false', 'monochrome', 'unstated'].includes(img.colour)) err(`image ${img.id}: colour type invalid`);
 }
 
 let proposed = 0;

@@ -101,5 +101,131 @@
     "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia14/pia14602/PIA14602.jpg",
     "file": "images/moons/titan-PIA14602.jpg",
     "dateAdded": "2012-04-02"
+  },
+  {
+    "id": "PIA11826",
+    "moon": "deimos",
+    "title": "Martian Moon Deimos in High Resolution",
+    "mission": "Mars Reconnaissance Orbiter",
+    "instrument": "HiRISE",
+    "credit": "NASA/JPL-Caltech/University of Arizona",
+    "colour": "enhanced",
+    "colourNote": {
+      "en": "The colours have been enhanced to show differences on the surface.",
+      "el": "Τα χρώματα έχουν ενισχυθεί για να φαίνονται οι διαφορές στην επιφάνεια."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/martian-moon-deimos-in-high-resolution",
+    "dateAdded": "2009-03-09",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia11/pia11826/PIA11826.jpg",
+    "file": "images/moons/deimos-PIA11826.jpg",
+    "alt": {
+      "en": "Two colour-enhanced views of Deimos side by side: a small, lumpy, pale moon with a smooth surface and a few small craters. A scale bar shows 2 km.",
+      "el": "Δύο όψεις του Δείμου δίπλα δίπλα, με ενισχυμένα χρώματα: ένας μικρός, ακανόνιστος, ανοιχτόχρωμος δορυφόρος με λεία επιφάνεια και λίγους μικρούς κρατήρες. Μια κλίμακα δείχνει 2 km."
+    }
+  },
+  {
+    "id": "PIA02308",
+    "moon": "io",
+    "title": "Global image of Io (true color)",
+    "mission": "Galileo",
+    "instrument": "Solid-State Imaging",
+    "credit": "NASA/JPL/University of Arizona",
+    "colour": "approxTrue",
+    "colourNote": {
+      "en": "Close to what the human eye would see.",
+      "el": "Κοντά σε αυτό που θα έβλεπε το ανθρώπινο μάτι."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/global-image-of-io-true-color",
+    "dateAdded": "1999-08-27",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02308/PIA02308.jpg",
+    "file": "images/moons/io-PIA02308.jpg",
+    "alt": {
+      "en": "Io as a full disc: a yellow, white and orange-brown surface dotted with dark volcanic spots, one of them with a reddish ring.",
+      "el": "Η Ιώ ως ολόκληρος δίσκος: κίτρινη, λευκή και πορτοκαλοκαφετιά επιφάνεια με σκούρες ηφαιστειακές κηλίδες, μία από τις οποίες έχει κοκκινωπό δακτύλιο γύρω της."
+    }
+  },
+  {
+    "id": "PIA00716",
+    "moon": "ganymede",
+    "title": "Ganymede Color Global",
+    "mission": "Galileo",
+    "instrument": "Solid-State Imaging",
+    "credit": "NASA/JPL",
+    "colour": "true",
+    "colourNote": {
+      "en": "NASA describes this as a natural-colour view.",
+      "el": "Η NASA το περιγράφει ως εικόνα σε φυσικά χρώματα."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/ganymede-color-global",
+    "dateAdded": "1998-08-03",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00716/PIA00716.jpg",
+    "file": "images/moons/ganymede-PIA00716.jpg",
+    "alt": {
+      "en": "Ganymede as a nearly full disc: large dark brown regions crossed by lighter bands, sprinkled with bright white craters.",
+      "el": "Ο Γανυμήδης σχεδόν ολόκληρος: μεγάλες σκούρες καφέ περιοχές που τις διασχίζουν πιο ανοιχτόχρωμες λωρίδες, με διάσπαρτους φωτεινούς λευκούς κρατήρες."
+    }
+  },
+  {
+    "id": "PIA03456",
+    "moon": "callisto",
+    "title": "Global Callisto in Color",
+    "mission": "Galileo",
+    "instrument": "Solid-State Imaging",
+    "credit": "NASA/JPL/DLR",
+    "colour": "unstated",
+    "colourNote": {
+      "en": "A colour image, but the source does not say whether the colours are natural or enhanced.",
+      "el": "Έγχρωμη εικόνα, αλλά η πηγή δεν αναφέρει αν τα χρώματα είναι φυσικά ή ενισχυμένα."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/global-callisto-in-color",
+    "dateAdded": "2001-08-22",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia03/pia03456/PIA03456.jpg",
+    "file": "images/moons/callisto-PIA03456.jpg",
+    "alt": {
+      "en": "Callisto as a full disc: a dark brownish surface covered all over with bright white spots, which are craters.",
+      "el": "Η Καλλιστώ ως ολόκληρος δίσκος: σκούρα καφετιά επιφάνεια γεμάτη φωτεινές λευκές κηλίδες, που είναι κρατήρες."
+    }
+  },
+  {
+    "id": "PIA02532",
+    "moon": "amalthea",
+    "title": "Bright Streak on Amalthea",
+    "mission": "Galileo",
+    "instrument": "Solid-State Imaging",
+    "credit": "NASA/JPL/Cornell University",
+    "colour": "unstated",
+    "colourNote": {
+      "en": "The source does not describe the colours of this image.",
+      "el": "Η πηγή δεν περιγράφει τα χρώματα αυτής της εικόνας."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/bright-streak-on-amalthea",
+    "dateAdded": "2000-04-24",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02532/PIA02532.jpg",
+    "file": "images/moons/amalthea-PIA02532.jpg",
+    "alt": {
+      "en": "Two grey views of Amalthea side by side: a lumpy, potato-shaped moon with a bright streak and a few bright spots.",
+      "el": "Δύο γκρίζες όψεις της Αμάλθειας δίπλα δίπλα: ένας ακανόνιστος δορυφόρος σε σχήμα πατάτας, με μια φωτεινή λωρίδα και λίγα φωτεινά σημεία."
+    }
+  },
+  {
+    "id": "PIA02881",
+    "moon": "himalia",
+    "title": "Himalia, a Small Moon of Jupiter",
+    "mission": "Cassini",
+    "instrument": "Imaging Science Subsystem",
+    "credit": "NASA/JPL/University of Arizona",
+    "colour": "monochrome",
+    "colourNote": {
+      "en": "A black-and-white image taken in near-infrared light. Himalia is only a few pixels across here.",
+      "el": "Ασπρόμαυρη εικόνα σε εγγύς υπέρυθρο φως. Η Ιμαλία εδώ καλύπτει μόνο λίγα pixel."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/himalia-a-small-moon-of-jupiter",
+    "dateAdded": "2001-01-31",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia02/pia02881/PIA02881.jpg",
+    "file": "images/moons/himalia-PIA02881.jpg",
+    "alt": {
+      "en": "A dark star field with a yellow arrow pointing to a tiny dot: Himalia. An inset shows the dot enlarged into a blur of a few pixels, next to a wireframe globe.",
+      "el": "Ένα σκοτεινό πεδίο με αστέρια και ένα κίτρινο βέλος που δείχνει μια μικροσκοπική κουκκίδα: την Ιμαλία. Ένα ένθετο δείχνει την κουκκίδα μεγεθυμένη, σαν θολό σύνολο λίγων pixel, δίπλα σε μια σφαίρα από πλέγμα."
+    }
   }
 ]

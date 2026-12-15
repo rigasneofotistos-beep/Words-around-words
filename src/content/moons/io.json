@@ -1,0 +1,176 @@
+{
+  "id": "io",
+  "tags": [
+    "rocky",
+    "volcanic"
+  ],
+  "image": "PIA02308",
+  "summary": {
+    "en": {
+      "explorer": "Io is the most volcanic world in the Solar System. It has hundreds of volcanoes, and some shoot lava fountains dozens of kilometres high. Jupiter's strong pull keeps its insides hot.",
+      "scientist": "Io is the most volcanically active body in the Solar System, with hundreds of volcanoes and lakes of molten silicate lava. Its heat comes from tidal heating by Jupiter, and its thin atmosphere is mainly sulfur dioxide."
+    },
+    "el": {
+      "explorer": "Η Ιώ είναι ο πιο ηφαιστειακός κόσμος του Ηλιακού Συστήματος. Έχει εκατοντάδες ηφαίστεια, και μερικά εκτοξεύουν σιντριβάνια λάβας δεκάδες χιλιόμετρα ψηλά. Η ισχυρή έλξη του Δία κρατά το εσωτερικό της ζεστό.",
+      "scientist": "Η Ιώ είναι το πιο ηφαιστειακά ενεργό σώμα του Ηλιακού Συστήματος, με εκατοντάδες ηφαίστεια και λίμνες λιωμένης πυριτικής λάβας. Η θερμότητά της προέρχεται από την παλιρροιακή θέρμανση που προκαλεί ο Δίας, και η λεπτή ατμόσφαιρά της αποτελείται κυρίως από διοξείδιο του θείου."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 1",
+      "years": "1979",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "First signs of Io's volcanoes",
+        "el": "Τα πρώτα σημάδια των ηφαιστείων της Ιούς"
+      },
+      "source": "https://science.nasa.gov/jupiter/moons/io/"
+    },
+    {
+      "name": "Galileo",
+      "years": "1995–2003",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Orbited Jupiter; most of what we know about Io",
+        "el": "Σε τροχιά γύρω από τον Δία· από εκεί προέρχονται τα περισσότερα που ξέρουμε για την Ιώ"
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+    },
+    {
+      "name": "Ulysses",
+      "kind": "flyby",
+      "agency": "ESA/NASA",
+      "source": "https://science.nasa.gov/jupiter/moons/io/"
+    },
+    {
+      "name": "Cassini",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/jupiter/moons/io/"
+    },
+    {
+      "name": "New Horizons",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/jupiter/moons/io/"
+    },
+    {
+      "name": "Juno",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Orbiting Jupiter",
+        "el": "Σε τροχιά γύρω από τον Δία"
+      },
+      "source": "https://science.nasa.gov/jupiter/moons/io/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "io-volcanoes",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Io has hundreds of active volcanoes. Some throw up fountains of lava dozens of kilometres high.",
+          "scientist": "Io is the most volcanically active world in the Solar System, with hundreds of volcanoes, lava fountains dozens of kilometres high and lakes of molten silicate lava. Voyager 1 first spotted signs of its volcanism in 1979."
+        },
+        "el": {
+          "explorer": "Η Ιώ έχει εκατοντάδες ενεργά ηφαίστεια. Μερικά εκτοξεύουν σιντριβάνια λάβας δεκάδες χιλιόμετρα ψηλά.",
+          "scientist": "Η Ιώ είναι ο πιο ηφαιστειακά ενεργός κόσμος του Ηλιακού Συστήματος, με εκατοντάδες ηφαίστεια, σιντριβάνια λάβας ύψους δεκάδων χιλιομέτρων και λίμνες λιωμένης πυριτικής λάβας. Το Voyager 1 εντόπισε πρώτο σημάδια της ηφαιστειότητάς της το 1979."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+    },
+    {
+      "id": "io-atmosphere",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Io has a very thin atmosphere, made mostly of a gas called sulfur dioxide.",
+          "scientist": "Io has a thin atmosphere whose main constituent is sulfur dioxide."
+        },
+        "el": {
+          "explorer": "Η Ιώ έχει πολύ λεπτή ατμόσφαιρα, που αποτελείται κυρίως από ένα αέριο που λέγεται διοξείδιο του θείου.",
+          "scientist": "Η Ιώ έχει λεπτή ατμόσφαιρα με κύριο συστατικό το διοξείδιο του θείου."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+    },
+    {
+      "id": "io-tidal-heating",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Jupiter's strong pull squeezes and stretches Io. This heats its inside and powers the volcanoes.",
+          "scientist": "Io's heat comes from tidal heating: Jupiter's gravity, together with the pull of the neighbouring moons, continually flexes Io and keeps material beneath its crust molten."
+        },
+        "el": {
+          "explorer": "Η ισχυρή έλξη του Δία συμπιέζει και τεντώνει την Ιώ. Αυτό ζεσταίνει το εσωτερικό της και τροφοδοτεί τα ηφαίστεια.",
+          "scientist": "Η θερμότητα της Ιούς προέρχεται από παλιρροιακή θέρμανση: η βαρύτητα του Δία, μαζί με την έλξη των γειτονικών δορυφόρων, παραμορφώνει συνεχώς την Ιώ και διατηρεί λιωμένο το υλικό κάτω από τον φλοιό της."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+    },
+    {
+      "id": "io-core",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Io may have a core made of iron at its centre.",
+          "scientist": "Galileo data indicate that Io may have an iron core at its centre."
+        },
+        "el": {
+          "explorer": "Η Ιώ ίσως έχει στο κέντρο της πυρήνα από σίδηρο.",
+          "scientist": "Τα δεδομένα του Galileo υποδεικνύουν ότι η Ιώ ίσως έχει σιδερένιο πυρήνα στο κέντρο της."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+    },
+    {
+      "id": "io-life",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "With constant volcanoes and strong radiation, life as we know it is very unlikely on Io.",
+          "scientist": "Constant volcanism and intense radiation make life as we know it unlikely on Io."
+        },
+        "el": {
+          "explorer": "Με τα συνεχή ηφαίστεια και την ισχυρή ακτινοβολία, η ζωή όπως τη γνωρίζουμε είναι πολύ απίθανη στην Ιώ.",
+          "scientist": "Η συνεχής ηφαιστειότητα και η έντονη ακτινοβολία κάνουν απίθανη τη ζωή όπως τη γνωρίζουμε στην Ιώ."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Jupiter's pull makes Io's solid surface rise and fall by as much as 100 metres.",
+        "el": "Η έλξη του Δία κάνει τη στερεή επιφάνεια της Ιούς να ανεβοκατεβαίνει έως και 100 μέτρα."
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+    },
+    {
+      "text": {
+        "en": "Io always shows the same face to Jupiter.",
+        "el": "Η Ιώ δείχνει πάντα την ίδια πλευρά της στον Δία."
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+    },
+    {
+      "text": {
+        "en": "Io was discovered by Galileo Galilei in January 1610.",
+        "el": "Την Ιώ την ανακάλυψε ο Γαλιλαίος τον Ιανουάριο του 1610."
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+    }
+  ],
+  "interior": null
+}

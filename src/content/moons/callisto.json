@@ -1,0 +1,162 @@
+{
+  "id": "callisto",
+  "tags": [
+    "icy"
+  ],
+  "image": "PIA03456",
+  "summary": {
+    "en": {
+      "explorer": "Callisto is the most heavily cratered world in the Solar System. Its old, dark surface has hardly changed for billions of years, because it has no active volcanoes.",
+      "scientist": "Callisto is the most heavily cratered object in the Solar System, with no active volcanism or tectonics. Its interior may be a mixture of ice, rock and metal, and Galileo data hint at a possible salty ocean deep below the surface."
+    },
+    "el": {
+      "explorer": "Η Καλλιστώ είναι ο κόσμος με τους περισσότερους κρατήρες στο Ηλιακό Σύστημα. Η παλιά, σκοτεινή επιφάνειά της δεν έχει αλλάξει σχεδόν καθόλου εδώ και δισεκατομμύρια χρόνια, γιατί δεν έχει ενεργά ηφαίστεια.",
+      "scientist": "Η Καλλιστώ είναι το σώμα με τους περισσότερους κρατήρες στο Ηλιακό Σύστημα, χωρίς ενεργή ηφαιστειότητα ή τεκτονική. Το εσωτερικό της ίσως είναι μείγμα πάγου, πετρωμάτων και μετάλλου, και τα δεδομένα του Galileo υπαινίσσονται πιθανό αλμυρό ωκεανό βαθιά κάτω από την επιφάνεια."
+    }
+  },
+  "missions": [
+    {
+      "name": "Pioneer 10",
+      "years": "1973",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/jupiter/moons/ganymede/"
+    },
+    {
+      "name": "Galileo",
+      "years": "1995–2003",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Orbited Jupiter; studied Callisto",
+        "el": "Σε τροχιά γύρω από τον Δία· μελέτησε την Καλλιστώ"
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+    },
+    {
+      "name": "Cassini",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+    },
+    {
+      "name": "New Horizons",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "callisto-craters",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Callisto is covered in more craters than any other world in the Solar System.",
+          "scientist": "Callisto is the most heavily cratered object in the Solar System. It shows no active volcanoes or tectonic activity."
+        },
+        "el": {
+          "explorer": "Η Καλλιστώ είναι καλυμμένη με περισσότερους κρατήρες από κάθε άλλο κόσμο του Ηλιακού Συστήματος.",
+          "scientist": "Η Καλλιστώ είναι το σώμα με τους περισσότερους κρατήρες στο Ηλιακό Σύστημα. Δεν παρουσιάζει ενεργά ηφαίστεια ούτε τεκτονική δραστηριότητα."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+    },
+    {
+      "id": "callisto-exosphere",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Callisto has an extremely thin layer of gas around it, with carbon dioxide.",
+          "scientist": "A very thin carbon dioxide exosphere was detected at Callisto in 1997, and oxygen and hydrogen have been found more recently."
+        },
+        "el": {
+          "explorer": "Η Καλλιστώ έχει γύρω της ένα εξαιρετικά λεπτό στρώμα αερίου, με διοξείδιο του άνθρακα.",
+          "scientist": "Το 1997 εντοπίστηκε στην Καλλιστώ πολύ λεπτή εξώσφαιρα διοξειδίου του άνθρακα, ενώ πιο πρόσφατα βρέθηκαν και οξυγόνο και υδρογόνο."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+    },
+    {
+      "id": "callisto-interior",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Inside, Callisto may be a mix of ice, rock and metal, without clear layers.",
+          "scientist": "Callisto's interior may consist of ice mixed with rock and metal, possibly all the way to the centre, rather than separate layers."
+        },
+        "el": {
+          "explorer": "Στο εσωτερικό της η Καλλιστώ ίσως είναι ένα μείγμα πάγου, πετρωμάτων και μετάλλου, χωρίς καθαρά στρώματα.",
+          "scientist": "Το εσωτερικό της Καλλιστώς ίσως αποτελείται από πάγο αναμεμειγμένο με πετρώματα και μέταλλο, πιθανώς μέχρι το κέντρο, αντί για ξεχωριστά στρώματα."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+    },
+    {
+      "id": "callisto-ocean",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Callisto might have a salty ocean deep under its surface, but scientists are not sure it exists.",
+          "scientist": "Galileo data suggest Callisto may have a salty ocean, perhaps about 250 km below the surface. It may lie deeper, or may not exist at all."
+        },
+        "el": {
+          "explorer": "Η Καλλιστώ ίσως έχει αλμυρό ωκεανό βαθιά κάτω από την επιφάνειά της, αλλά οι επιστήμονες δεν είναι σίγουροι ότι υπάρχει.",
+          "scientist": "Τα δεδομένα του Galileo υποδηλώνουν ότι η Καλλιστώ ίσως έχει αλμυρό ωκεανό, περίπου 250 km κάτω από την επιφάνεια. Ίσως βρίσκεται βαθύτερα ή ίσως δεν υπάρχει καθόλου."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+    },
+    {
+      "id": "callisto-habitability",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Callisto is on scientists' list of places where life could possibly exist. No life has been found there.",
+          "scientist": "Callisto is on the list of possible places where life could exist, because of its possible ocean. No life has been detected."
+        },
+        "el": {
+          "explorer": "Η Καλλιστώ είναι στη λίστα των επιστημόνων με μέρη όπου ίσως θα μπορούσε να υπάρχει ζωή. Δεν έχει βρεθεί ζωή εκεί.",
+          "scientist": "Η Καλλιστώ βρίσκεται στη λίστα των πιθανών τόπων όπου θα μπορούσε να υπάρχει ζωή, λόγω του πιθανού ωκεανού της. Δεν έχει εντοπιστεί ζωή."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Callisto is about the same size as the planet Mercury.",
+        "el": "Η Καλλιστώ έχει περίπου το ίδιο μέγεθος με τον πλανήτη Ερμή."
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+    },
+    {
+      "text": {
+        "en": "Callisto always shows the same face to Jupiter.",
+        "el": "Η Καλλιστώ δείχνει πάντα την ίδια πλευρά της στον Δία."
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+    },
+    {
+      "text": {
+        "en": "In Greek myth, Callisto was a woman whom Zeus turned into a bear.",
+        "el": "Στην ελληνική μυθολογία η Καλλιστώ ήταν μια γυναίκα που ο Δίας τη μεταμόρφωσε σε αρκούδα."
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+    },
+    {
+      "text": {
+        "en": "Callisto was discovered by Galileo Galilei in January 1610.",
+        "el": "Την Καλλιστώ την ανακάλυψε ο Γαλιλαίος τον Ιανουάριο του 1610."
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/"
+    }
+  ],
+  "interior": null
+}

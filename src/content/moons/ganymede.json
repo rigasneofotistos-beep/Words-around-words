@@ -1,0 +1,190 @@
+{
+  "id": "ganymede",
+  "tags": [
+    "icy",
+    "ocean"
+  ],
+  "image": "PIA00716",
+  "summary": {
+    "en": {
+      "explorer": "Ganymede is the biggest moon in the Solar System, bigger than the planet Mercury. It is the only moon with its own magnetic field, and there is strong evidence for a salty ocean deep under its ice.",
+      "scientist": "Ganymede, the largest moon in the Solar System, is the only moon known to generate its own magnetic field. Hubble observations of its aurorae provide strong evidence for a subsurface saltwater ocean beneath a thick ice crust."
+    },
+    "el": {
+      "explorer": "Ο Γανυμήδης είναι ο μεγαλύτερος δορυφόρος του Ηλιακού Συστήματος, μεγαλύτερος κι από τον πλανήτη Ερμή. Είναι ο μόνος δορυφόρος με δικό του μαγνητικό πεδίο, και υπάρχουν ισχυρές ενδείξεις για αλμυρό ωκεανό βαθιά κάτω από τον πάγο του.",
+      "scientist": "Ο Γανυμήδης, ο μεγαλύτερος δορυφόρος του Ηλιακού Συστήματος, είναι ο μόνος γνωστός δορυφόρος που παράγει δικό του μαγνητικό πεδίο. Παρατηρήσεις του Hubble στο σέλας του δίνουν ισχυρές ενδείξεις για υπόγειο ωκεανό αλμυρού νερού κάτω από έναν παχύ φλοιό πάγου."
+    }
+  },
+  "missions": [
+    {
+      "name": "Pioneer 10",
+      "years": "1973",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/jupiter/moons/ganymede/"
+    },
+    {
+      "name": "Galileo",
+      "years": "1995–2003",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "First close encounter with Ganymede in 1996",
+        "el": "Πρώτη κοντινή συνάντηση με τον Γανυμήδη το 1996"
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+    },
+    {
+      "name": "Juno",
+      "years": "2021",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Close flyby of Ganymede",
+        "el": "Κοντινό πέρασμα από τον Γανυμήδη"
+      },
+      "source": "https://science.nasa.gov/jupiter/moons/ganymede/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "ganymede-magnetic-field",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Ganymede is the only moon known to have its own magnetic field. Because of it, Ganymede has glowing auroras around its poles.",
+          "scientist": "Ganymede is the only moon known to have its own magnetic field, discovered by Galileo in 1996. The field produces aurorae: ribbons of glowing, electrified gas circling the poles."
+        },
+        "el": {
+          "explorer": "Ο Γανυμήδης είναι ο μόνος γνωστός δορυφόρος με δικό του μαγνητικό πεδίο. Χάρη σε αυτό, έχει σέλας που λάμπει γύρω από τους πόλους του.",
+          "scientist": "Ο Γανυμήδης είναι ο μόνος γνωστός δορυφόρος με δικό του μαγνητικό πεδίο, που ανακάλυψε το Galileo το 1996. Το πεδίο δημιουργεί σέλας: λωρίδες φωτεινού, ηλεκτρισμένου αερίου γύρω από τους πόλους."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+    },
+    {
+      "id": "ganymede-oxygen",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Hubble found signs of a very thin layer of oxygen around Ganymede. You could not breathe it.",
+          "scientist": "Hubble found evidence of a thin oxygen atmosphere. Researchers think the oxygen comes from Ganymede's icy surface."
+        },
+        "el": {
+          "explorer": "Το Hubble βρήκε σημάδια ενός πολύ λεπτού στρώματος οξυγόνου γύρω από τον Γανυμήδη. Δεν θα μπορούσες να το αναπνεύσεις.",
+          "scientist": "Το Hubble βρήκε ενδείξεις λεπτής ατμόσφαιρας οξυγόνου. Οι ερευνητές πιστεύουν ότι το οξυγόνο προέρχεται από την παγωμένη επιφάνεια του Γανυμήδη."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+    },
+    {
+      "id": "ganymede-ocean",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "There is strong evidence for a salty ocean deep under Ganymede's ice. It may hold more water than all of Earth's surface.",
+          "scientist": "Hubble observed Ganymede's aurorae rocking less than expected as Jupiter's magnetic field changed, which suggests a subsurface saltwater ocean. The ocean is estimated to be about 100 km thick, under roughly 150 km of ice, and is thought to contain more water than all of Earth's surface water."
+        },
+        "el": {
+          "explorer": "Υπάρχουν ισχυρές ενδείξεις για αλμυρό ωκεανό βαθιά κάτω από τον πάγο του Γανυμήδη. Ίσως έχει περισσότερο νερό από όλο το νερό στην επιφάνεια της Γης.",
+          "scientist": "Το Hubble παρατήρησε ότι το σέλας του Γανυμήδη ταλαντεύεται λιγότερο από το αναμενόμενο όταν αλλάζει το μαγνητικό πεδίο του Δία, κάτι που υποδηλώνει υπόγειο ωκεανό αλμυρού νερού. Ο ωκεανός εκτιμάται ότι έχει πάχος περίπου 100 km, κάτω από περίπου 150 km πάγου, και πιστεύεται ότι περιέχει περισσότερο νερό από όλο το επιφανειακό νερό της Γης."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+    },
+    {
+      "id": "ganymede-interior",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Inside, Ganymede has layers: a metal core, a rocky mantle and a thick shell of ice.",
+          "scientist": "Ganymede has three main layers: a metallic iron core, which generates the magnetic field, a rocky mantle and an ice shell."
+        },
+        "el": {
+          "explorer": "Στο εσωτερικό του ο Γανυμήδης έχει στρώματα: μεταλλικό πυρήνα, βραχώδη μανδύα και ένα παχύ κέλυφος πάγου.",
+          "scientist": "Ο Γανυμήδης έχει τρία κύρια στρώματα: μεταλλικό σιδερένιο πυρήνα, που παράγει το μαγνητικό πεδίο, βραχώδη μανδύα και κέλυφος πάγου."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/moons/ganymede/"
+    },
+    {
+      "id": "ganymede-habitability",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Some scientists think simple life might be possible in Ganymede's ocean. No life has been found there.",
+          "scientist": "A 2014 model supported the idea that primitive life might be possible in Ganymede's ocean. No life has been detected."
+        },
+        "el": {
+          "explorer": "Κάποιοι επιστήμονες πιστεύουν ότι απλές μορφές ζωής ίσως είναι δυνατές στον ωκεανό του Γανυμήδη. Δεν έχει βρεθεί ζωή εκεί.",
+          "scientist": "Ένα μοντέλο του 2014 υποστήριξε την ιδέα ότι πρωτόγονη ζωή ίσως είναι δυνατή στον ωκεανό του Γανυμήδη. Δεν έχει εντοπιστεί ζωή."
+        }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Ganymede is bigger than the planet Mercury and the dwarf planet Pluto.",
+        "el": "Ο Γανυμήδης είναι μεγαλύτερος από τον πλανήτη Ερμή και από τον νάνο πλανήτη Πλούτωνα."
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+    },
+    {
+      "text": {
+        "en": "Computer models suggest that layers of ice and ocean inside Ganymede may be stacked like a club sandwich.",
+        "el": "Μοντέλα υπολογιστή δείχνουν ότι στο εσωτερικό του Γανυμήδη στρώματα πάγου και ωκεανού ίσως είναι στοιβαγμένα σαν κλαμπ σάντουιτς."
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+    },
+    {
+      "text": {
+        "en": "Ganymede always shows the same face to Jupiter.",
+        "el": "Ο Γανυμήδης δείχνει πάντα την ίδια πλευρά του στον Δία."
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+    },
+    {
+      "text": {
+        "en": "Ganymede was discovered by Galileo Galilei in January 1610.",
+        "el": "Τον Γανυμήδη τον ανακάλυψε ο Γαλιλαίος τον Ιανουάριο του 1610."
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+    }
+  ],
+  "interior": {
+    "review": "proposed",
+    "layers": [
+      {
+        "key": "ironCore",
+        "r": 0.3,
+        "evidence": "inferred"
+      },
+      {
+        "key": "rockyMantle",
+        "r": 0.6,
+        "evidence": "inferred"
+      },
+      {
+        "key": "ocean",
+        "r": 0.8,
+        "evidence": "inferred"
+      },
+      {
+        "key": "iceShell",
+        "r": 1,
+        "evidence": "inferred"
+      }
+    ],
+    "source": "https://science.nasa.gov/jupiter/moons/ganymede/",
+    "extraSources": [
+      "https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/"
+    ]
+  }
+}

@@ -247,7 +247,9 @@
       "true": "Natural colour",
       "approxTrue": "Approximately true colour",
       "enhanced": "Enhanced colour",
-      "false": "False colour"
+      "false": "False colour",
+      "monochrome": "Black and white",
+      "unstated": "Colour type not stated"
     }
   },
   "interior": {

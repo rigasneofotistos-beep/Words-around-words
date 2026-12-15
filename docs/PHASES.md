@@ -3,8 +3,8 @@
 | Phase | Scope | Status |
 |---|---|---|
 | 0 | Plan: information architecture, components, data schema, moon list, questions | done (2026-12-14) |
-| 1 | Data pipeline, routing, i18n, theme, layout, home page with planet picker | done, awaiting review |
-| 2 | Moon profiles: hero image, key facts, Explorer/Scientist text, claims panel, size comparison against the Moon and a chosen country (Natural Earth, equal-area projection), weight calculator (mass vs weight in both modes), "Did you know?", interior schematic | |
+| 1 | Data pipeline, routing, i18n, theme, layout, home page with planet picker | done (approved 2026-12-15) |
+| 2 | Moon profiles: hero image, key facts, Explorer/Scientist text, claims panel, size comparison against the Moon and a chosen country (Natural Earth, equal-area projection), weight calculator (mass vs weight in both modes), "Did you know?", interior schematic | **2a done** (components + 5 pilot moons: Moon, Phobos, Europa, Enceladus, Titan), awaiting review of claim tags. **2b**: content for the other 25 moons |
 | 3 | 2D orbit view with play/pause and speed, true vs log scale, compare tool, filters | |
 | 4 | Quiz with unlocking, badges, mission log | |
 | 5 | Build your own moon (Kepler III, Roche limit, Hill radius, tidal locking), PNG moon card | |
@@ -17,3 +17,4 @@
 - 2026-12-14: Moon counts use the JPL per-planet numbers, with a footnote on the NASA total.
 - 2026-12-14: Janus, Puck and Sycorax were added (Puck and Sycorax flagged approximate, NASA Science source).
 - 2026-12-14: The weight calculator explains mass vs weight in **both** modes.
+- 2026-12-15: Phase 2 split into 2a (components + 5 pilot moons) and 2b (other 25 moons), so the owner can review the claim tags before content is scaled up.

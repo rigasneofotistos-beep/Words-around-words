@@ -1,0 +1,13 @@
+{
+  "standardGravity": {
+    "value": 9.80665,
+    "unit": "m/s^2",
+    "sigma": 0,
+    "source": {
+      "id": "nist-gn",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gn",
+      "retrieved": "2026-12-15"
+    },
+    "note": "Defined (exact) value. Used as 'Earth gravity' in the weight calculator."
+  }
+}

@@ -221,7 +221,11 @@ const sourceList: SourceEntry[] = Object.entries(sources).map(([id, s]) => ({
   id,
   url: s.url,
   title: s.title,
-  retrieved: manifest[id]?.retrieved ?? (Object.values(manual.moonRadius) as { source: string; retrieved: string }[]).find((m) => m.source === id)?.retrieved ?? null,
+  retrieved:
+    manifest[id]?.retrieved ??
+    ([...Object.values(manual.moonRadius), ...Object.values(manual.constants)] as { source: string; retrieved: string }[]).find((m) => m.source === id)?.retrieved ??
+    manual.sourceDates?.[id] ??
+    null,
 }));
 
 // NASA's stated total, kept for the moon-count footnote.
@@ -238,6 +242,12 @@ const out = (f: string, data: unknown) => fs.writeFileSync(path.join(root, 'src/
 out('moons.json', moons);
 out('planets.json', planets);
 out('sources.json', { meta, sources: sourceList });
+
+// Physical constants entered by hand (exact defined values).
+const constants: Record<string, Quantity> = {};
+for (const [k, c] of Object.entries(manual.constants as Record<string, { value: number; unit: string; sigma: number; source: string; retrieved: string; note?: string }>))
+  constants[k] = q(c.value, c.unit, c.sigma, src(c.source, c.retrieved), { note: c.note });
+out('constants.json', constants);
 
 console.log(`moons: ${moons.length}, planets: ${planets.length}`);
 for (const p of planets) console.log(`  ${p.id.padEnd(8)} moons=${p.moonCount.value}  R=${p.meanRadius.value} km  GM=${p.gm.value}`);

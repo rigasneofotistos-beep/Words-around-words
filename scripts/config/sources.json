@@ -33,5 +33,15 @@
     "url": "https://science.nasa.gov/uranus/moons/sycorax/",
     "file": null,
     "title": "NASA Science — Sycorax"
+  },
+  "nist-gn": {
+    "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gn",
+    "file": null,
+    "title": "NIST CODATA — standard acceleration of gravity"
+  },
+  "natural-earth": {
+    "url": "https://www.naturalearthdata.com/",
+    "file": null,
+    "title": "Natural Earth — 1:50m countries and populated places (public domain)"
   }
 }

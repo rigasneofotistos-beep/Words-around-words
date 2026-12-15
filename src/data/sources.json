@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-14",
+    "generated": "2026-12-15",
     "jplSatelliteTotal": 460,
     "nasaStatedTotal": {
       "value": 461,
@@ -54,6 +54,18 @@
       "url": "https://science.nasa.gov/uranus/moons/sycorax/",
       "title": "NASA Science — Sycorax",
       "retrieved": "2026-12-14"
+    },
+    {
+      "id": "nist-gn",
+      "url": "https://physics.nist.gov/cgi-bin/cuu/Value?gn",
+      "title": "NIST CODATA — standard acceleration of gravity",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "id": "natural-earth",
+      "url": "https://www.naturalearthdata.com/",
+      "title": "Natural Earth — 1:50m countries and populated places (public domain)",
+      "retrieved": "2026-12-15"
     }
   ]
 }

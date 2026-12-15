@@ -1,0 +1,86 @@
+{
+  "id": "europa",
+  "tags": ["icy", "ocean"],
+  "image": "PIA19048",
+  "summary": {
+    "en": {
+      "explorer": "Europa is covered in a shell of ice criss-crossed by long cracks. Under the ice there is very likely a huge salty ocean, with perhaps twice as much water as all of Earth's oceans.",
+      "scientist": "Europa's young, fractured ice shell is thought to float on a global salty ocean, inferred from Galileo magnetometer data. With water, chemistry and energy, it is a prime target in the search for habitable environments."
+    },
+    "el": {
+      "explorer": "Η Ευρώπη είναι σκεπασμένη από ένα κέλυφος πάγου γεμάτο μακριές ρωγμές. Κάτω από τον πάγο πολύ πιθανόν υπάρχει ένας τεράστιος αλμυρός ωκεανός, ίσως με διπλάσιο νερό από όλους τους ωκεανούς της Γης.",
+      "scientist": "Το νεαρό, ρηγματωμένο κέλυφος πάγου της Ευρώπης πιστεύεται ότι επιπλέει πάνω σε έναν παγκόσμιο αλμυρό ωκεανό, συμπέρασμα που βγαίνει από τις μετρήσεις του μαγνητόμετρου του Galileo. Με νερό, κατάλληλη χημεία και ενέργεια, είναι βασικός στόχος στην αναζήτηση κατοικήσιμων περιβαλλόντων."
+    }
+  },
+  "missions": [
+    { "name": "Pioneer 10", "kind": "flyby", "agency": "NASA",
+      "note": { "en": "Flew past Jupiter", "el": "Πέρασε δίπλα από τον Δία" }, "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/" },
+    { "name": "Pioneer 11", "kind": "flyby", "agency": "NASA",
+      "note": { "en": "Flew past Jupiter", "el": "Πέρασε δίπλα από τον Δία" }, "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/" },
+    { "name": "Voyager 1", "years": "1979", "kind": "flyby", "agency": "NASA", "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/" },
+    { "name": "Voyager 2", "years": "1979", "kind": "flyby", "agency": "NASA", "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/" },
+    { "name": "Galileo", "years": "1995–2003", "kind": "orbiter", "agency": "NASA",
+      "note": { "en": "Orbited Jupiter; 12 close flybys of Europa", "el": "Σε τροχιά γύρω από τον Δία· 12 κοντινά περάσματα από την Ευρώπη" }, "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/" },
+    { "name": "Juno", "years": "2022", "kind": "flyby", "agency": "NASA",
+      "note": { "en": "Close flyby", "el": "Κοντινό πέρασμα" }, "source": "https://science.nasa.gov/jupiter/moons/europa/" },
+    { "name": "Europa Clipper", "years": "2024–", "kind": "enRoute", "agency": "NASA",
+      "note": { "en": "On its way to Europa", "el": "Καθ' οδόν προς την Ευρώπη" }, "source": "https://science.nasa.gov/jupiter/moons/europa/" }
+  ],
+  "claims": [
+    {
+      "id": "europa-young-surface", "kind": "observed", "review": "proposed",
+      "text": {
+        "en": { "explorer": "Europa's icy surface is covered in long cracks and has very few craters.", "scientist": "Europa's surface is crossed by fractures and ridges; tidal flexing likely creates the cracks. Its surface is young in geological terms, no more than 40 to 90 million years old." },
+        "el": { "explorer": "Η παγωμένη επιφάνεια της Ευρώπης είναι γεμάτη μακριές ρωγμές και έχει πολύ λίγους κρατήρες.", "scientist": "Την επιφάνεια της Ευρώπης τη διασχίζουν ρήγματα και ράχες· πιθανότατα οι παλιρροϊκές παραμορφώσεις δημιουργούν τις ρωγμές. Γεωλογικά η επιφάνεια είναι νέα, όχι πάνω από 40 έως 90 εκατομμύρια χρόνια." }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+    },
+    {
+      "id": "europa-ocean", "kind": "inferred", "review": "proposed",
+      "text": {
+        "en": { "explorer": "There is strong evidence for a salty ocean under Europa's ice. Nobody has seen it yet.", "scientist": "Galileo detected an induced magnetic field at Europa, best explained by a global salty ocean under an ice shell about 15–25 km thick. The evidence is strong, but the ocean still awaits confirmation by a future mission." },
+        "el": { "explorer": "Υπάρχουν ισχυρές ενδείξεις για αλμυρό ωκεανό κάτω από τον πάγο της Ευρώπης. Κανείς όμως δεν τον έχει δει ακόμη.", "scientist": "Το Galileo εντόπισε επαγόμενο μαγνητικό πεδίο στην Ευρώπη, που εξηγείται καλύτερα από έναν παγκόσμιο αλμυρό ωκεανό κάτω από κέλυφος πάγου πάχους περίπου 15–25 km. Οι ενδείξεις είναι ισχυρές, αλλά ο ωκεανός μένει να επιβεβαιωθεί από μελλοντική αποστολή." }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+    },
+    {
+      "id": "europa-water-vapour", "kind": "observed", "review": "proposed",
+      "text": {
+        "en": { "explorer": "Scientists have detected water vapour above Europa's surface.", "scientist": "In 2019 a NASA-led team reported the first direct detection of water vapour above Europa's surface." },
+        "el": { "explorer": "Οι επιστήμονες έχουν εντοπίσει υδρατμούς πάνω από την επιφάνεια της Ευρώπης.", "scientist": "Το 2019 μια ομάδα με επικεφαλής τη NASA ανακοίνωσε τον πρώτο άμεσο εντοπισμό υδρατμών πάνω από την επιφάνεια της Ευρώπης." }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+    },
+    {
+      "id": "europa-plumes", "kind": "hypothesis", "review": "proposed",
+      "text": {
+        "en": { "explorer": "Europa might sometimes spray jets of water into space, but scientists are not sure yet.", "scientist": "Hubble observations hint that Europa may vent water into space in thin plumes, but Galileo saw no plumes and their existence is not confirmed." },
+        "el": { "explorer": "Η Ευρώπη ίσως κάποιες φορές να εκτοξεύει πίδακες νερού στο διάστημα, αλλά οι επιστήμονες δεν είναι ακόμη σίγουροι.", "scientist": "Παρατηρήσεις του Hubble υποδεικνύουν ότι η Ευρώπη ίσως απελευθερώνει νερό στο διάστημα με λεπτούς πίδακες, αλλά το Galileo δεν είδε πίδακες και η ύπαρξή τους δεν έχει επιβεβαιωθεί." }
+      },
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+    },
+    {
+      "id": "europa-habitability", "kind": "hypothesis", "review": "proposed",
+      "text": {
+        "en": { "explorer": "Europa's ocean might have the right conditions for tiny living things. No life has been found there.", "scientist": "Europa may host present-day environments suitable for some form of life: water, the right chemical elements and an energy source. No life has been detected." },
+        "el": { "explorer": "Ο ωκεανός της Ευρώπης ίσως έχει τις κατάλληλες συνθήκες για μικροσκοπικούς οργανισμούς. Δεν έχει βρεθεί ζωή εκεί.", "scientist": "Η Ευρώπη ίσως φιλοξενεί σήμερα περιβάλλοντα κατάλληλα για κάποια μορφή ζωής: νερό, τα σωστά χημικά στοιχεία και πηγή ενέργειας. Δεν έχει εντοπιστεί ζωή." }
+      },
+      "source": "https://science.nasa.gov/jupiter/moons/europa/"
+    }
+  ],
+  "didYouKnow": [
+    { "text": { "en": "Europa's ocean may hold about twice as much water as all of Earth's oceans put together.", "el": "Ο ωκεανός της Ευρώπης ίσως περιέχει περίπου διπλάσιο νερό από όλους τους ωκεανούς της Γης μαζί." }, "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/" },
+    { "text": { "en": "Jupiter's four big moons are sometimes called a \"mini solar system\".", "el": "Οι τέσσερις μεγάλοι δορυφόροι του Δία αποκαλούνται μερικές φορές «μικρό ηλιακό σύστημα»." }, "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/" },
+    { "text": { "en": "Strong radiation hits Europa's surface, but it may also make chemical \"fuel\" for possible life in the ocean below.", "el": "Ισχυρή ακτινοβολία χτυπά την επιφάνεια της Ευρώπης, αλλά ίσως παράγει και χημικά «καύσιμα» για πιθανή ζωή στον ωκεανό από κάτω." }, "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/" }
+  ],
+  "interior": {
+    "review": "proposed",
+    "layers": [
+      { "key": "ironCore", "r": 0.35, "evidence": "inferred" },
+      { "key": "rockyMantle", "r": 0.75, "evidence": "inferred" },
+      { "key": "ocean", "r": 0.92, "evidence": "inferred" },
+      { "key": "iceShell", "r": 1, "evidence": "inferred" }
+    ],
+    "source": "https://science.nasa.gov/jupiter/jupiter-moons/europa/europa-facts/"
+  }
+}

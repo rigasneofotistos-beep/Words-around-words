@@ -1,56 +1,92 @@
+import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { moonById } from '../data';
+import { contentFor, imageById } from '../content';
 import { useI18n } from '../i18n/I18nProvider';
 import { FactValue } from '../components/data/FactValue';
+import { SizeCompare } from '../components/moon/SizeCompare';
+import { WeightCalculator } from '../components/moon/WeightCalculator';
+import { ClaimsPanel, DidYouKnow, Hero, InteriorSchematic, Missions } from '../components/moon/ProfileSections';
+import { markVisited } from '../lib/progress';
 import { NotFoundPage } from './NotFoundPage';
 import type { Quantity } from '../data/types';
 
-// Phase 1: minimal fact sheet, to check the data end to end. Full profile = Phase 2.
 export function MoonPage() {
   const { moonId = '' } = useParams();
-  const { t } = useI18n();
+  const { t, lang, level } = useI18n();
   const moon = moonById(moonId);
+
+  useEffect(() => {
+    if (moon) markVisited(moon.id);
+  }, [moon]);
+
   if (!moon) return <NotFoundPage />;
-  const planetName = t(`planets.${moon.planet}`);
+  const content = contentFor(moon.id);
+  const name = t(`moons.${moon.id}`);
 
   const row = (label: string, q: Quantity, scale?: number) => (
     <div className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b border-space-700 py-2.5">
       <dt className="text-ink-muted">{label}</dt>
-      <dd><FactValue q={q} scale={scale} /></dd>
+      <dd className="text-right"><FactValue q={q} scale={scale} /></dd>
     </div>
   );
 
   return (
-    <>
-      <Link to={`/planet/${moon.planet}`} className="text-sm text-accent hover:underline">← {t('moon.backTo', { planet: planetName })}</Link>
-      <h1 className="mt-4 text-3xl font-bold">{t(`moons.${moon.id}`)}</h1>
-      <p className="text-ink-muted">{t('moon.of', { planet: planetName })}</p>
+    <article>
+      <Link to={`/planet/${moon.planet}`} className="text-sm text-accent hover:underline">
+        ← {t('moon.backTo', { planetTo: t(`planetsTo.${moon.planet}`) })}
+      </Link>
+      <header className="mt-4">
+        <h1 className="text-3xl font-bold sm:text-4xl">{name}</h1>
+        <p className="text-ink-muted">{t('moon.of', { planetOf: t(`planetsOf.${moon.planet}`) })}</p>
+      </header>
 
-      <h2 className="mt-6 text-lg font-semibold">{t('moon.facts')}</h2>
-      <dl className="mt-2 max-w-xl">
-        {row(t('fact.meanRadius'), moon.physical.meanRadius)}
-        {row(t('fact.diameter'), moon.physical.meanRadius, 2)}
-        {row(t('fact.density'), moon.physical.density)}
-        {row(t('fact.surfaceGravity'), moon.physical.surfaceGravity)}
-        {row(t('fact.period'), moon.orbit.period)}
-        {row(t('fact.distance'), moon.orbit.semiMajorAxis)}
-        <div className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b border-space-700 py-2.5">
-          <dt className="text-ink-muted">{t('fact.discovered')}</dt>
-          <dd className="text-right">
-            {moon.discovery.year != null ? (
-              <>
-                <span className="num">{moon.discovery.yearText}</span>
-                <span className="block text-sm text-ink-muted">{moon.discovery.discoverer}</span>
-              </>
-            ) : moon.discovery.knownSinceAntiquity ? (
-              <span>{t('fact.knownSinceAntiquity')}</span>
-            ) : (
-              <span className="text-ink-muted italic">{t('fact.unavailable')}</span>
-            )}
-          </dd>
+      <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
+        <div>
+          <Hero image={imageById(content?.image)} name={name} />
+          {content && <p className="mt-4 text-lg leading-relaxed">{content.summary[lang][level]}</p>}
+          {!content && <p className="mt-4 text-sm text-ink-muted">{t('moon.profileSoon')}</p>}
         </div>
-      </dl>
-      <p className="mt-6 text-sm text-ink-muted">{t('moon.profileSoon')}</p>
-    </>
+
+        <section aria-labelledby="facts-h">
+          <h2 id="facts-h" className="text-xl font-semibold">{t('moon.facts')}</h2>
+          <dl className="mt-2">
+            {row(t('fact.diameter'), moon.physical.meanRadius, 2)}
+            {row(t('fact.meanRadius'), moon.physical.meanRadius)}
+            {row(t('fact.density'), moon.physical.density)}
+            {row(t('fact.surfaceGravity'), moon.physical.surfaceGravity)}
+            {row(t('fact.period'), moon.orbit.period)}
+            {row(t('fact.distance'), moon.orbit.semiMajorAxis)}
+            <div className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b border-space-700 py-2.5">
+              <dt className="text-ink-muted">{t('fact.discovered')}</dt>
+              <dd className="text-right">
+                {moon.discovery.year != null ? (
+                  <>
+                    <span className="num">{moon.discovery.yearText}</span>
+                    <span className="block text-sm text-ink-muted">{moon.discovery.discoverer}</span>
+                  </>
+                ) : moon.discovery.knownSinceAntiquity ? (
+                  <span>{t('fact.knownSinceAntiquity')}</span>
+                ) : (
+                  <span className="italic text-ink-muted">{t('fact.unavailable')}</span>
+                )}
+              </dd>
+            </div>
+          </dl>
+          <p className="mt-2 text-xs text-ink-muted">
+            {t('moon.factsSource')}
+            {level === 'scientist' && ` ${t('moon.factsScientistNote')}`}
+          </p>
+          {moon.physical.meanRadius.approximate && <p className="mt-1 text-xs text-ink-muted">{t('moon.approxRadius')}</p>}
+        </section>
+      </div>
+
+      <SizeCompare moon={moon} />
+      <WeightCalculator moon={moon} irregular={content?.tags.includes('irregular') ?? false} />
+      {content && <ClaimsPanel content={content} />}
+      {content?.interior && <InteriorSchematic interior={content.interior} of={t(`moonsOf.${moon.id}`)} />}
+      {content && <DidYouKnow content={content} />}
+      {content && <Missions content={content} />}
+    </article>
   );
 }

@@ -1,0 +1,159 @@
+{
+  "id": "enceladus",
+  "tags": [
+    "icy",
+    "ocean"
+  ],
+  "image": "PIA06254",
+  "summary": {
+    "en": {
+      "explorer": "Enceladus is a small, shiny white moon of Saturn. Near its south pole, jets of icy water spray out into space from a hidden ocean under the ice.",
+      "scientist": "Enceladus is a small icy moon with active plumes at its south pole. Cassini sampled the plumes and, from gravity data and the moon's slight wobble, showed that they are fed by a global subsurface ocean."
+    },
+    "el": {
+      "explorer": "Ο Εγκέλαδος είναι ένας μικρός, λαμπερός λευκός δορυφόρος του Κρόνου. Κοντά στον νότιο πόλο του, πίδακες παγωμένου νερού εκτοξεύονται στο διάστημα από έναν κρυμμένο ωκεανό κάτω από τον πάγο.",
+      "scientist": "Ο Εγκέλαδος είναι ένας μικρός παγωμένος δορυφόρος με ενεργούς πίδακες στον νότιο πόλο του. Το Cassini πήρε δείγματα από τους πίδακες και, από δεδομένα βαρύτητας και την ελαφριά ταλάντωση του δορυφόρου, έδειξε ότι τροφοδοτούνται από έναν παγκόσμιο υπόγειο ωκεανό."
+    }
+  },
+  "missions": [
+    {
+      "name": "Voyager 1",
+      "years": "1980",
+      "kind": "flyby",
+      "agency": "NASA",
+      "note": {
+        "en": "Saw a smooth, bright surface",
+        "el": "Είδε μια λεία, φωτεινή επιφάνεια"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/titan/exploration/"
+    },
+    {
+      "name": "Voyager 2",
+      "years": "1981",
+      "kind": "flyby",
+      "agency": "NASA",
+      "source": "https://science.nasa.gov/saturn/moons/titan/exploration/"
+    },
+    {
+      "name": "Cassini",
+      "years": "2004–2017",
+      "kind": "orbiter",
+      "agency": "NASA",
+      "note": {
+        "en": "Discovered the plumes (2005) and flew through them",
+        "el": "Ανακάλυψε τους πίδακες (2005) και πέρασε μέσα από αυτούς"
+      },
+      "source": "https://science.nasa.gov/saturn/moons/titan/exploration/"
+    }
+  ],
+  "claims": [
+    {
+      "id": "enceladus-plumes",
+      "kind": "observed",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Jets of icy water and gas shoot out from cracks near Enceladus's south pole.",
+          "scientist": "In 2005 Cassini discovered plumes of icy particles and gas (water vapour, carbon dioxide, methane and more) erupting from warm fractures near the south pole, the \"tiger stripes\"."
+        },
+        "el": {
+          "explorer": "Πίδακες από παγωμένο νερό και αέρια εκτοξεύονται από ρωγμές κοντά στον νότιο πόλο του Εγκέλαδου.",
+          "scientist": "Το 2005 το Cassini ανακάλυψε πίδακες από σωματίδια πάγου και αέρια (υδρατμούς, διοξείδιο του άνθρακα, μεθάνιο κ.ά.) που αναβλύζουν από θερμές ρωγμές κοντά στον νότιο πόλο, τις «ρίγες της τίγρης»."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/enceladus/"
+    },
+    {
+      "id": "enceladus-ocean",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Under the ice there is an ocean that covers the whole moon. Scientists worked this out from how Enceladus wobbles.",
+          "scientist": "Gravity measurements and the size of Enceladus's wobble (libration) as it orbits Saturn show that the ice shell is detached from the rocky core by a global ocean."
+        },
+        "el": {
+          "explorer": "Κάτω από τον πάγο υπάρχει ένας ωκεανός που καλύπτει ολόκληρο τον δορυφόρο. Οι επιστήμονες το κατάλαβαν από το πώς «ταλαντεύεται» ο Εγκέλαδος.",
+          "scientist": "Μετρήσεις βαρύτητας και το μέγεθος της ταλάντωσης (λικνισμού) του Εγκέλαδου καθώς περιφέρεται γύρω από τον Κρόνο δείχνουν ότι το κέλυφος πάγου είναι αποκομμένο από τον βραχώδη πυρήνα από έναν παγκόσμιο ωκεανό."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/enceladus/"
+    },
+    {
+      "id": "enceladus-vents",
+      "kind": "inferred",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "There are probably hot springs on the ocean floor, a bit like the ones deep in Earth's oceans.",
+          "scientist": "Tiny silica grains in the plumes point to hydrothermal vents releasing hot, mineral-rich water into the ocean."
+        },
+        "el": {
+          "explorer": "Στον πυθμένα του ωκεανού πιθανότατα υπάρχουν θερμές πηγές, κάπως σαν αυτές στα βάθη των ωκεανών της Γης.",
+          "scientist": "Μικροσκοπικοί κόκκοι πυριτίου στους πίδακες δείχνουν ότι υπάρχουν υδροθερμικές πηγές που απελευθερώνουν ζεστό νερό πλούσιο σε ορυκτά μέσα στον ωκεανό."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/enceladus/"
+    },
+    {
+      "id": "enceladus-habitability",
+      "kind": "hypothesis",
+      "review": "proposed",
+      "text": {
+        "en": {
+          "explorer": "Enceladus has most of the ingredients that life needs, so it might be a place where life could exist. No life has been found.",
+          "scientist": "Enceladus has most of the chemical ingredients needed for life, making it a promising place to search for habitable conditions. No life has been detected."
+        },
+        "el": {
+          "explorer": "Ο Εγκέλαδος έχει τα περισσότερα «υλικά» που χρειάζεται η ζωή, άρα ίσως είναι ένα μέρος όπου θα μπορούσε να υπάρξει ζωή. Δεν έχει βρεθεί ζωή.",
+          "scientist": "Ο Εγκέλαδος διαθέτει τα περισσότερα χημικά συστατικά που χρειάζεται η ζωή, γι' αυτό είναι πολλά υποσχόμενος στόχος στην αναζήτηση κατοικήσιμων συνθηκών. Δεν έχει εντοπιστεί ζωή."
+        }
+      },
+      "source": "https://science.nasa.gov/saturn/moons/enceladus/"
+    }
+  ],
+  "didYouKnow": [
+    {
+      "text": {
+        "en": "Enceladus is the most reflective object in the Solar System.",
+        "el": "Ο Εγκέλαδος είναι το πιο ανακλαστικό σώμα του Ηλιακού Συστήματος."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/enceladus/"
+    },
+    {
+      "text": {
+        "en": "The spray from Enceladus feeds one of Saturn's rings, the E ring.",
+        "el": "Ο ψεκασμός του Εγκέλαδου τροφοδοτεί έναν από τους δακτυλίους του Κρόνου, τον δακτύλιο E."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/enceladus/"
+    },
+    {
+      "text": {
+        "en": "Enceladus goes around Saturn twice each time the bigger moon Dione goes around once. Dione's pull helps heat Enceladus inside.",
+        "el": "Ο Εγκέλαδος κάνει δύο γύρους γύρω από τον Κρόνο κάθε φορά που ο μεγαλύτερος δορυφόρος Διώνη κάνει έναν. Η έλξη της Διώνης βοηθά να θερμαίνεται το εσωτερικό του."
+      },
+      "source": "https://science.nasa.gov/saturn/moons/enceladus/"
+    }
+  ],
+  "interior": {
+    "review": "proposed",
+    "layers": [
+      {
+        "key": "rockyCore",
+        "r": 0.65,
+        "evidence": "inferred"
+      },
+      {
+        "key": "ocean",
+        "r": 0.86,
+        "evidence": "inferred"
+      },
+      {
+        "key": "iceShell",
+        "r": 1,
+        "evidence": "inferred"
+      }
+    ],
+    "source": "https://science.nasa.gov/photojournal/global-ocean-on-enceladus-artists-rendering"
+  }
+}

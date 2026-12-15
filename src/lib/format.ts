@@ -20,3 +20,8 @@ export function numberFormatOptions(value: number, sigma: number | null, level: 
   }
   return { maximumSignificantDigits: 6 };
 }
+
+/** Upper-case the first letter (for sentences that start with an interpolated name). */
+export function capitalize(s: string): string {
+  return s.charAt(0).toLocaleUpperCase() + s.slice(1);
+}

@@ -13,8 +13,11 @@ The app is a separate static site; the portfolio links to it.
   To refresh: `npm run data:fetch && npm run data:build`.
 - **Greek review.** The owner checks all Greek text by hand: moon and planet names in `src/i18n/el.json`
   (e.g. Ουμβριήλ, Όμπερον, Πακ, Συκόραξ), terminology, and tone. Don't treat Greek text as final until they confirm it.
-- **Claim tags (observed / inferred / hypothesis).** The owner hasn't researched these yet. Before Phase 2
-  content goes in, propose each tag with its source and get approval. Contested examples: oceans on Callisto, Dione and Mimas,
+  This includes the case forms `moonsOf` (genitive, with article, e.g. «του Τιτάνα», «της Ιούς») and `moonsOn`
+  («στον Τιτάνα»), plus `planetsOf` and `planetsTo`.
+- **Claim tags (observed / inferred / hypothesis).** The owner hasn't researched these yet. Every claim and interior
+  in `src/content/moons/*.json` has `"review": "proposed"` until the owner approves it; set it to `"approved"` only on their word.
+  In dev mode the UI shows a "draft" badge for proposed items. Contested examples: oceans on Callisto, Dione and Mimas,
   and on Triton, Ariel and Miranda. The Mercury/Venus "why no moons" lines are tagged `hypothesis` for now.
 - **Usage.** Ask the owner before continuing once weekly usage reaches 50%.
 
@@ -37,6 +40,30 @@ Vite + React + TypeScript + Tailwind v4. Static, no backend, no accounts, **no t
 - `src/components/data/ClaimTag.tsx` shows the observed/inferred/hypothesis tag. The word is always shown, never colour alone.
 - 2D graphics only for now. Keep the orbit and scene rendering behind a component boundary so a Three.js view can be added later.
 - Accessibility: keyboard navigation, alt text on every image, contrast, and `prefers-reduced-motion` (a global rule in `index.css`).
+
+## Content (Phase 2)
+- `src/content/moons/<id>.json` (one file per moon, both languages side by side) holds:
+  - summary (Explorer/Scientist), missions, claims, "Did you know?" and the interior schematic;
+  - every item's source URL (NASA Science / NASA Photojournal / ESA pages that were actually fetched).
+  - Types: `src/content/types.ts`. Run `npm run content:check`; it also runs on every build.
+  - Don't put numbers in content text unless the source page states them; app numbers come from `src/data`.
+- `src/content/images.json` records, for each image:
+  - its PIA ID, mission, credit (exactly as on the page) and colour type (`true | approxTrue | enhanced | false`, as the page describes it);
+  - a plain-language colour note and alt text in both languages.
+
+  `npm run images:build` downloads each image and saves a 900 px JPEG to `public/images/moons/`.
+  Look at each image before writing its alt text.
+- Interior schematics are drawn only where a source describes the layers, and they are always labelled "schematic, not to scale".
+  When there is no evidence, set `interior: null` (e.g. Phobos).
+- Size comparison:
+  - `npm run geo:build` builds `public/geo/` from Natural Earth 1:50m (in `data-raw/naturalearth/`).
+    Countries are keyed by ADM0_A3. Each country's area is computed on the sphere using JPL's Earth mean radius. Greece comes out at 130,165 km²; the official area is about 132,000 km².
+  - The map uses an azimuthal equal-area projection centred on the country.
+  - The default country is the saved choice, else the region in the browser language, else Greece. Never use geolocation.
+- The weight calculator uses g = GM/R² from the data and standard gravity 9.80665 m/s² (NIST, `src/data/constants.json`).
+  It explains mass vs weight in both reading levels.
+- Greek grammar: never interpolate a nominative name into a Greek sentence that needs another case. Use `moonsOf.<id>`, `moonsOn.<id>`, `planetsOf` or `planetsTo`.
+  Use `capitalize()` when a sentence starts with an interpolated name.
 
 ## Data rules (most important)
 1. **Never invent numbers.** All values come from fetched sources: JPL SSD tables, NASA Science, ESA.

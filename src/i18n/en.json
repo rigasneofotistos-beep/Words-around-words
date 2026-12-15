@@ -55,8 +55,11 @@
   "moon": {
     "facts": "Key facts",
     "profileSoon": "The full profile (images, size comparison, and more) is coming soon.",
-    "of": "moon of {planet}",
-    "backTo": "Back to {planet}"
+    "of": "moon of {planetOf}",
+    "backTo": "Back to {planetTo}",
+    "factsSource": "Values from NASA/JPL Solar System Dynamics tables.",
+    "factsScientistNote": "± is the 1σ uncertainty given by the source; * = calculated by us from other values.",
+    "approxRadius": "≈ Approximate value: the source gives only a rounded size, with no uncertainty."
   },
   "fact": {
     "meanRadius": "Mean radius",
@@ -86,7 +89,11 @@
     "manual": "entered by hand",
     "countsTitle": "How many moons?",
     "countsNote": "JPL's table lists {jpl} planetary satellites recognised by the IAU. NASA Science states {nasa} (as of {asOf}). We show JPL's count for each planet.",
-    "disclaimer": "Worlds Around Worlds is an independent educational project. It uses public data and images from NASA, JPL and ESA, but is not endorsed by NASA, JPL or ESA."
+    "disclaimer": "Worlds Around Worlds is an independent educational project. It uses public data and images from NASA, JPL and ESA, but is not endorsed by NASA, JPL or ESA.",
+    "imagesTitle": "Images",
+    "imagesIntro": "All moon images are real spacecraft images published by NASA (NASA Photojournal). Each one says whether its colours are natural, enhanced or false. Images are used for education under NASA's media guidelines; their use does not imply endorsement by NASA.",
+    "contentTitle": "Sources for the text",
+    "contentIntro": "Every statement in the \"What do we know?\", \"Did you know?\", missions and interior sections links to the page it comes from. Here is the full list."
   },
   "footer": {
     "independent": "Independent educational project. Not endorsed by NASA, JPL or ESA.",
@@ -138,6 +145,174 @@
       "inferred": "strong evidence, not seen directly",
       "hypothesis": "an idea scientists are still testing"
     },
-    "title": "Observed, inferred or hypothesis?"
+    "title": "Observed, inferred or hypothesis?",
+    "panelTitle": "What do we know?",
+    "legendLabel": "Key to the tags",
+    "noLife": "No life has been found anywhere beyond Earth."
+  },
+  "moonsOf": {
+    "moon": "the Moon's",
+    "phobos": "Phobos's",
+    "deimos": "Deimos's",
+    "io": "Io's",
+    "europa": "Europa's",
+    "ganymede": "Ganymede's",
+    "callisto": "Callisto's",
+    "amalthea": "Amalthea's",
+    "himalia": "Himalia's",
+    "mimas": "Mimas's",
+    "enceladus": "Enceladus's",
+    "tethys": "Tethys's",
+    "dione": "Dione's",
+    "rhea": "Rhea's",
+    "titan": "Titan's",
+    "hyperion": "Hyperion's",
+    "iapetus": "Iapetus's",
+    "phoebe": "Phoebe's",
+    "janus": "Janus's",
+    "miranda": "Miranda's",
+    "ariel": "Ariel's",
+    "umbriel": "Umbriel's",
+    "titania": "Titania's",
+    "oberon": "Oberon's",
+    "puck": "Puck's",
+    "sycorax": "Sycorax's",
+    "triton": "Triton's",
+    "proteus": "Proteus's",
+    "nereid": "Nereid's",
+    "larissa": "Larissa's",
+    "earth": "Earth's"
+  },
+  "planetsOf": {
+    "mercury": "Mercury",
+    "venus": "Venus",
+    "earth": "Earth",
+    "mars": "Mars",
+    "jupiter": "Jupiter",
+    "saturn": "Saturn",
+    "uranus": "Uranus",
+    "neptune": "Neptune"
+  },
+  "planetsTo": {
+    "mercury": "Mercury",
+    "venus": "Venus",
+    "earth": "Earth",
+    "mars": "Mars",
+    "jupiter": "Jupiter",
+    "saturn": "Saturn",
+    "uranus": "Uranus",
+    "neptune": "Neptune"
+  },
+  "size": {
+    "title": "How big is it?",
+    "yourCountry": "Your country",
+    "searchCountry": "Search for a country…",
+    "noMatch": "No country found",
+    "loadError": "The map could not be loaded. Check your connection and reload the page.",
+    "loading": "Loading the map…",
+    "timesRef": "{of} diameter is {n} times {refOf}.",
+    "pctRef": "{of} diameter is {pct}% of {refOf}.",
+    "areaTimes": "{of} whole surface is about {n} times the area of your country ({country}).",
+    "areaFraction": "Your country ({country}) is about {n} times bigger than {of} whole surface.",
+    "diameterDistance": "{of} diameter ({d} km) is about the straight-line distance from {a} to {b} ({dist} km).",
+    "mapAlt": "{moon} drawn to the same scale as {country}.",
+    "howTitle": "How is this comparison made?",
+    "howText": "The moon and the country are drawn at the same scale (the same number of kilometres per pixel). The country map uses an equal-area projection, so its area is true; shapes far from the centre of very large countries look a little stretched. Country outlines and areas come from Natural Earth (simplified, so areas are approximate). The moon's surface area is calculated as 4πR² from its mean radius. Irregular moons are drawn as a sphere of the same volume. City distances are measured along Earth's surface, as the crow flies.",
+    "approxNote": "This moon's size is only known approximately, so the comparison is approximate too."
+  },
+  "weight": {
+    "title": "Your weight {on}",
+    "inputLabel": "Your mass",
+    "help": "Type a number in kilograms (kg).",
+    "invalid": "Type a number between 0 and 1000.",
+    "noGravity": "We cannot calculate this: {of} mass has not been measured, so its surface gravity is unknown.",
+    "massLabel": "Your mass",
+    "massSame": "the same everywhere",
+    "weightEarth": "Your weight on Earth",
+    "weightHere": "Your weight {on}",
+    "scaleShows": "a bathroom scale there would show ≈ {kg} kg",
+    "ratio": "Gravity at the surface is about {pct}% of Earth's.",
+    "explain": {
+      "explorer": "Your mass is how much \"stuff\" you are made of, measured in kilograms. It does not change when you travel. Your weight is how hard gravity pulls you down, measured in newtons (N). A smaller world pulls more weakly, so you would weigh less, even though you are exactly the same you. Bathroom scales show kilograms only because they are set up for Earth's gravity.",
+      "scientist": "Mass (kg) is a property of your body and is the same everywhere. Weight is a force: W = m·g, measured in newtons, where g is the surface gravity. Here g = GM/R², from the moon's measured GM and mean radius (JPL). For Earth we use standard gravity, 9.80665 m/s² (an exact defined value). A bathroom scale measures force but is calibrated in kg for Earth, so on another world its reading would be m·g/9.80665."
+    },
+    "irregular": "This moon is not round, so gravity is different at different places on its surface. The value here is an average for a sphere of the same size."
+  },
+  "review": {
+    "proposed": "draft · awaiting review"
+  },
+  "image": {
+    "credit": "Credit",
+    "colour": {
+      "true": "Natural colour",
+      "approxTrue": "Approximately true colour",
+      "enhanced": "Enhanced colour",
+      "false": "False colour"
+    }
+  },
+  "interior": {
+    "title": "What is inside?",
+    "alt": "Schematic cut-away of {of} interior, from the centre outwards: {layers}. Not to scale.",
+    "schematic": "Schematic · not to scale",
+    "caption": "A simplified drawing based on scientists' current models. Nobody has seen inside a moon: the layers are worked out from measurements such as gravity and magnetic fields.",
+    "layer": {
+      "innerCore": "Solid inner core",
+      "outerCore": "Molten outer core",
+      "ironCore": "Iron core",
+      "rockyCore": "Rocky core",
+      "rockyMantle": "Rocky mantle",
+      "mantle": "Mantle",
+      "highPressureIce": "High-pressure ice",
+      "ocean": "Ocean of salty water",
+      "iceShell": "Ice shell",
+      "crust": "Crust"
+    }
+  },
+  "dyk": {
+    "title": "Did you know?"
+  },
+  "missions": {
+    "title": "Missions",
+    "kind": {
+      "flyby": "flyby",
+      "orbiter": "orbiter",
+      "lander": "lander",
+      "crewed": "crewed",
+      "remote": "observed from afar",
+      "enRoute": "on its way",
+      "planned": "planned"
+    }
+  },
+  "moonsOn": {
+    "moon": "on the Moon",
+    "phobos": "on Phobos",
+    "deimos": "on Deimos",
+    "io": "on Io",
+    "europa": "on Europa",
+    "ganymede": "on Ganymede",
+    "callisto": "on Callisto",
+    "amalthea": "on Amalthea",
+    "himalia": "on Himalia",
+    "mimas": "on Mimas",
+    "enceladus": "on Enceladus",
+    "tethys": "on Tethys",
+    "dione": "on Dione",
+    "rhea": "on Rhea",
+    "titan": "on Titan",
+    "hyperion": "on Hyperion",
+    "iapetus": "on Iapetus",
+    "phoebe": "on Phoebe",
+    "janus": "on Janus",
+    "miranda": "on Miranda",
+    "ariel": "on Ariel",
+    "umbriel": "on Umbriel",
+    "titania": "on Titania",
+    "oberon": "on Oberon",
+    "puck": "on Puck",
+    "sycorax": "on Sycorax",
+    "triton": "on Triton",
+    "proteus": "on Proteus",
+    "nereid": "on Nereid",
+    "larissa": "on Larissa"
   }
 }

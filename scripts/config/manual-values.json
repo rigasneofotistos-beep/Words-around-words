@@ -2,19 +2,53 @@
   "_readme": "Values NOT in the JPL tables, entered by hand from an authoritative page. Each needs source, quote of what the page says, and retrieval date. Keep this list as short as possible.",
   "moonRadius": {
     "puck": {
-      "value": 75, "sigma": null, "approximate": true, "source": "nasa-puck", "retrieved": "2026-12-14",
+      "value": 75,
+      "sigma": null,
+      "approximate": true,
+      "source": "nasa-puck",
+      "retrieved": "2026-12-14",
       "pageSays": "diameter of about 150 km",
       "note": "Mean radius taken as half of NASA's approximate diameter. No uncertainty given."
     },
     "sycorax": {
-      "value": 75, "sigma": null, "approximate": true, "source": "nasa-sycorax", "retrieved": "2026-12-14",
+      "value": 75,
+      "sigma": null,
+      "approximate": true,
+      "source": "nasa-sycorax",
+      "retrieved": "2026-12-14",
       "pageSays": "diameter of about 93 miles (150 kilometers) (assuming an albedo of 0.04)",
       "note": "Estimate from brightness, assuming albedo 0.04. Mean radius taken as half the diameter. No uncertainty given."
     }
   },
   "planetMoonCount": {
-    "mercury": { "value": 0, "source": "jpl-sat-discovery", "note": "No satellites listed for Mercury in the IAU-recognized table." },
-    "venus":   { "value": 0, "source": "jpl-sat-discovery", "note": "No satellites listed for Venus in the IAU-recognized table." },
-    "earth":   { "value": 1, "source": "jpl-sat-phys",      "note": "The JPL discovery table excludes Earth; the physical-parameters table lists one satellite (the Moon)." }
+    "mercury": {
+      "value": 0,
+      "source": "jpl-sat-discovery",
+      "note": "No satellites listed for Mercury in the IAU-recognized table."
+    },
+    "venus": {
+      "value": 0,
+      "source": "jpl-sat-discovery",
+      "note": "No satellites listed for Venus in the IAU-recognized table."
+    },
+    "earth": {
+      "value": 1,
+      "source": "jpl-sat-phys",
+      "note": "The JPL discovery table excludes Earth; the physical-parameters table lists one satellite (the Moon)."
+    }
+  },
+  "constants": {
+    "standardGravity": {
+      "value": 9.80665,
+      "unit": "m/s^2",
+      "sigma": 0,
+      "source": "nist-gn",
+      "retrieved": "2026-12-15",
+      "pageSays": "9.806 65 m s-2 (exact)",
+      "note": "Defined (exact) value. Used as 'Earth gravity' in the weight calculator."
+    }
+  },
+  "sourceDates": {
+    "natural-earth": "2026-12-15"
   }
 }

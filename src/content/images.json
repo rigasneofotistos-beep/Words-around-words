@@ -1,0 +1,105 @@
+[
+  {
+    "id": "PIA00405",
+    "moon": "moon",
+    "title": "Earth's Moon",
+    "mission": "Galileo",
+    "credit": "NASA/JPL/USGS",
+    "colour": "enhanced",
+    "colourNote": {
+      "en": "The camera also recorded near-infrared light, which our eyes cannot see.",
+      "el": "Η κάμερα κατέγραψε και εγγύς υπέρυθρο φως, που τα μάτια μας δεν βλέπουν."
+    },
+    "alt": {
+      "en": "The Moon's near side photographed by the Galileo spacecraft in 1992: grey highlands and darker plains, with faint colour differences.",
+      "el": "Η ορατή πλευρά της Σελήνης, όπως τη φωτογράφισε το διαστημόπλοιο Galileo το 1992: γκρίζα υψίπεδα και σκουρότερες πεδιάδες, με αχνές διαφορές χρώματος."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/earths-moon",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia00/pia00405/PIA00405.jpg",
+    "file": "images/moons/moon-PIA00405.jpg",
+    "dateAdded": "1998-06-08"
+  },
+  {
+    "id": "PIA10368",
+    "moon": "phobos",
+    "title": "Phobos from 6,800 Kilometers (Color)",
+    "mission": "Mars Reconnaissance Orbiter",
+    "instrument": "HiRISE",
+    "credit": "NASA/JPL-Caltech/University of Arizona",
+    "colour": "enhanced",
+    "colourNote": {
+      "en": "Colour made from the camera's blue-green, red and near-infrared channels, so it is not exactly what your eyes would see.",
+      "el": "Χρώματα από τα κανάλια μπλε-πράσινου, κόκκινου και εγγύς υπέρυθρου της κάμερας, άρα όχι ακριβώς αυτό που θα έβλεπαν τα μάτια σου."
+    },
+    "alt": {
+      "en": "Phobos, a lumpy reddish-grey moon covered in craters and long thin grooves, with a very large crater at its right edge.",
+      "el": "Ο Φόβος, ένας ακανόνιστος κοκκινωπός-γκρίζος δορυφόρος γεμάτος κρατήρες και μακριές λεπτές αυλακώσεις, με έναν πολύ μεγάλο κρατήρα στη δεξιά άκρη του."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/phobos-from-6800-kilometers-color",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia10/pia10368/PIA10368.jpg",
+    "file": "images/moons/phobos-PIA10368.jpg",
+    "dateAdded": "2008-04-09"
+  },
+  {
+    "id": "PIA19048",
+    "moon": "europa",
+    "title": "Europa's Stunning Surface",
+    "mission": "Galileo",
+    "credit": "NASA/JPL-Caltech/SETI Institute",
+    "colour": "approxTrue",
+    "colourNote": {
+      "en": "About what your eyes would see. Small gaps in the data were filled with simulated colour.",
+      "el": "Περίπου όπως θα τα έβλεπαν τα μάτια σου. Μικρά κενά στα δεδομένα συμπληρώθηκαν με προσομοιωμένο χρώμα."
+    },
+    "alt": {
+      "en": "Europa as a whole globe: a pale, icy surface crossed by long reddish-brown cracks and stripes.",
+      "el": "Ολόκληρη η Ευρώπη: μια ανοιχτόχρωμη, παγωμένη επιφάνεια που τη διασχίζουν μακριές κοκκινοκαφέ ρωγμές και λωρίδες."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/europas-stunning-surface-2",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia19/pia19048/PIA19048.jpg",
+    "file": "images/moons/europa-PIA19048.jpg",
+    "dateAdded": "2014-11-21"
+  },
+  {
+    "id": "PIA06254",
+    "moon": "enceladus",
+    "title": "Zooming In On Enceladus (Mosaic)",
+    "mission": "Cassini",
+    "instrument": "Imaging Science Subsystem – Narrow Angle",
+    "credit": "NASA/JPL/Space Science Institute",
+    "colour": "false",
+    "colourNote": {
+      "en": "It includes ultraviolet and infrared light. In real life Enceladus looks bright white.",
+      "el": "Η εικόνα περιέχει υπεριώδες και υπέρυθρο φως. Στην πραγματικότητα ο Εγκέλαδος φαίνεται λαμπερά λευκός."
+    },
+    "alt": {
+      "en": "Enceladus, mostly bright white: craters across the top half and long grooves, shown in blue-green false colour, across the bottom half.",
+      "el": "Ο Εγκέλαδος, κυρίως λαμπερά λευκός: κρατήρες στο πάνω μισό και μακριές αυλακώσεις, σε γαλαζοπράσινα ψευδοχρώματα, στο κάτω μισό."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/zooming-in-on-enceladus-mosaic",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia06/pia06254/PIA06254.jpg",
+    "file": "images/moons/enceladus-PIA06254.jpg",
+    "dateAdded": "2005-07-26"
+  },
+  {
+    "id": "PIA14602",
+    "moon": "titan",
+    "title": "Hazy Orange Orb",
+    "mission": "Cassini",
+    "instrument": "Imaging Science Subsystem – Wide Angle",
+    "credit": "NASA/JPL-Caltech/Space Science Institute",
+    "colour": "true",
+    "colourNote": {
+      "en": "Made by combining red, green and blue filters: about what your eyes would see. Only the orange haze is visible, not the ground.",
+      "el": "Συνδυασμός κόκκινου, πράσινου και μπλε φίλτρου: περίπου όπως θα τα έβλεπαν τα μάτια σου. Φαίνεται μόνο η πορτοκαλί ομίχλη, όχι το έδαφος."
+    },
+    "alt": {
+      "en": "Titan as a fuzzy orange ball: its thick, hazy atmosphere hides the surface completely.",
+      "el": "Ο Τιτάνας σαν θολή πορτοκαλί μπάλα: η πυκνή, θολή ατμόσφαιρά του κρύβει εντελώς την επιφάνεια."
+    },
+    "pageUrl": "https://science.nasa.gov/photojournal/hazy-orange-orb",
+    "imageUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia14/pia14602/PIA14602.jpg",
+    "file": "images/moons/titan-PIA14602.jpg",
+    "dateAdded": "2012-04-02"
+  }
+]

@@ -1,0 +1,19 @@
+const fs=require('fs');process.chdir(require('path').join(__dirname, '..'));
+const moons=JSON.parse(fs.readFileSync('src/data/moons.json','utf8'));const planets=JSON.parse(fs.readFileSync('src/data/planets.json','utf8'));
+const C=id=>JSON.parse(fs.readFileSync(`src/content/moons/${id}.json`,'utf8'));
+const out={nulls:[],approx:[],derived:[],noSigma:0,total:0,proposed:[],recheck:[],oneSource:[],noImage:[],interiorOne:[]};
+const walk=(owner,obj,path)=>{for(const [k,v] of Object.entries(obj)){if(v&&typeof v==='object'&&'value' in v&&'source' in v){out.total++;const p=`${owner}.${path}${k}`;if(v.value==null)out.nulls.push(`${p} (${v.note??'no value in source'})`);if(v.approximate)out.approx.push(`${p} = ${v.value} ${v.unit} (${v.source.id})`);if(v.derived)out.derived.push(p);if(v.value!=null&&v.sigma==null)out.noSigma++;}else if(v&&typeof v==='object'&&!Array.isArray(v))walk(owner,v,path+k+'.');}};
+for(const m of moons)walk(m.id,m,'');for(const p of planets)walk(p.id,p,'');
+for(const m of moons){const c=C(m.id);if(!c.image)out.noImage.push(m.id);
+ for(const cl of c.claims){if(cl.review!=='approved')out.proposed.push(`${m.id}: ${cl.id}`);if(cl.recheck)out.recheck.push(`${m.id}: ${cl.id}`);if(cl.review==='approved'&&!(cl.extraSources?.length))out.oneSource.push(`${m.id}: ${cl.id}`);}
+ if(c.interior&&!(c.interior.extraSources?.length))out.interiorOne.push(m.id);}
+const derivedMoons=[...new Set(out.derived.map(d=>d.split('.').slice(1).join('.')))];
+let md=`# Final data review (Phase 6)\n\nGenerated ${new Date().toISOString().slice(0,10)} by checking src/data and src/content. Re-run before each release.\n\n`;
+md+=`## Numbers\n- ${out.total} sourced values in total. ${out.noSigma} of the known values have no 1σ uncertainty because the source gives none.\n`;
+md+=`- Derived by us (computed from JPL GM and radius, marked in the UI): ${out.derived.length} values (${derivedMoons.join(', ')}).\n\n`;
+md+=`### Unknown values (shown as "Data unavailable")\n${out.nulls.map(x=>'- '+x).join('\n')}\n\n`;
+md+=`### Approximate values (rounded in the source, shown with ≈)\n${out.approx.map(x=>'- '+x).join('\n')}\n\n`;
+md+=`### Known disagreements between sources\n- Moon total: NASA states 461 (October 2026), the JPL table lists 460. The app shows per-planet JPL counts with the check date (recheck reminder in CLAUDE.md).\n- Neptune's moon count: 13 vs 16 on different NASA pages (JPL count used).\n- Galileo's first Ganymede flyby: 26 vs 27 June 1996 on NASA pages.\n- Triton's surface temperature: −235 °C vs −240 °C; −235 °C (38 K, JPL PIA00317) used.\n- Miranda's size: 500 km (NASA page) vs 471.6 km (JPL radius ×2); JPL used.\n- Several albedo percentages on NASA Science pages differ from NSSDC; percentages removed or given as ranges.\n\n`;
+md+=`## Statements\n- Not approved: ${out.proposed.length ? out.proposed.join('; ') : 'none'}\n- Marked to re-check: ${out.recheck.join('; ')}\n- Approved with ONE source only (approved by the owner before the two-source rule, 2026-12-15): ${out.oneSource.length}\n${out.oneSource.map(x=>'  - '+x).join('\n')}\n- Interior drawings with one source: ${out.interiorOne.join(', ')||'none'}\n\n`;
+md+=`## Other things that are not verified\n- Tidally locked reference moons used by the moon builder (src/lib/moonBuilder.ts): well established, but no source stored.\n- Moon-builder model constants: Roche coefficient 2.44 (fluid) and 2^(1/3) (rigid), stability at ~½ Hill radius: textbook approximations, no source stored.\n- Feature tags on the All moons page (rocky, icy, ocean, …): chosen by us from each profile, not reviewed by the owner.\n- Greek texts: not yet reviewed by the owner.\n- Curriculum links on the teacher page: see the Phase 6 report.\n- Moons with no picture (no verified image found): ${out.noImage.join(', ')}.\n`;
+fs.writeFileSync('docs/DATA_REVIEW.md',md);console.log(md.length, out.proposed.length, out.oneSource.length, out.nulls.length, out.approx.length);

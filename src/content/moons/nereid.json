@@ -50,7 +50,7 @@
     {
       "id": "nereid-origin",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Nereid may be a captured asteroid, or its orbit may have been disturbed when Neptune captured Triton.",
@@ -61,7 +61,10 @@
           "scientist": "Η παράξενη τροχιά της Νηρηίδας υποδηλώνει ότι ίσως είναι αιχμαλωτισμένος αστεροειδής ή σώμα της Ζώνης Kuiper ή ότι διαταράχθηκε όταν αιχμαλωτίστηκε ο Τρίτωνας."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/nereid/"
+      "source": "https://science.nasa.gov/neptune/moons/nereid/",
+      "extraSources": [
+        "https://arxiv.org/abs/2606.02818"
+      ]
     }
   ],
   "didYouKnow": [

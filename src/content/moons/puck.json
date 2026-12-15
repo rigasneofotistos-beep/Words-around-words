@@ -49,19 +49,22 @@
     },
     {
       "id": "puck-composition",
-      "kind": "inferred",
-      "review": "proposed",
+      "kind": "observed",
+      "review": "approved",
       "text": {
         "en": {
-          "explorer": "Puck is probably made of about half ice and half rock.",
-          "scientist": "Uranus's inner moons observed by Voyager appear to be roughly half water ice and half rock."
+          "explorer": "Puck has a very dark surface, and telescopes have found water ice on it.",
+          "scientist": "Puck's surface is very dark, and ground-based spectra show the absorption band of water ice. Its detailed composition still needs better observations."
         },
         "el": {
-          "explorer": "Ο Πακ πιθανότατα αποτελείται περίπου κατά το ήμισυ από πάγο και κατά το ήμισυ από πετρώματα.",
-          "scientist": "Οι εσωτερικοί δορυφόροι του Ουρανού που παρατήρησε το Voyager φαίνεται να αποτελούνται περίπου κατά το ήμισυ από πάγο νερού και κατά το ήμισυ από πετρώματα."
+          "explorer": "Ο Πακ έχει πολύ σκοτεινή επιφάνεια, και τηλεσκόπια έχουν βρει πάγο νερού πάνω του.",
+          "scientist": "Η επιφάνεια του Πακ είναι πολύ σκοτεινή, και επίγεια φάσματα δείχνουν τη ζώνη απορρόφησης του πάγου νερού. Η λεπτομερής σύστασή του χρειάζεται καλύτερες παρατηρήσεις."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/facts/"
+      "source": "https://iopscience.iop.org/article/10.1086/375909",
+      "extraSources": [
+        "https://arxiv.org/abs/2404.06660"
+      ]
     }
   ],
   "didYouKnow": [

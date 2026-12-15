@@ -50,7 +50,7 @@
     {
       "id": "sycorax-colour",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Sycorax is light red, while similar moons are grey.",
@@ -61,23 +61,29 @@
           "scientist": "Το ανοιχτό κόκκινο χρώμα της Συκόραξ διαφέρει από το γκρίζο του Σέτεμπος και του Πρόσπερου."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/sycorax/"
+      "source": "https://science.nasa.gov/uranus/moons/sycorax/",
+      "extraSources": [
+        "https://arxiv.org/abs/astro-ph/0405605"
+      ]
     },
     {
       "id": "sycorax-origin",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
-          "explorer": "Sycorax is probably an asteroid that Uranus captured.",
-          "scientist": "Uranus's moons beyond Oberon are likely captured asteroids. Sycorax's orbit suggests a possible common origin with Setebos and Prospero."
+          "explorer": "Sycorax is probably an object that Uranus captured long ago.",
+          "scientist": "Sycorax, like Uranus's other irregular moons, is thought to have been captured from an orbit around the Sun late in the planets' formation. Similar orbits suggested a shared origin with Setebos and Prospero, but their different colours argue against it."
         },
         "el": {
-          "explorer": "Η Συκόραξ πιθανότατα είναι αστεροειδής που «αιχμαλώτισε» ο Ουρανός.",
-          "scientist": "Οι δορυφόροι του Ουρανού πέρα από τον Όμπερον είναι πιθανότατα αστεροειδείς που αιχμαλωτίστηκαν. Η τροχιά της Συκόραξ υποδηλώνει πιθανή κοινή προέλευση με τον Σέτεμπος και τον Πρόσπερο."
+          "explorer": "Η Συκόραξ πιθανότατα είναι σώμα που «αιχμαλώτισε» ο Ουρανός πριν από πολύ καιρό.",
+          "scientist": "Η Συκόραξ, όπως και οι άλλοι ακανόνιστοι δορυφόροι του Ουρανού, θεωρείται ότι αιχμαλωτίστηκε από τροχιά γύρω από τον Ήλιο στα τελευταία στάδια σχηματισμού των πλανητών. Οι παρόμοιες τροχιές υποδήλωναν κοινή προέλευση με τον Σέτεμπος και τον Πρόσπερο, αλλά τα διαφορετικά χρώματά τους δεν το υποστηρίζουν."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/facts/"
+      "source": "https://science.nasa.gov/uranus/moons/facts/",
+      "extraSources": [
+        "https://arxiv.org/abs/astro-ph/0405605"
+      ]
     }
   ],
   "didYouKnow": [

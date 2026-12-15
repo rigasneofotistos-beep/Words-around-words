@@ -6,12 +6,12 @@
   "image": "PIA01490",
   "summary": {
     "en": {
-      "explorer": "Miranda looks as if it was put together from mismatched pieces. It has giant canyons up to 12 times deeper than the Grand Canyon.",
-      "scientist": "Miranda, the innermost and smallest of Uranus's five major moons, has a patchwork surface with three large 'coronae' and fault canyons up to 12 times as deep as the Grand Canyon. Scientists disagree about how these features formed."
+      "explorer": "Miranda looks as if it was put together from mismatched pieces. It has giant canyons and cliffs around ten times deeper than the Grand Canyon.",
+      "scientist": "Miranda, the innermost and smallest of Uranus's five major moons, has a patchwork surface with three large 'coronae' and fault canyons and cliffs up to about 20 km deep. The coronae most likely formed by upwelling of warmer ice."
     },
     "el": {
-      "explorer": "Η Μιράντα μοιάζει σαν να φτιάχτηκε από κομμάτια που δεν ταιριάζουν μεταξύ τους. Έχει γιγάντια φαράγγια έως και 12 φορές βαθύτερα από το Γκραν Κάνυον.",
-      "scientist": "Η Μιράντα, ο πιο εσωτερικός και μικρότερος από τους πέντε μεγάλους δορυφόρους του Ουρανού, έχει επιφάνεια σαν μωσαϊκό, με τρεις μεγάλες «στεφάνες» και φαράγγια ρηγμάτων έως και 12 φορές βαθύτερα από το Γκραν Κάνυον. Οι επιστήμονες διαφωνούν για το πώς σχηματίστηκαν αυτά τα χαρακτηριστικά."
+      "explorer": "Η Μιράντα μοιάζει σαν να φτιάχτηκε από κομμάτια που δεν ταιριάζουν μεταξύ τους. Έχει γιγάντια φαράγγια και γκρεμούς περίπου δέκα φορές βαθύτερα από το Γκραν Κάνυον.",
+      "scientist": "Η Μιράντα, ο πιο εσωτερικός και μικρότερος από τους πέντε μεγάλους δορυφόρους του Ουρανού, έχει επιφάνεια σαν μωσαϊκό, με τρεις μεγάλες «στεφάνες» και φαράγγια και γκρεμούς βάθους έως περίπου 20 km. Οι στεφάνες πιθανότατα σχηματίστηκαν από άνοδο θερμότερου πάγου."
     }
   },
   "missions": [
@@ -31,23 +31,27 @@
     {
       "id": "miranda-canyons",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
-          "explorer": "Miranda has giant canyons, up to 12 times deeper than the Grand Canyon.",
-          "scientist": "Miranda's giant fault canyons are as much as 12 times as deep as the Grand Canyon."
+          "explorer": "Miranda has giant canyons and cliffs, around ten times deeper than the Grand Canyon.",
+          "scientist": "Miranda's fault canyons and cliffs reach estimated depths of up to about 20 km, roughly 10 to 12 times the depth of Earth's Grand Canyon."
         },
         "el": {
-          "explorer": "Η Μιράντα έχει γιγάντια φαράγγια, έως και 12 φορές βαθύτερα από το Γκραν Κάνυον.",
-          "scientist": "Τα γιγάντια φαράγγια ρηγμάτων της Μιράντας είναι έως και 12 φορές βαθύτερα από το Γκραν Κάνυον."
+          "explorer": "Η Μιράντα έχει γιγάντια φαράγγια και γκρεμούς, περίπου δέκα φορές βαθύτερα από το Γκραν Κάνυον.",
+          "scientist": "Τα φαράγγια και οι γκρεμοί ρηγμάτων της Μιράντας φτάνουν σε εκτιμώμενο βάθος έως περίπου 20 km, δηλαδή περίπου 10 έως 12 φορές το βάθος του Γκραν Κάνυον της Γης."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/miranda/"
+      "source": "https://science.nasa.gov/uranus/moons/miranda/",
+      "extraSources": [
+        "https://science.nasa.gov/apod/?date=201129",
+        "https://pages.uoregon.edu/jschombe/ast121/lectures/miranda.html"
+      ]
     },
     {
       "id": "miranda-coronae",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Parts of Miranda's surface look completely different from each other, like patches on an old coat.",
@@ -58,12 +62,16 @@
           "scientist": "Η επιφάνεια της Μιράντας έχει τρεις μεγάλες «στεφάνες», περιοχές που μοιάζουν με αταίριαστα μπαλώματα σε ένα σκοροφαγωμένο παλτό."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/miranda/"
+      "source": "https://science.nasa.gov/uranus/moons/miranda/",
+      "extraSources": [
+        "https://phys.org/news/2014-09-miranda-icy-moon-deformed-tidal.html",
+        "https://www.open.edu/openlearn/mod/oucontent/view.php?id=69113&section=4.2"
+      ]
     },
     {
       "id": "miranda-composition",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Miranda is probably made of about equal amounts of ice and rock.",
@@ -74,23 +82,30 @@
           "scientist": "Η Μιράντα θεωρείται ότι αποτελείται κυρίως από περίπου ίσες ποσότητες πάγου νερού και πυριτικών πετρωμάτων."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/miranda/"
+      "source": "https://science.nasa.gov/uranus/moons/miranda/",
+      "extraSources": [
+        "https://www.open.edu/openlearn/mod/oucontent/view.php?id=69113&section=4.2"
+      ]
     },
     {
       "id": "miranda-origin",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
-          "explorer": "Nobody is sure how Miranda got its strange look. Maybe it was smashed apart and came back together, or maybe big impacts made the patches.",
-          "scientist": "Scientists disagree about Miranda's features. One idea is that the moon was smashed apart and reassembled; another, perhaps more likely, is that the coronae mark large rocky or metallic meteorite impacts, which may have let slushy water rise to the surface and refreeze."
+          "explorer": "Scientists think the strange patches probably formed when warmer ice rose slowly from inside Miranda, heated by tides. An older idea, that Miranda was smashed and put back together, is now mostly rejected.",
+          "scientist": "The coronae most likely formed by convection or upwelling of warmer ice in Miranda's interior, probably powered by tidal heating in the past. The older idea that Miranda was shattered and reassembled is now largely discredited, and impacts have also been proposed."
         },
         "el": {
-          "explorer": "Κανείς δεν είναι σίγουρος πώς απέκτησε η Μιράντα την παράξενη όψη της. Ίσως διαλύθηκε και ξαναενώθηκε ή ίσως μεγάλες προσκρούσεις δημιούργησαν τα «μπαλώματα».",
-          "scientist": "Οι επιστήμονες διαφωνούν για την προέλευση των χαρακτηριστικών της Μιράντας. Σύμφωνα με μια ιδέα, ο δορυφόρος διαλύθηκε και συναρμολογήθηκε ξανά· σύμφωνα με μια άλλη, ίσως πιθανότερη, οι στεφάνες σημαδεύουν προσκρούσεις μεγάλων βραχωδών ή μεταλλικών μετεωριτών, που ίσως επέτρεψαν σε λασπώδες νερό να ανέβει στην επιφάνεια και να ξαναπαγώσει."
+          "explorer": "Οι επιστήμονες πιστεύουν ότι τα παράξενα «μπαλώματα» πιθανότατα σχηματίστηκαν όταν θερμότερος πάγος ανέβηκε αργά από το εσωτερικό της Μιράντας, θερμασμένος από παλιρροιακές δυνάμεις. Μια παλαιότερη ιδέα, ότι η Μιράντα διαλύθηκε και ξαναενώθηκε, σήμερα έχει κυρίως απορριφθεί.",
+          "scientist": "Οι στεφάνες πιθανότατα σχηματίστηκαν από μεταφορά (συναγωγή) ή άνοδο θερμότερου πάγου στο εσωτερικό της Μιράντας, πιθανώς με ενέργεια από παλιρροιακή θέρμανση στο παρελθόν. Η παλαιότερη ιδέα ότι η Μιράντα θρυμματίστηκε και συναρμολογήθηκε ξανά έχει σήμερα σε μεγάλο βαθμό απορριφθεί, ενώ έχουν προταθεί και προσκρούσεις."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/miranda/"
+      "source": "https://science.nasa.gov/uranus/moons/miranda/",
+      "extraSources": [
+        "https://phys.org/news/2014-09-miranda-icy-moon-deformed-tidal.html",
+        "https://www.open.edu/openlearn/mod/oucontent/view.php?id=69113&section=4.2"
+      ]
     }
   ],
   "didYouKnow": [

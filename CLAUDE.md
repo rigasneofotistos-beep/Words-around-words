@@ -25,8 +25,9 @@ The app is a separate static site; the portfolio links to it.
   Ganymede is the only moon known to have one. Shown as a hypothesis with `"recheck": true` in `src/content/moons/io.json`.
   Any claim with `recheck: true` is on this list.
 - **Approval rule (owner, 2026-12-15):** a claim may be set to `approved` only if it comes from a legitimate source AND a second,
-  independent source confirms it (put that URL in `extraSources`). Uranus/Neptune batch: 8 claims passed; 30 stay `proposed`
-  because no second source was found yet (NSSDC fact sheets, USGS Gazetteer and Photojournal captions were tried; Britannica blocks the fetch tool).
+  independent source confirms it (put that URL in `extraSources`). Uranus/Neptune batch: 37 of 38 passed after a deeper search (JPL captions, NSSDC, Planetary Society,
+  peer-reviewed papers/arXiv, Open University). Only `larissa-future` stays `proposed` (recheck): no source names Larissa's fate directly.
+  Britannica, PMC, ADS, Nature and Elsevier pages block the fetch tool; arXiv and NTRS work.
 - **Greek not yet reviewed** (as of 2026-12-15): the owner has not checked any Greek text yet. Contested examples: oceans on Callisto, Dione and Mimas,
   and on Triton, Ariel and Miranda. The Mercury/Venus "why no moons" lines are tagged `hypothesis` for now.
 - **Usage.** Ask the owner before continuing once weekly usage reaches 50%.

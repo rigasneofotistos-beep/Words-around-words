@@ -31,23 +31,26 @@
     {
       "id": "larissa-shape",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
-          "explorer": "Larissa is dark, lumpy and covered in craters.",
-          "scientist": "Larissa is a dark, irregularly shaped, heavily cratered moon."
+          "explorer": "Larissa is dark, lumpy and has several large craters.",
+          "scientist": "Larissa is a dark, irregularly shaped moon with several craters 30 to 50 km across."
         },
         "el": {
-          "explorer": "Η Λάρισα είναι σκοτεινή, ακανόνιστη και γεμάτη κρατήρες.",
-          "scientist": "Η Λάρισα είναι σκοτεινός, ακανόνιστου σχήματος δορυφόρος, γεμάτος κρατήρες."
+          "explorer": "Η Λάρισα είναι σκοτεινή, ακανόνιστη και έχει αρκετούς μεγάλους κρατήρες.",
+          "scientist": "Η Λάρισα είναι σκοτεινός, ακανόνιστου σχήματος δορυφόρος με αρκετούς κρατήρες διαμέτρου 30 έως 50 km."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/larissa/"
+      "source": "https://science.nasa.gov/neptune/moons/larissa/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia02206-satellite-1989n2/"
+      ]
     },
     {
       "id": "larissa-spiral",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Larissa is slowly spiralling in toward Neptune.",
@@ -58,7 +61,11 @@
           "scientist": "Η τροχιά της Λάρισας είναι σχεδόν κυκλική, αλλά μικραίνει σιγά σιγά σε σπείρα προς τα μέσα."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/larissa/"
+      "source": "https://science.nasa.gov/neptune/moons/larissa/",
+      "extraSources": [
+        "https://arxiv.org/html/2609.21714",
+        "https://arxiv.org/html/2604.13200"
+      ]
     },
     {
       "id": "larissa-future",
@@ -66,15 +73,16 @@
       "review": "proposed",
       "text": {
         "en": {
-          "explorer": "One day Larissa may crash into Neptune or break up into a ring.",
-          "scientist": "Larissa may eventually impact Neptune's atmosphere or be broken apart to form a planetary ring."
+          "explorer": "As Larissa slowly spirals inward, it may one day be torn apart by Neptune or fall into the planet. This is a prediction, not an observation.",
+          "scientist": "Because Larissa is migrating inward, it may eventually be torn apart by Neptune's tides or impact the planet. This is a theoretical expectation; no independent source states it for Larissa specifically."
         },
         "el": {
-          "explorer": "Κάποια μέρα η Λάρισα ίσως πέσει στον Ποσειδώνα ή διαλυθεί σε δακτύλιο.",
-          "scientist": "Η Λάρισα ίσως τελικά πέσει στην ατμόσφαιρα του Ποσειδώνα ή διαλυθεί σχηματίζοντας πλανητικό δακτύλιο."
+          "explorer": "Καθώς η Λάρισα πλησιάζει σιγά σιγά τον Ποσειδώνα, ίσως κάποια μέρα διαλυθεί από τη βαρύτητά του ή πέσει στον πλανήτη. Είναι πρόβλεψη, όχι παρατήρηση.",
+          "scientist": "Επειδή η Λάρισα μετακινείται προς τα μέσα, ίσως τελικά διαλυθεί από τις παλίρροιες του Ποσειδώνα ή πέσει στον πλανήτη. Πρόκειται για θεωρητική πρόβλεψη· καμία ανεξάρτητη πηγή δεν το αναφέρει ειδικά για τη Λάρισα."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/larissa/"
+      "source": "https://science.nasa.gov/neptune/moons/larissa/",
+      "recheck": true
     }
   ],
   "didYouKnow": [

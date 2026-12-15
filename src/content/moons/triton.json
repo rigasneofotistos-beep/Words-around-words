@@ -32,7 +32,7 @@
     {
       "id": "triton-retrograde",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Triton is the only large moon that goes around its planet backwards.",
@@ -43,7 +43,10 @@
           "scientist": "Ο Τρίτωνας είναι ο μόνος μεγάλος δορυφόρος του Ηλιακού Συστήματος που περιφέρεται αντίθετα από την περιστροφή του πλανήτη του."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/triton/"
+      "source": "https://science.nasa.gov/neptune/moons/triton/",
+      "extraSources": [
+        "https://news.ucsc.edu/2006/05/new-capture-scenario-explains-origin-of-neptunes-oddball-moon-triton"
+      ]
     },
     {
       "id": "triton-geysers",
@@ -67,7 +70,7 @@
     {
       "id": "triton-atmosphere",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Triton has a thin atmosphere, mostly nitrogen.",
@@ -78,28 +81,35 @@
           "scientist": "Η λεπτή ατμόσφαιρα του Τρίτωνα αποτελείται κυρίως από άζωτο με μικρές ποσότητες μεθανίου· πιθανότατα προέρχεται από την ηφαιστειακή δραστηριότητά του."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/triton/"
+      "source": "https://science.nasa.gov/neptune/moons/triton/",
+      "extraSources": [
+        "https://www.planetary.org/worlds/triton",
+        "https://www.jpl.nasa.gov/images/pia00317-global-color-mosaic-of-triton/"
+      ]
     },
     {
       "id": "triton-interior",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
-          "explorer": "Inside, Triton probably has a crust of frozen nitrogen, an icy mantle and a core of rock and metal.",
-          "scientist": "Triton is believed to have a crust of frozen nitrogen over an icy mantle, which covers a core of rock and metal. Its density is about twice that of water."
+          "explorer": "Inside, Triton probably has a core of rock, maybe with metal, covered by a thick shell of ice. Its surface is coated with frozen nitrogen.",
+          "scientist": "Triton is differentiated: a rocky interior, possibly with a metallic core, beneath a thick water-ice shell; some models include an internal ocean. Frozen nitrogen covers the surface. Its density is about twice that of water."
         },
         "el": {
-          "explorer": "Στο εσωτερικό του ο Τρίτωνας πιθανότατα έχει φλοιό από παγωμένο άζωτο, παγωμένο μανδύα και πυρήνα από πέτρωμα και μέταλλο.",
-          "scientist": "Ο Τρίτωνας πιστεύεται ότι έχει φλοιό από παγωμένο άζωτο πάνω από έναν παγωμένο μανδύα, που καλύπτει πυρήνα από πέτρωμα και μέταλλο. Η πυκνότητά του είναι περίπου διπλάσια από του νερού."
+          "explorer": "Στο εσωτερικό του ο Τρίτωνας πιθανότατα έχει πυρήνα από πέτρωμα, ίσως με μέταλλο, καλυμμένο από ένα παχύ κέλυφος πάγου. Η επιφάνειά του καλύπτεται από παγωμένο άζωτο.",
+          "scientist": "Ο Τρίτωνας είναι διαφοροποιημένος: βραχώδες εσωτερικό, ίσως με μεταλλικό πυρήνα, κάτω από ένα παχύ κέλυφος πάγου νερού· ορισμένα μοντέλα περιλαμβάνουν και εσωτερικό ωκεανό. Παγωμένο άζωτο καλύπτει την επιφάνεια. Η πυκνότητά του είναι περίπου διπλάσια από του νερού."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/triton/"
+      "source": "https://science.nasa.gov/neptune/moons/triton/",
+      "extraSources": [
+        "https://meetingorganizer.copernicus.org/EPSC2022/EPSC2022-492.html"
+      ]
     },
     {
       "id": "triton-captured",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Triton was probably a Kuiper Belt object that Neptune captured long ago.",
@@ -110,12 +120,16 @@
           "scientist": "Οι επιστήμονες πιστεύουν ότι ο Τρίτωνας είναι σώμα της Ζώνης Kuiper που αιχμαλωτίστηκε από τη βαρύτητα του Ποσειδώνα πριν από εκατομμύρια χρόνια."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/triton/"
+      "source": "https://science.nasa.gov/neptune/moons/triton/",
+      "extraSources": [
+        "https://www.planetary.org/worlds/triton",
+        "https://news.ucsc.edu/2006/05/new-capture-scenario-explains-origin-of-neptunes-oddball-moon-triton"
+      ]
     },
     {
       "id": "triton-future",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Millions of years from now, Triton may get so close to Neptune that it breaks apart, perhaps forming a ring.",
@@ -126,16 +140,19 @@
           "scientist": "Σε εκατομμύρια χρόνια ο Τρίτωνας αναμένεται να πλησιάσει αρκετά τον Ποσειδώνα ώστε οι βαρυτικές δυνάμεις να τον διαλύσουν, σχηματίζοντας ίσως δακτύλιο γύρω από τον πλανήτη."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/facts/"
+      "source": "https://science.nasa.gov/neptune/moons/facts/",
+      "extraSources": [
+        "https://www.planetary.org/worlds/triton"
+      ]
     }
   ],
   "didYouKnow": [
     {
       "text": {
-        "en": "Triton has the coldest surface known anywhere in the Solar System, about −235 °C.",
-        "el": "Ο Τρίτωνας έχει την πιο κρύα επιφάνεια που γνωρίζουμε στο Ηλιακό Σύστημα, περίπου −235 °C."
+        "en": "Triton has one of the coldest surfaces measured in the Solar System, about −235 °C (38 K).",
+        "el": "Ο Τρίτωνας έχει μία από τις πιο κρύες επιφάνειες που έχουν μετρηθεί στο Ηλιακό Σύστημα, περίπου −235 °C (38 K)."
       },
-      "source": "https://science.nasa.gov/neptune/moons/triton/"
+      "source": "https://www.jpl.nasa.gov/images/pia00317-global-color-mosaic-of-triton/"
     },
     {
       "text": {
@@ -153,24 +170,22 @@
     }
   ],
   "interior": {
-    "review": "proposed",
+    "review": "approved",
     "layers": [
       {
         "key": "rockyCore",
-        "r": 0.55,
+        "r": 0.65,
         "evidence": "inferred"
       },
       {
-        "key": "mantle",
-        "r": 0.85,
-        "evidence": "inferred"
-      },
-      {
-        "key": "crust",
+        "key": "iceShell",
         "r": 1,
         "evidence": "inferred"
       }
     ],
-    "source": "https://science.nasa.gov/neptune/moons/triton/"
+    "source": "https://meetingorganizer.copernicus.org/EPSC2022/EPSC2022-492.html",
+    "extraSources": [
+      "https://science.nasa.gov/neptune/moons/triton/"
+    ]
   }
 }

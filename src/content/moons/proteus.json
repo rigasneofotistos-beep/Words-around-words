@@ -6,12 +6,12 @@
   "image": "PIA00062",
   "summary": {
     "en": {
-      "explorer": "Proteus is one of the darkest objects in the Solar System. It is not round, but it is almost big enough to have pulled itself into a ball.",
-      "scientist": "Proteus is one of the darkest objects in the Solar System. It is irregular and heavily cratered, and thought to be right at the limit of how massive a body can be without becoming spherical."
+      "explorer": "Proteus is a very dark moon. It is not round, but it is almost big enough to have pulled itself into a ball.",
+      "scientist": "Proteus is very dark, irregular and cratered. With a mean radius of about 210 km, it is close to the size above which an icy moon's gravity pulls it into a sphere."
     },
     "el": {
-      "explorer": "Ο Πρωτέας είναι ένα από τα πιο σκοτεινά σώματα του Ηλιακού Συστήματος. Δεν είναι στρογγυλός, αλλά είναι σχεδόν αρκετά μεγάλος ώστε να έχει πάρει σχήμα μπάλας.",
-      "scientist": "Ο Πρωτέας είναι ένα από τα πιο σκοτεινά σώματα του Ηλιακού Συστήματος. Είναι ακανόνιστος και γεμάτος κρατήρες, και θεωρείται ότι βρίσκεται ακριβώς στο όριο της μάζας που μπορεί να έχει ένα σώμα χωρίς να γίνει σφαιρικό."
+      "explorer": "Ο Πρωτέας είναι ένας πολύ σκοτεινός δορυφόρος. Δεν είναι στρογγυλός, αλλά είναι σχεδόν αρκετά μεγάλος ώστε να έχει πάρει σχήμα μπάλας.",
+      "scientist": "Ο Πρωτέας είναι πολύ σκοτεινός, ακανόνιστος και γεμάτος κρατήρες. Με μέση ακτίνα περίπου 210 km, βρίσκεται κοντά στο μέγεθος πάνω από το οποίο η βαρύτητα ενός παγωμένου δορυφόρου τον κάνει σφαιρικό."
     }
   },
   "missions": [
@@ -31,18 +31,22 @@
     {
       "id": "proteus-dark",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
-          "explorer": "Proteus is very dark: it reflects only a little of the sunlight that hits it.",
-          "scientist": "Proteus is one of the darkest objects in the Solar System."
+          "explorer": "Proteus is very dark: it reflects only a small part of the sunlight that hits it.",
+          "scientist": "Proteus is very dark, reflecting only about 6–10% of the sunlight that hits it (estimates differ between sources)."
         },
         "el": {
-          "explorer": "Ο Πρωτέας είναι πολύ σκοτεινός: ανακλά μόνο λίγο από το ηλιακό φως που πέφτει πάνω του.",
-          "scientist": "Ο Πρωτέας είναι ένα από τα πιο σκοτεινά σώματα του Ηλιακού Συστήματος."
+          "explorer": "Ο Πρωτέας είναι πολύ σκοτεινός: ανακλά μόνο ένα μικρό μέρος του ηλιακού φωτός που πέφτει πάνω του.",
+          "scientist": "Ο Πρωτέας είναι πολύ σκοτεινός και ανακλά μόνο περίπου το 6–10% του ηλιακού φωτός που δέχεται (οι εκτιμήσεις διαφέρουν ανάλογα με την πηγή)."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/proteus/"
+      "source": "https://science.nasa.gov/neptune/moons/proteus/",
+      "extraSources": [
+        "https://pds-rings.seti.org/press_releases/pages/PIA00xxx/PIA00062.html",
+        "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptuniansatfact.html"
+      ]
     },
     {
       "id": "proteus-shape",
@@ -66,18 +70,21 @@
     {
       "id": "proteus-limit",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "If Proteus had just a little more mass, its own gravity would pull it into a ball.",
-          "scientist": "Proteus is thought to be right at the limit of how massive an object can be before its gravity pulls it into a sphere."
+          "scientist": "Proteus, with a mean radius of about 210 km, is close to the roughly 200 km radius above which an icy moon's gravity is expected to pull it into a round shape."
         },
         "el": {
           "explorer": "Αν ο Πρωτέας είχε λίγο περισσότερη μάζα, η βαρύτητά του θα τον έκανε σφαίρα.",
-          "scientist": "Ο Πρωτέας θεωρείται ότι βρίσκεται ακριβώς στο όριο της μάζας πέρα από το οποίο η βαρύτητα ενός σώματος το κάνει σφαιρικό."
+          "scientist": "Ο Πρωτέας, με μέση ακτίνα περίπου 210 km, βρίσκεται κοντά στην ακτίνα των περίπου 200 km, πάνω από την οποία η βαρύτητα ενός παγωμένου δορυφόρου αναμένεται να του δώσει στρογγυλό σχήμα."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/facts/"
+      "source": "https://science.nasa.gov/neptune/moons/facts/",
+      "extraSources": [
+        "https://arxiv.org/abs/1004.1091"
+      ]
     }
   ],
   "didYouKnow": [

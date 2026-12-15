@@ -65,50 +65,62 @@
     {
       "id": "ariel-co2",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
-          "explorer": "Scientists have found carbon dioxide on Ariel.",
-          "scientist": "Carbon dioxide has been detected on Ariel."
+          "explorer": "Telescopes on Earth and the James Webb Space Telescope have found carbon dioxide ice on Ariel.",
+          "scientist": "Carbon dioxide ice was detected on Ariel with ground-based telescopes and has since been studied in detail with the James Webb Space Telescope; it is stronger on Ariel's trailing hemisphere."
         },
         "el": {
-          "explorer": "Οι επιστήμονες έχουν βρει διοξείδιο του άνθρακα στην Αριήλ.",
-          "scientist": "Στην Αριήλ έχει εντοπιστεί διοξείδιο του άνθρακα."
+          "explorer": "Τηλεσκόπια στη Γη και το Διαστημικό Τηλεσκόπιο James Webb έχουν βρει πάγο διοξειδίου του άνθρακα στην Αριήλ.",
+          "scientist": "Πάγος διοξειδίου του άνθρακα εντοπίστηκε στην Αριήλ με επίγεια τηλεσκόπια και έχει μελετηθεί λεπτομερώς με το Διαστημικό Τηλεσκόπιο James Webb· είναι εντονότερος στο πίσω ημισφαίριο της Αριήλ."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/ariel/"
+      "source": "https://science.nasa.gov/uranus/moons/ariel/",
+      "extraSources": [
+        "https://arxiv.org/abs/0704.1525",
+        "https://ntrs.nasa.gov/citations/20240009549"
+      ]
     },
     {
       "id": "ariel-young",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
-          "explorer": "Ariel's surface seems to be the youngest of all Uranus's moons.",
-          "scientist": "Ariel's surface appears to be the youngest of all the moons of Uranus."
+          "explorer": "Ariel shows the most recent geological activity of Uranus's big moons, so its surface looks the youngest.",
+          "scientist": "Ariel shows the most recent geological activity of Uranus's large moons, with many geologically young landforms; its surface appears to be the youngest of the Uranian moons."
         },
         "el": {
-          "explorer": "Η επιφάνεια της Αριήλ φαίνεται να είναι η πιο νέα από όλους τους δορυφόρους του Ουρανού.",
-          "scientist": "Η επιφάνεια της Αριήλ φαίνεται να είναι η νεότερη από όλους τους δορυφόρους του Ουρανού."
+          "explorer": "Η Αριήλ δείχνει την πιο πρόσφατη γεωλογική δραστηριότητα από τους μεγάλους δορυφόρους του Ουρανού, γι' αυτό η επιφάνειά της μοιάζει η πιο νέα.",
+          "scientist": "Η Αριήλ δείχνει την πιο πρόσφατη γεωλογική δραστηριότητα από τους μεγάλους δορυφόρους του Ουρανού, με πολλές γεωλογικά νέες μορφές εδάφους· η επιφάνειά της φαίνεται να είναι η νεότερη από τους δορυφόρους του Ουρανού."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/ariel/"
+      "source": "https://science.nasa.gov/uranus/moons/ariel/",
+      "extraSources": [
+        "https://www.open.edu/openlearn/mod/oucontent/view.php?id=69113&section=4.3",
+        "https://ntrs.nasa.gov/citations/20240009549"
+      ]
     },
     {
       "id": "ariel-heating",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
-          "explorer": "Ariel was probably heated inside in the past, perhaps by the pull of Uranus.",
-          "scientist": "Ariel appears to have been heated enough to differentiate, and models indicate that tidal interactions with Uranus may have been an important heat source."
+          "explorer": "Ariel may have been heated inside in the past by Uranus's pull, which could explain its young surface. Scientists still debate this.",
+          "scientist": "Ariel's resurfacing may have been powered by tidal heating, for example when Ariel and Umbriel crossed a 2:1 orbital resonance in the past. Whether this provided enough heat is still debated."
         },
         "el": {
-          "explorer": "Η Αριήλ πιθανότατα θερμάνθηκε εσωτερικά στο παρελθόν, ίσως από την έλξη του Ουρανού.",
-          "scientist": "Η Αριήλ φαίνεται ότι θερμάνθηκε αρκετά ώστε να διαφοροποιηθεί, και μοντέλα δείχνουν ότι οι παλιρροιακές αλληλεπιδράσεις με τον Ουρανό ίσως ήταν σημαντική πηγή θερμότητας."
+          "explorer": "Η Αριήλ ίσως θερμάνθηκε εσωτερικά στο παρελθόν από την έλξη του Ουρανού, κάτι που θα εξηγούσε τη νέα επιφάνειά της. Οι επιστήμονες το συζητούν ακόμη.",
+          "scientist": "Η ανανέωση της επιφάνειας της Αριήλ ίσως οφείλεται σε παλιρροιακή θέρμανση, για παράδειγμα όταν η Αριήλ και ο Ουμβριήλ πέρασαν από συντονισμό τροχιών 2:1 στο παρελθόν. Το αν αυτό έδωσε αρκετή θερμότητα συζητείται ακόμη."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/ariel/"
+      "source": "https://science.nasa.gov/uranus/moons/ariel/",
+      "extraSources": [
+        "https://arxiv.org/abs/2509.24631",
+        "https://www.open.edu/openlearn/mod/oucontent/view.php?id=69113&section=4.3"
+      ]
     }
   ],
   "didYouKnow": [

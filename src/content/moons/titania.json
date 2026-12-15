@@ -6,12 +6,12 @@
   "image": "PIA00039",
   "summary": {
     "en": {
-      "explorer": "Titania is Uranus's biggest moon. Huge valleys, some nearly 1,600 km long, show that its icy crust once stretched and cracked.",
-      "scientist": "Titania, the largest moon of Uranus, has a prominent system of fault valleys, some nearly 1,600 km long, indicating tectonic extension of its crust. Voyager 2 images revealed signs of past geological activity."
+      "explorer": "Titania is Uranus's biggest moon. Huge valleys, up to about 1,500 km long, show that its icy crust once stretched and cracked.",
+      "scientist": "Titania, the largest moon of Uranus, has a prominent system of fault valleys up to about 1,500 km long, indicating tectonic extension of its crust. Voyager 2 images revealed signs of past geological activity."
     },
     "el": {
-      "explorer": "Η Τιτανία είναι ο μεγαλύτερος δορυφόρος του Ουρανού. Τεράστιες κοιλάδες, μερικές σχεδόν 1.600 km μακριές, δείχνουν ότι ο παγωμένος φλοιός της κάποτε τεντώθηκε και ράγισε.",
-      "scientist": "Η Τιτανία, ο μεγαλύτερος δορυφόρος του Ουρανού, έχει ένα εντυπωσιακό σύστημα κοιλάδων ρηγμάτων, μερικές σχεδόν 1.600 km μακριές, που δείχνει τεκτονική διαστολή του φλοιού της. Οι εικόνες του Voyager 2 αποκάλυψαν σημάδια γεωλογικής δραστηριότητας στο παρελθόν."
+      "explorer": "Η Τιτανία είναι ο μεγαλύτερος δορυφόρος του Ουρανού. Τεράστιες κοιλάδες, μήκους έως περίπου 1.500 km, δείχνουν ότι ο παγωμένος φλοιός της κάποτε τεντώθηκε και ράγισε.",
+      "scientist": "Η Τιτανία, ο μεγαλύτερος δορυφόρος του Ουρανού, έχει ένα εντυπωσιακό σύστημα κοιλάδων ρηγμάτων μήκους έως περίπου 1.500 km, που δείχνει τεκτονική διαστολή του φλοιού της. Οι εικόνες του Voyager 2 αποκάλυψαν σημάδια γεωλογικής δραστηριότητας στο παρελθόν."
     }
   },
   "missions": [
@@ -31,23 +31,26 @@
     {
       "id": "titania-valleys",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
-          "explorer": "Titania has huge valleys, some nearly 1,600 km long.",
-          "scientist": "Titania has a prominent system of fault valleys, some nearly 1,600 km long."
+          "explorer": "Titania has huge valleys, up to about 1,500 km long.",
+          "scientist": "Titania has a prominent system of fault valleys up to about 1,500 km long and as much as 75 km wide."
         },
         "el": {
-          "explorer": "Η Τιτανία έχει τεράστιες κοιλάδες, μερικές σχεδόν 1.600 km μακριές.",
-          "scientist": "Η Τιτανία έχει ένα εντυπωσιακό σύστημα κοιλάδων ρηγμάτων, μερικές σχεδόν 1.600 km μακριές."
+          "explorer": "Η Τιτανία έχει τεράστιες κοιλάδες, μήκους έως περίπου 1.500 km.",
+          "scientist": "Η Τιτανία έχει ένα εντυπωσιακό σύστημα κοιλάδων ρηγμάτων, μήκους έως περίπου 1.500 km και πλάτους έως 75 km."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/titania/"
+      "source": "https://science.nasa.gov/uranus/moons/titania/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia00039-titania-highest-resolution-voyager-picture/"
+      ]
     },
     {
       "id": "titania-tectonics",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "The valleys show that Titania's crust once stretched and cracked.",
@@ -58,12 +61,15 @@
           "scientist": "Οι κοιλάδες ρηγμάτων δείχνουν τεκτονική διαστολή του φλοιού της Τιτανίας, ένδειξη ότι ο δορυφόρος ήταν γεωλογικά ενεργός."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/titania/"
+      "source": "https://science.nasa.gov/uranus/moons/titania/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia01979-full-disk-view-of-titania"
+      ]
     },
     {
       "id": "titania-frost",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Some very bright patches on Titania may be frost.",
@@ -74,7 +80,10 @@
           "scientist": "Αποθέσεις υλικού με υψηλή ανακλαστικότητα στην Τιτανία ίσως είναι πάχνη."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/titania/"
+      "source": "https://science.nasa.gov/uranus/moons/titania/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia00039-titania-highest-resolution-voyager-picture/"
+      ]
     }
   ],
   "didYouKnow": [

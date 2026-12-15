@@ -7,11 +7,11 @@
   "summary": {
     "en": {
       "explorer": "Oberon is Uranus's second-largest moon. It is covered in craters and has at least one mountain about 6 km high.",
-      "scientist": "Oberon, the second-largest Uranian moon, is heavily cratered and shows little sign of internal activity. Like Uranus's other large moons, it is roughly half ice and half rock."
+      "scientist": "Oberon, the second-largest Uranian moon, is heavily cratered and shows little sign of internal activity. It is roughly half rock and half ice by mass."
     },
     "el": {
       "explorer": "Ο Όμπερον είναι ο δεύτερος μεγαλύτερος δορυφόρος του Ουρανού. Είναι γεμάτος κρατήρες και έχει τουλάχιστον ένα βουνό ύψους περίπου 6 km.",
-      "scientist": "Ο Όμπερον, ο δεύτερος μεγαλύτερος δορυφόρος του Ουρανού, είναι γεμάτος κρατήρες και δείχνει ελάχιστα σημάδια εσωτερικής δραστηριότητας. Όπως οι άλλοι μεγάλοι δορυφόροι του Ουρανού, αποτελείται περίπου κατά το ήμισυ από πάγο και κατά το ήμισυ από πετρώματα."
+      "scientist": "Ο Όμπερον, ο δεύτερος μεγαλύτερος δορυφόρος του Ουρανού, είναι γεμάτος κρατήρες και δείχνει ελάχιστα σημάδια εσωτερικής δραστηριότητας. Αποτελείται περίπου κατά το ήμισυ από πετρώματα και κατά το ήμισυ από πάγο (κατά μάζα)."
     }
   },
   "missions": [
@@ -31,7 +31,7 @@
     {
       "id": "oberon-craters",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Oberon is covered in craters, and some crater floors are dark.",
@@ -42,12 +42,15 @@
           "scientist": "Ο Όμπερον είναι γεμάτος κρατήρες, όπως ο Ουμβριήλ, και σκοτεινό υλικό καλύπτει τον πυθμένα ορισμένων."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/oberon/"
+      "source": "https://science.nasa.gov/uranus/moons/oberon/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia00034-oberon-at-voyager-closest-approach/"
+      ]
     },
     {
       "id": "oberon-mountain",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Oberon has at least one big mountain, about 6 km high.",
@@ -58,23 +61,29 @@
           "scientist": "Ο Όμπερον έχει τουλάχιστον ένα μεγάλο βουνό που υψώνεται περίπου 6 km πάνω από την επιφάνεια."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/oberon/"
+      "source": "https://science.nasa.gov/uranus/moons/oberon/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia00034-oberon-at-voyager-closest-approach/"
+      ]
     },
     {
       "id": "oberon-composition",
       "kind": "inferred",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Oberon is probably made of about half ice and half rock.",
-          "scientist": "Like all of Uranus's large moons, Oberon is composed of roughly half ice and half rock."
+          "scientist": "Oberon is roughly half rock and half ice by mass; estimates of its rock fraction range from about 40% to 65%."
         },
         "el": {
           "explorer": "Ο Όμπερον πιθανότατα αποτελείται περίπου κατά το ήμισυ από πάγο και κατά το ήμισυ από πετρώματα.",
-          "scientist": "Όπως όλοι οι μεγάλοι δορυφόροι του Ουρανού, ο Όμπερον αποτελείται περίπου κατά το ήμισυ από πάγο και κατά το ήμισυ από πετρώματα."
+          "scientist": "Ο Όμπερον αποτελείται περίπου κατά το ήμισυ από πετρώματα και κατά το ήμισυ από πάγο (κατά μάζα)· οι εκτιμήσεις για το ποσοστό πετρωμάτων κυμαίνονται από περίπου 40% έως 65%."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/oberon/"
+      "source": "https://science.nasa.gov/uranus/moons/oberon/",
+      "extraSources": [
+        "https://ntrs.nasa.gov/citations/19880039576"
+      ]
     }
   ],
   "didYouKnow": [

@@ -50,7 +50,7 @@
     {
       "id": "umbriel-ring",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "A bright ring stands out on Umbriel's dark surface.",
@@ -61,12 +61,15 @@
           "scientist": "Οι εικόνες του Voyager 2 δείχνουν έναν χαρακτηριστικό φωτεινό δακτύλιο διαμέτρου περίπου 140 km."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/umbriel/"
+      "source": "https://science.nasa.gov/uranus/moons/umbriel/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia00040-umbriel-at-closest-approach/"
+      ]
     },
     {
       "id": "umbriel-ring-origin",
       "kind": "hypothesis",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "The bright ring might be frost around a crater, but nobody knows for sure.",
@@ -77,7 +80,10 @@
           "scientist": "Δεν είναι σαφές τι δημιούργησε τον δακτύλιο, αν και ίσως πρόκειται για αποθέσεις πάχνης γύρω από έναν κρατήρα πρόσκρουσης. Το τι σκούρυνε την επιφάνεια του Ουμβριήλ παραμένει επίσης μυστήριο."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/umbriel/"
+      "source": "https://science.nasa.gov/uranus/moons/umbriel/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/images/pia00040-umbriel-at-closest-approach/"
+      ]
     }
   ],
   "didYouKnow": [

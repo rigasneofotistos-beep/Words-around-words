@@ -75,7 +75,10 @@
           "scientist": "Ο Φόβος δεν έχει ατμόσφαιρα."
         }
       },
-      "source": "https://science.nasa.gov/mars/moons/phobos/"
+      "source": "https://science.nasa.gov/mars/moons/phobos/",
+      "extraSources": [
+        "https://stardate.org/astro-guide/topic/mars-moons"
+      ]
     },
     {
       "id": "phobos-impacts",
@@ -83,15 +86,19 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Phobos is covered in craters made by impacts. A giant impact, which left the huge crater Stickney, almost broke it apart.",
-          "scientist": "Phobos's surface bears thousands of meteorite impact craters. A giant impact, recorded by the large crater Stickney, nearly shattered the moon."
+          "explorer": "Phobos is covered in craters made by impacts. One big impact left the huge crater Stickney and could almost have broken Phobos apart.",
+          "scientist": "Phobos's surface is covered with many impact craters. The largest, Stickney, was made by an impact that came close to breaking the moon apart."
         },
         "el": {
-          "explorer": "Ο Φόβος είναι γεμάτος κρατήρες από προσκρούσεις. Μια γιγαντιαία πρόσκρουση, που άφησε τον τεράστιο κρατήρα Stickney, παραλίγο να τον διαλύσει.",
-          "scientist": "Η επιφάνεια του Φόβου φέρει χιλιάδες κρατήρες από προσκρούσεις μετεωριτών. Μια γιγαντιαία πρόσκρουση, που καταγράφεται στον μεγάλο κρατήρα Stickney, παραλίγο να θρυμματίσει τον δορυφόρο."
+          "explorer": "Ο Φόβος είναι γεμάτος κρατήρες από προσκρούσεις. Μια μεγάλη πρόσκρουση άφησε τον τεράστιο κρατήρα Stickney και παραλίγο να διαλύσει τον Φόβο.",
+          "scientist": "Η επιφάνεια του Φόβου είναι γεμάτη κρατήρες από προσκρούσεις. Ο μεγαλύτερος, ο Stickney, δημιουργήθηκε από μια πρόσκρουση που παραλίγο να διαλύσει τον δορυφόρο."
         }
       },
-      "source": "https://science.nasa.gov/mars/moons/phobos/"
+      "source": "https://science.nasa.gov/mars/moons/phobos/",
+      "extraSources": [
+        "https://www.esa.int/ESA_Multimedia/Images/2009/12/Phobos_up_close",
+        "https://www.eurekalert.org/news-releases/637832"
+      ]
     },
     {
       "id": "phobos-future",
@@ -99,15 +106,19 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Phobos is slowly getting closer to Mars. In about 50 million years it will either crash into Mars or break up and form a ring.",
-          "scientist": "Phobos's orbit is gradually shrinking. If this continues, in about 50 million years Phobos will either collide with Mars or break up into a ring around the planet."
+          "explorer": "Phobos is slowly getting closer to Mars. In about 50 to 100 million years it will either crash into Mars or break up and form a ring.",
+          "scientist": "Phobos's orbit is gradually shrinking. Estimates say that within about 50 to 100 million years Phobos will either collide with Mars or break up into a ring around the planet."
         },
         "el": {
-          "explorer": "Ο Φόβος πλησιάζει σιγά σιγά τον Άρη. Σε περίπου 50 εκατομμύρια χρόνια είτε θα πέσει πάνω στον Άρη είτε θα διαλυθεί και θα σχηματίσει δακτύλιο.",
-          "scientist": "Η τροχιά του Φόβου μικραίνει σταδιακά. Αν αυτό συνεχιστεί, σε περίπου 50 εκατομμύρια χρόνια ο Φόβος είτε θα συγκρουστεί με τον Άρη είτε θα διαλυθεί σχηματίζοντας δακτύλιο γύρω από τον πλανήτη."
+          "explorer": "Ο Φόβος πλησιάζει σιγά σιγά τον Άρη. Σε περίπου 50 έως 100 εκατομμύρια χρόνια είτε θα πέσει πάνω στον Άρη είτε θα διαλυθεί και θα σχηματίσει δακτύλιο.",
+          "scientist": "Η τροχιά του Φόβου μικραίνει σταδιακά. Σύμφωνα με εκτιμήσεις, μέσα σε περίπου 50 έως 100 εκατομμύρια χρόνια ο Φόβος είτε θα συγκρουστεί με τον Άρη είτε θα διαλυθεί σχηματίζοντας δακτύλιο γύρω από τον πλανήτη."
         }
       },
-      "source": "https://science.nasa.gov/mars/moons/phobos/"
+      "source": "https://science.nasa.gov/mars/moons/phobos/",
+      "extraSources": [
+        "https://sci.esa.int/web/mars-express/-/31031-phobos",
+        "https://stardate.org/astro-guide/topic/mars-moons"
+      ]
     },
     {
       "id": "phobos-origin",
@@ -116,14 +127,17 @@
       "text": {
         "en": {
           "explorer": "Phobos may be an asteroid that Mars captured long ago, but some scientists have found evidence against this idea.",
-          "scientist": "Phobos's surface appears to be made of C-type material, similar to dark carbonaceous chondrite asteroids, which suggests it may be a captured asteroid. Other evidence contradicts this, so its origin remains debated."
+          "scientist": "Phobos's surface appears to be made of dark, carbon-rich material similar to some asteroids (classified as D-type or C-type in different studies), which suggests it may be a captured asteroid. Other evidence contradicts this, so its origin remains debated."
         },
         "el": {
           "explorer": "Ο Φόβος ίσως είναι ένας αστεροειδής που «αιχμαλώτισε» ο Άρης πριν από πολύ καιρό, αλλά κάποιοι επιστήμονες έχουν βρει στοιχεία που αντικρούουν αυτή την ιδέα.",
-          "scientist": "Η επιφάνεια του Φόβου φαίνεται να αποτελείται από υλικό τύπου C, παρόμοιο με τους σκοτεινούς αστεροειδείς ανθρακούχων χονδριτών, κάτι που υποδηλώνει ότι ίσως είναι αστεροειδής που αιχμαλωτίστηκε. Άλλα στοιχεία έρχονται σε αντίθεση με αυτό, οπότε η προέλευσή του παραμένει ανοιχτό ερώτημα."
+          "scientist": "Η επιφάνεια του Φόβου φαίνεται να αποτελείται από σκοτεινό υλικό πλούσιο σε άνθρακα, παρόμοιο με ορισμένους αστεροειδείς (τύπου D ή C, ανάλογα με τη μελέτη), κάτι που υποδηλώνει ότι ίσως είναι αστεροειδής που αιχμαλωτίστηκε. Άλλα στοιχεία έρχονται σε αντίθεση με αυτό, οπότε η προέλευσή του παραμένει ανοιχτό ερώτημα."
         }
       },
-      "source": "https://science.nasa.gov/mars/moons/phobos/"
+      "source": "https://science.nasa.gov/mars/moons/phobos/",
+      "extraSources": [
+        "https://www.aip.org/inside-science/new-evidence-supports-asteroid-origin-of-martian-moon"
+      ]
     }
   ],
   "didYouKnow": [

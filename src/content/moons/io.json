@@ -7,12 +7,12 @@
   "image": "PIA02308",
   "summary": {
     "en": {
-      "explorer": "Io is the most volcanic world in the Solar System. It has hundreds of volcanoes, and some shoot lava fountains dozens of kilometres high. Jupiter's strong pull keeps its insides hot.",
-      "scientist": "Io is the most volcanically active body in the Solar System, with hundreds of volcanoes and lakes of molten silicate lava. Its heat comes from tidal heating by Jupiter, and its thin atmosphere is mainly sulfur dioxide."
+      "explorer": "Io is the most volcanic world in the Solar System. It has hundreds of volcanoes, and some shoot lava fountains more than a kilometre high. Jupiter's strong pull keeps its insides hot.",
+      "scientist": "Io is the most volcanically active body in the Solar System, with hundreds of volcanoes and lakes of molten lava. Its heat comes from tidal heating by Jupiter, and its thin atmosphere is mainly sulfur dioxide."
     },
     "el": {
-      "explorer": "Η Ιώ είναι ο πιο ηφαιστειακός κόσμος του Ηλιακού Συστήματος. Έχει εκατοντάδες ηφαίστεια, και μερικά εκτοξεύουν σιντριβάνια λάβας δεκάδες χιλιόμετρα ψηλά. Η ισχυρή έλξη του Δία κρατά το εσωτερικό της ζεστό.",
-      "scientist": "Η Ιώ είναι το πιο ηφαιστειακά ενεργό σώμα του Ηλιακού Συστήματος, με εκατοντάδες ηφαίστεια και λίμνες λιωμένης πυριτικής λάβας. Η θερμότητά της προέρχεται από την παλιρροιακή θέρμανση που προκαλεί ο Δίας, και η λεπτή ατμόσφαιρά της αποτελείται κυρίως από διοξείδιο του θείου."
+      "explorer": "Η Ιώ είναι ο πιο ηφαιστειακός κόσμος του Ηλιακού Συστήματος. Έχει εκατοντάδες ηφαίστεια, και μερικά εκτοξεύουν σιντριβάνια λάβας ψηλότερα από ένα χιλιόμετρο. Η ισχυρή έλξη του Δία κρατά το εσωτερικό της ζεστό.",
+      "scientist": "Η Ιώ είναι το πιο ηφαιστειακά ενεργό σώμα του Ηλιακού Συστήματος, με εκατοντάδες ηφαίστεια και λίμνες λιωμένης λάβας. Η θερμότητά της προέρχεται από την παλιρροιακή θέρμανση που προκαλεί ο Δίας, και η λεπτή ατμόσφαιρά της αποτελείται κυρίως από διοξείδιο του θείου."
     }
   },
   "missions": [
@@ -74,15 +74,19 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Io has hundreds of active volcanoes. Some throw up fountains of lava dozens of kilometres high.",
-          "scientist": "Io is the most volcanically active world in the Solar System, with hundreds of volcanoes, lava fountains dozens of kilometres high and lakes of molten silicate lava. Voyager 1 first spotted signs of its volcanism in 1979."
+          "explorer": "Io has hundreds of active volcanoes. Some throw up fountains of lava more than a kilometre high.",
+          "scientist": "Io is the most volcanically active world in the Solar System, with hundreds of volcanoes, lava fountains more than a kilometre high and lakes of molten lava. Voyager 1 first spotted signs of its volcanism in 1979."
         },
         "el": {
-          "explorer": "Η Ιώ έχει εκατοντάδες ενεργά ηφαίστεια. Μερικά εκτοξεύουν σιντριβάνια λάβας δεκάδες χιλιόμετρα ψηλά.",
-          "scientist": "Η Ιώ είναι ο πιο ηφαιστειακά ενεργός κόσμος του Ηλιακού Συστήματος, με εκατοντάδες ηφαίστεια, σιντριβάνια λάβας ύψους δεκάδων χιλιομέτρων και λίμνες λιωμένης πυριτικής λάβας. Το Voyager 1 εντόπισε πρώτο σημάδια της ηφαιστειότητάς της το 1979."
+          "explorer": "Η Ιώ έχει εκατοντάδες ενεργά ηφαίστεια. Μερικά εκτοξεύουν σιντριβάνια λάβας ψηλότερα από ένα χιλιόμετρο.",
+          "scientist": "Η Ιώ είναι ο πιο ηφαιστειακά ενεργός κόσμος του Ηλιακού Συστήματος, με εκατοντάδες ηφαίστεια, σιντριβάνια λάβας ύψους πάνω από ένα χιλιόμετρο και λίμνες λιωμένης λάβας. Το Voyager 1 εντόπισε πρώτο σημάδια της ηφαιστειότητάς της το 1979."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/",
+      "extraSources": [
+        "https://www.planetary.org/worlds/io",
+        "https://www.jpl.nasa.gov/news/galileo-sees-dazzling-lava-fountain-on-io/"
+      ]
     },
     {
       "id": "io-atmosphere",
@@ -98,7 +102,10 @@
           "scientist": "Η Ιώ έχει λεπτή ατμόσφαιρα με κύριο συστατικό το διοξείδιο του θείου."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/",
+      "extraSources": [
+        "https://www.planetary.org/worlds/io"
+      ]
     },
     {
       "id": "io-tidal-heating",
@@ -114,7 +121,10 @@
           "scientist": "Η θερμότητα της Ιούς προέρχεται από παλιρροιακή θέρμανση: η βαρύτητα του Δία, μαζί με την έλξη των γειτονικών δορυφόρων, παραμορφώνει συνεχώς την Ιώ και διατηρεί λιωμένο το υλικό κάτω από τον φλοιό της."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/",
+      "extraSources": [
+        "https://www.planetary.org/worlds/io"
+      ]
     },
     {
       "id": "io-core",
@@ -122,15 +132,18 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Io may have a core made of iron at its centre.",
-          "scientist": "Galileo data indicate that Io may have an iron core at its centre."
+          "explorer": "Io has a big core at its centre, probably made of iron.",
+          "scientist": "Galileo gravity data indicate that Io has a large core, about half of Io's diameter, probably made of iron and iron sulfide."
         },
         "el": {
-          "explorer": "Η Ιώ ίσως έχει στο κέντρο της πυρήνα από σίδηρο.",
-          "scientist": "Τα δεδομένα του Galileo υποδεικνύουν ότι η Ιώ ίσως έχει σιδερένιο πυρήνα στο κέντρο της."
+          "explorer": "Η Ιώ έχει στο κέντρο της έναν μεγάλο πυρήνα, πιθανότατα από σίδηρο.",
+          "scientist": "Τα δεδομένα βαρύτητας του Galileo δείχνουν ότι η Ιώ έχει μεγάλο πυρήνα, με διάμετρο περίπου τη μισή της διαμέτρου της, πιθανότατα από σίδηρο και θειούχο σίδηρο."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/",
+      "extraSources": [
+        "https://www.jpl.nasa.gov/news/nasas-galileo-finds-giant-iron-core-in-jupiters-moon-io/"
+      ]
     },
     {
       "id": "io-magnetic-field",
@@ -166,7 +179,10 @@
           "scientist": "Η συνεχής ηφαιστειότητα και η έντονη ακτινοβολία κάνουν απίθανη τη ζωή όπως τη γνωρίζουμε στην Ιώ."
         }
       },
-      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/"
+      "source": "https://science.nasa.gov/jupiter/jupiter-moons/io/facts/",
+      "extraSources": [
+        "https://homepages.uc.edu/~hansonmm/ASTRO/LECTURENOTES/ET/Moons/Page9.html"
+      ]
     }
   ],
   "didYouKnow": [

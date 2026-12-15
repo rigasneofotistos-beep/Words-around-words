@@ -86,7 +86,10 @@
           "scientist": "Η Σελήνη είναι παλιρροιακά κλειδωμένη με τη Γη: χρειάζεται τον ίδιο χρόνο για να περιστραφεί μία φορά γύρω από τον άξονά της και για να κάνει μία περιφορά γύρω από τη Γη. Γι' αυτό βλέπουμε πάντα το ίδιο ημισφαίριο, την ορατή πλευρά της."
         }
       },
-      "source": "https://science.nasa.gov/moon/facts/"
+      "source": "https://science.nasa.gov/moon/facts/",
+      "extraSources": [
+        "https://manoa.hawaii.edu/exploringourfluidearth/physical/tides/tidal-movements/weird-science-tidal-locking-why-man-moon-can-always-see-you"
+      ]
     },
     {
       "id": "moon-water",
@@ -94,15 +97,19 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "There is water on the Moon, mostly as ice inside very cold craters near the poles that sunlight never reaches.",
-          "scientist": "Water on the Moon was first definitively detected in 2008 by India's Chandrayaan-1. Water ice persists in permanently shadowed craters near the poles, and in 2020 NASA's airborne observatory SOFIA confirmed water on the sunlit surface as well."
+          "explorer": "There is water on the Moon. Scientists think most of it is ice inside very cold craters near the poles that sunlight never reaches.",
+          "scientist": "Signs of water on the Moon were detected in 2008–2009 by several missions, including India's Chandrayaan-1. In 2020 NASA's airborne observatory SOFIA detected water molecules on the sunlit surface, and water ice is thought to persist in permanently shadowed craters near the poles."
         },
         "el": {
-          "explorer": "Στη Σελήνη υπάρχει νερό, κυρίως σαν πάγος μέσα σε πολύ κρύους κρατήρες κοντά στους πόλους, όπου δεν φτάνει ποτέ το φως του Ήλιου.",
-          "scientist": "Νερό στη Σελήνη εντοπίστηκε με βεβαιότητα για πρώτη φορά το 2008 από το ινδικό Chandrayaan-1. Πάγος νερού διατηρείται σε μόνιμα σκιασμένους κρατήρες κοντά στους πόλους, και το 2020 το αερομεταφερόμενο αστεροσκοπείο SOFIA της NASA επιβεβαίωσε νερό και στη φωτισμένη επιφάνεια."
+          "explorer": "Στη Σελήνη υπάρχει νερό. Οι επιστήμονες πιστεύουν ότι το περισσότερο είναι πάγος μέσα σε πολύ κρύους κρατήρες κοντά στους πόλους, όπου δεν φτάνει ποτέ το φως του Ήλιου.",
+          "scientist": "Ενδείξεις νερού στη Σελήνη εντοπίστηκαν το 2008–2009 από διάφορες αποστολές, ανάμεσά τους το ινδικό Chandrayaan-1. Το 2020 το αερομεταφερόμενο αστεροσκοπείο SOFIA της NASA εντόπισε μόρια νερού στη φωτισμένη επιφάνεια, ενώ πάγος νερού θεωρείται ότι διατηρείται σε μόνιμα σκιασμένους κρατήρες κοντά στους πόλους."
         }
       },
-      "source": "https://science.nasa.gov/moon/facts/"
+      "source": "https://science.nasa.gov/moon/facts/",
+      "extraSources": [
+        "https://www.planetary.org/articles/2430",
+        "https://irsa.ipac.caltech.edu/data/SOFIA/docs/publications/science-results-archive/mapping-water-lunar-surface/index.html"
+      ]
     },
     {
       "id": "moon-interior",
@@ -110,15 +117,19 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Inside, the Moon has layers: a crust, a mantle and a core that is rich in iron.",
-          "scientist": "The Moon is differentiated into a crust, a mantle and an iron-rich core, which consists of a solid inner core surrounded by a liquid outer layer. These layers are inferred indirectly, for example from high-resolution mapping of the Moon's gravity field (GRAIL)."
+          "explorer": "Inside, the Moon has layers: a crust, a mantle and a small core, probably rich in iron.",
+          "scientist": "The Moon is differentiated into a crust, a mantle and a small core, probably iron-rich. Gravity mapping (GRAIL) and Apollo seismic data indicate a liquid outer core, and probably a solid inner core. These layers are inferred indirectly."
         },
         "el": {
-          "explorer": "Στο εσωτερικό της η Σελήνη έχει στρώματα: φλοιό, μανδύα και πυρήνα πλούσιο σε σίδηρο.",
-          "scientist": "Το εσωτερικό της Σελήνης είναι διαφοροποιημένο σε φλοιό, μανδύα και πυρήνα πλούσιο σε σίδηρο, ο οποίος αποτελείται από έναν στερεό εσωτερικό πυρήνα που περιβάλλεται από ένα υγρό εξωτερικό στρώμα. Τα στρώματα αυτά συμπεραίνονται έμμεσα, για παράδειγμα από τη λεπτομερή χαρτογράφηση του βαρυτικού πεδίου της Σελήνης (GRAIL)."
+          "explorer": "Στο εσωτερικό της η Σελήνη έχει στρώματα: φλοιό, μανδύα και έναν μικρό πυρήνα, πιθανότατα πλούσιο σε σίδηρο.",
+          "scientist": "Το εσωτερικό της Σελήνης είναι διαφοροποιημένο σε φλοιό, μανδύα και έναν μικρό πυρήνα, πιθανότατα πλούσιο σε σίδηρο. Η χαρτογράφηση του βαρυτικού πεδίου (GRAIL) και τα σεισμικά δεδομένα των Apollo δείχνουν υγρό εξωτερικό πυρήνα και πιθανότατα στερεό εσωτερικό πυρήνα. Τα στρώματα αυτά συμπεραίνονται έμμεσα."
         }
       },
-      "source": "https://science.nasa.gov/moon/facts/"
+      "source": "https://science.nasa.gov/moon/facts/",
+      "extraSources": [
+        "https://ntrs.nasa.gov/citations/20130013614",
+        "https://ntrs.nasa.gov/citations/20110007235"
+      ]
     },
     {
       "id": "moon-giant-impact",
@@ -134,7 +145,10 @@
           "scientist": "Η επικρατέστερη υπόθεση είναι μια γιγαντιαία σύγκρουση: ένα σώμα περίπου στο μέγεθος του Άρη συγκρούστηκε με την πρώιμη Γη, και τα συντρίμμια που εκτινάχθηκαν σε τροχιά συσσωματώθηκαν σχηματίζοντας τη Σελήνη πριν από περίπου 4,5 δισεκατομμύρια χρόνια."
         }
       },
-      "source": "https://science.nasa.gov/moon/facts/"
+      "source": "https://science.nasa.gov/moon/facts/",
+      "extraSources": [
+        "https://news.uchicago.edu/explainer/formation-earth-and-moon-explained"
+      ]
     }
   ],
   "didYouKnow": [

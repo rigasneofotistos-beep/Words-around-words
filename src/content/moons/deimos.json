@@ -8,11 +8,11 @@
   "summary": {
     "en": {
       "explorer": "Deimos is the smaller and more distant of Mars's two little moons. It is lumpy, not round, and covered in a thick layer of dust and broken rock.",
-      "scientist": "Deimos is the outer of Mars's two small, irregular moons. Its surface is mantled by a thick regolith and appears to be made of C-type material, like dark carbon-rich asteroids."
+      "scientist": "Deimos is the outer of Mars's two small, irregular moons. Its surface is mantled by a thick regolith and appears to be made of dark, carbon-rich material, like some asteroids."
     },
     "el": {
       "explorer": "Ο Δείμος είναι ο μικρότερος και πιο μακρινός από τους δύο μικρούς δορυφόρους του Άρη. Είναι ακανόνιστος, όχι στρογγυλός, και καλύπτεται από ένα παχύ στρώμα σκόνης και θρυμματισμένων πετρωμάτων.",
-      "scientist": "Ο Δείμος είναι ο εξωτερικός από τους δύο μικρούς, ακανόνιστους δορυφόρους του Άρη. Την επιφάνειά του καλύπτει παχύς ρηγόλιθος και φαίνεται να αποτελείται από υλικό τύπου C, όπως οι σκοτεινοί αστεροειδείς που είναι πλούσιοι σε άνθρακα."
+      "scientist": "Ο Δείμος είναι ο εξωτερικός από τους δύο μικρούς, ακανόνιστους δορυφόρους του Άρη. Την επιφάνειά του καλύπτει παχύς ρηγόλιθος και φαίνεται να αποτελείται από σκοτεινό υλικό πλούσιο σε άνθρακα, όπως ορισμένοι αστεροειδείς."
     }
   },
   "missions": [
@@ -69,14 +69,17 @@
       "text": {
         "en": {
           "explorer": "Deimos is covered by a thick layer of dust and broken rock.",
-          "scientist": "Deimos is covered by a thick regolith, which may be as deep as about 100 m."
+          "scientist": "Deimos is covered by a thick regolith. Estimates of its depth vary, from a few metres to around 100 m or more in places."
         },
         "el": {
           "explorer": "Ο Δείμος καλύπτεται από ένα παχύ στρώμα σκόνης και θρυμματισμένων πετρωμάτων.",
-          "scientist": "Ο Δείμος καλύπτεται από παχύ ρηγόλιθο, που ίσως φτάνει σε βάθος περίπου 100 m."
+          "scientist": "Ο Δείμος καλύπτεται από παχύ ρηγόλιθο. Οι εκτιμήσεις για το βάθος του διαφέρουν, από λίγα μέτρα έως περίπου 100 m ή και περισσότερο σε ορισμένα σημεία."
         }
       },
-      "source": "https://science.nasa.gov/mars/moons/deimos/"
+      "source": "https://science.nasa.gov/mars/moons/deimos/",
+      "extraSources": [
+        "https://stardate.org/astro-guide/topic/mars-moons"
+      ]
     },
     {
       "id": "deimos-origin",
@@ -84,15 +87,18 @@
       "review": "approved",
       "text": {
         "en": {
-          "explorer": "Deimos may be an asteroid that Mars captured long ago.",
-          "scientist": "Deimos's surface appears to be made of C-type material, similar to dark carbon-rich asteroids. Like Phobos, it is thought to be a captured asteroid, but this has not been confirmed."
+          "explorer": "Deimos may be an asteroid that Mars captured long ago, or it may have formed from material thrown off Mars. Scientists don't know yet.",
+          "scientist": "Deimos's surface appears to be made of dark, carbon-rich material, similar to some asteroids. It may be a captured asteroid, or it may have formed from material ejected from Mars; neither idea has been confirmed."
         },
         "el": {
-          "explorer": "Ο Δείμος ίσως είναι ένας αστεροειδής που «αιχμαλώτισε» ο Άρης πριν από πολύ καιρό.",
-          "scientist": "Η επιφάνεια του Δείμου φαίνεται να αποτελείται από υλικό τύπου C, παρόμοιο με τους σκοτεινούς αστεροειδείς που είναι πλούσιοι σε άνθρακα. Όπως και ο Φόβος, θεωρείται αστεροειδής που αιχμαλωτίστηκε, αλλά αυτό δεν έχει επιβεβαιωθεί."
+          "explorer": "Ο Δείμος ίσως είναι ένας αστεροειδής που «αιχμαλώτισε» ο Άρης πριν από πολύ καιρό ή ίσως σχηματίστηκε από υλικό που εκτινάχθηκε από τον Άρη. Οι επιστήμονες δεν το ξέρουν ακόμη.",
+          "scientist": "Η επιφάνεια του Δείμου φαίνεται να αποτελείται από σκοτεινό υλικό πλούσιο σε άνθρακα, παρόμοιο με ορισμένους αστεροειδείς. Ίσως είναι αστεροειδής που αιχμαλωτίστηκε ή ίσως σχηματίστηκε από υλικό που εκτινάχθηκε από τον Άρη· καμία από τις δύο ιδέες δεν έχει επιβεβαιωθεί."
         }
       },
-      "source": "https://science.nasa.gov/mars/moons/deimos/"
+      "source": "https://science.nasa.gov/mars/moons/deimos/",
+      "extraSources": [
+        "https://www.esa.int/Space_Safety/Hera/Hera_s_Mars_flyby_guided_impact_study_of_Deimos_moon"
+      ]
     }
   ],
   "didYouKnow": [

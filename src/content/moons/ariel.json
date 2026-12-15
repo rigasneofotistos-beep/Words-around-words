@@ -27,7 +27,7 @@
     {
       "id": "ariel-bright",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Ariel's surface is the brightest of Uranus's five big moons.",
@@ -38,12 +38,15 @@
           "scientist": "Η Αριήλ έχει την πιο φωτεινή επιφάνεια από τους πέντε μεγαλύτερους δορυφόρους του Ουρανού."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/ariel/"
+      "source": "https://science.nasa.gov/uranus/moons/ariel/",
+      "extraSources": [
+        "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uraniansatfact.html"
+      ]
     },
     {
       "id": "ariel-valleys",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Long valleys, dotted with craters, cross Ariel's surface.",
@@ -54,7 +57,10 @@
           "scientist": "Την Αριήλ διασχίζουν τάφροι, κοιλάδες ανάμεσα σε ρήγματα, με κρατήρες."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/ariel/"
+      "source": "https://science.nasa.gov/uranus/moons/ariel/",
+      "extraSources": [
+        "https://science.nasa.gov/photojournal/ariel-highest-resolution-color-picture/"
+      ]
     },
     {
       "id": "ariel-co2",

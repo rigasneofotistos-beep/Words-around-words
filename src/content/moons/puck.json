@@ -31,7 +31,7 @@
     {
       "id": "puck-orbit",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Puck goes around Uranus in less than one day.",
@@ -42,7 +42,10 @@
           "scientist": "Ο Πακ κάνει μία περιφορά γύρω από τον Ουρανό σε λιγότερο από μία γήινη ημέρα."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/puck/"
+      "source": "https://science.nasa.gov/uranus/moons/puck/",
+      "extraSources": [
+        "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uraniansatfact.html"
+      ]
     },
     {
       "id": "puck-composition",

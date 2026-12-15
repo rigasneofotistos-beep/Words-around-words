@@ -31,7 +31,7 @@
     {
       "id": "sycorax-retrograde",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Sycorax goes around Uranus backwards, very far from the planet.",
@@ -42,7 +42,10 @@
           "scientist": "Η Συκόραξ κινείται αντίθετα από τους κανονικούς δορυφόρους και από την περιστροφή του πλανήτη, πάνω από 20 φορές πιο μακριά από τον Ουρανό σε σχέση με τον Όμπερον."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/sycorax/"
+      "source": "https://science.nasa.gov/uranus/moons/sycorax/",
+      "extraSources": [
+        "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uraniansatfact.html"
+      ]
     },
     {
       "id": "sycorax-colour",

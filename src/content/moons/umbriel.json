@@ -7,11 +7,11 @@
   "summary": {
     "en": {
       "explorer": "Umbriel is the darkest of Uranus's big moons. A mysterious bright ring sits on its dark surface.",
-      "scientist": "Umbriel is the darkest of Uranus's largest moons, reflecting only 16 percent of the light that strikes it. A bright ring about 140 km across, seen by Voyager 2, remains unexplained."
+      "scientist": "Umbriel is the darkest of Uranus's largest moons. A bright ring about 140 km across, seen by Voyager 2, remains unexplained."
     },
     "el": {
       "explorer": "Ο Ουμβριήλ είναι ο πιο σκοτεινός από τους μεγάλους δορυφόρους του Ουρανού. Στη σκοτεινή του επιφάνεια υπάρχει ένας μυστηριώδης φωτεινός δακτύλιος.",
-      "scientist": "Ο Ουμβριήλ είναι ο πιο σκοτεινός από τους μεγαλύτερους δορυφόρους του Ουρανού και ανακλά μόνο το 16% του φωτός που πέφτει πάνω του. Ένας φωτεινός δακτύλιος διαμέτρου περίπου 140 km, που είδε το Voyager 2, παραμένει ανεξήγητος."
+      "scientist": "Ο Ουμβριήλ είναι ο πιο σκοτεινός από τους μεγαλύτερους δορυφόρους του Ουρανού. Ένας φωτεινός δακτύλιος διαμέτρου περίπου 140 km, που είδε το Voyager 2, παραμένει ανεξήγητος."
     }
   },
   "missions": [
@@ -31,18 +31,21 @@
     {
       "id": "umbriel-dark",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Umbriel is the darkest of Uranus's big moons.",
-          "scientist": "Umbriel is the darkest of Uranus's largest moons; it reflects only 16 percent of the light that strikes its surface."
+          "scientist": "Umbriel is the darkest of Uranus's five largest moons (it has the lowest albedo of the five)."
         },
         "el": {
           "explorer": "Ο Ουμβριήλ είναι ο πιο σκοτεινός από τους μεγάλους δορυφόρους του Ουρανού.",
-          "scientist": "Ο Ουμβριήλ είναι ο πιο σκοτεινός από τους μεγαλύτερους δορυφόρους του Ουρανού· ανακλά μόνο το 16% του φωτός που πέφτει στην επιφάνειά του."
+          "scientist": "Ο Ουμβριήλ είναι ο πιο σκοτεινός από τους πέντε μεγαλύτερους δορυφόρους του Ουρανού (έχει τη χαμηλότερη λευκαύγεια από τους πέντε)."
         }
       },
-      "source": "https://science.nasa.gov/uranus/moons/umbriel/"
+      "source": "https://science.nasa.gov/uranus/moons/umbriel/",
+      "extraSources": [
+        "https://nssdc.gsfc.nasa.gov/planetary/factsheet/uraniansatfact.html"
+      ]
     },
     {
       "id": "umbriel-ring",

@@ -7,11 +7,11 @@
   "summary": {
     "en": {
       "explorer": "Proteus is one of the darkest objects in the Solar System. It is not round, but it is almost big enough to have pulled itself into a ball.",
-      "scientist": "Proteus is one of the darkest objects in the Solar System, reflecting only six percent of sunlight. It is irregular and heavily cratered, and thought to be right at the limit of how massive a body can be without becoming spherical."
+      "scientist": "Proteus is one of the darkest objects in the Solar System. It is irregular and heavily cratered, and thought to be right at the limit of how massive a body can be without becoming spherical."
     },
     "el": {
       "explorer": "Ο Πρωτέας είναι ένα από τα πιο σκοτεινά σώματα του Ηλιακού Συστήματος. Δεν είναι στρογγυλός, αλλά είναι σχεδόν αρκετά μεγάλος ώστε να έχει πάρει σχήμα μπάλας.",
-      "scientist": "Ο Πρωτέας είναι ένα από τα πιο σκοτεινά σώματα του Ηλιακού Συστήματος και ανακλά μόνο το 6% του ηλιακού φωτός. Είναι ακανόνιστος και γεμάτος κρατήρες, και θεωρείται ότι βρίσκεται ακριβώς στο όριο της μάζας που μπορεί να έχει ένα σώμα χωρίς να γίνει σφαιρικό."
+      "scientist": "Ο Πρωτέας είναι ένα από τα πιο σκοτεινά σώματα του Ηλιακού Συστήματος. Είναι ακανόνιστος και γεμάτος κρατήρες, και θεωρείται ότι βρίσκεται ακριβώς στο όριο της μάζας που μπορεί να έχει ένα σώμα χωρίς να γίνει σφαιρικό."
     }
   },
   "missions": [
@@ -35,11 +35,11 @@
       "text": {
         "en": {
           "explorer": "Proteus is very dark: it reflects only a little of the sunlight that hits it.",
-          "scientist": "Proteus is one of the darkest objects in the Solar System; it reflects only six percent of the sunlight that hits it."
+          "scientist": "Proteus is one of the darkest objects in the Solar System."
         },
         "el": {
           "explorer": "Ο Πρωτέας είναι πολύ σκοτεινός: ανακλά μόνο λίγο από το ηλιακό φως που πέφτει πάνω του.",
-          "scientist": "Ο Πρωτέας είναι ένα από τα πιο σκοτεινά σώματα του Ηλιακού Συστήματος· ανακλά μόνο το 6% του ηλιακού φωτός που δέχεται."
+          "scientist": "Ο Πρωτέας είναι ένα από τα πιο σκοτεινά σώματα του Ηλιακού Συστήματος."
         }
       },
       "source": "https://science.nasa.gov/neptune/moons/proteus/"
@@ -47,7 +47,7 @@
     {
       "id": "proteus-shape",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Proteus is lumpy and covered in craters.",
@@ -58,7 +58,10 @@
           "scientist": "Ο Πρωτέας έχει ακανόνιστο σχήμα, είναι γεμάτος κρατήρες και δεν δείχνει σημάδια γεωλογικής μεταβολής."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/proteus/"
+      "source": "https://science.nasa.gov/neptune/moons/proteus/",
+      "extraSources": [
+        "https://science.nasa.gov/photojournal/1989n1/"
+      ]
     },
     {
       "id": "proteus-limit",

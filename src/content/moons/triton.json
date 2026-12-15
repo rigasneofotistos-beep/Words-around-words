@@ -48,7 +48,7 @@
     {
       "id": "triton-geysers",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Voyager 2 saw active geysers on Triton, shooting material about 8 km into the sky.",
@@ -59,7 +59,10 @@
           "scientist": "Το Voyager 2 βρήκε ενεργούς θερμοπίδακες στον Τρίτωνα, με έναν πίδακα ύψους περίπου 8 km. Πιθανότατα εκτοξεύουν μείγμα υγρού αζώτου, μεθανίου και σκόνης."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/triton/"
+      "source": "https://science.nasa.gov/neptune/moons/triton/",
+      "extraSources": [
+        "https://science.nasa.gov/photojournal/tritons-dark-plume/"
+      ]
     },
     {
       "id": "triton-atmosphere",

@@ -31,7 +31,7 @@
     {
       "id": "nereid-orbit",
       "kind": "observed",
-      "review": "proposed",
+      "review": "approved",
       "text": {
         "en": {
           "explorer": "Nereid's path around Neptune is very stretched: at one end it is almost seven times farther away than at the other.",
@@ -42,7 +42,10 @@
           "scientist": "Η Νηρηίδα έχει μία από τις πιο έκκεντρες τροχιές: στο ένα άκρο της τροχιάς της απέχει από τον Ποσειδώνα σχεδόν επτά φορές περισσότερο από ό,τι στο άλλο."
         }
       },
-      "source": "https://science.nasa.gov/neptune/moons/facts/"
+      "source": "https://science.nasa.gov/neptune/moons/facts/",
+      "extraSources": [
+        "https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptuniansatfact.html"
+      ]
     },
     {
       "id": "nereid-origin",

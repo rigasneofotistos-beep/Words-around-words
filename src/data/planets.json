@@ -9,7 +9,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " D "
     },
@@ -20,7 +20,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " F "
     },
@@ -31,7 +31,7 @@
       "source": {
         "id": "jpl-sat-phys",
         "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       }
     },
     "rotationPeriod": {
@@ -41,7 +41,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " C "
     },
@@ -52,18 +52,18 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " B "
     },
     "moonCount": {
       "value": 0,
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-17",
       "sourceLastUpdated": null,
       "source": {
         "id": "jpl-sat-discovery",
         "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "note": "No satellites listed for Mercury in the IAU-recognized table."
     }
@@ -78,7 +78,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " D "
     },
@@ -89,7 +89,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " G "
     },
@@ -100,7 +100,7 @@
       "source": {
         "id": "jpl-sat-phys",
         "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       }
     },
     "rotationPeriod": {
@@ -110,7 +110,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " C "
     },
@@ -121,18 +121,18 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " B "
     },
     "moonCount": {
       "value": 0,
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-17",
       "sourceLastUpdated": null,
       "source": {
         "id": "jpl-sat-discovery",
         "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "note": "No satellites listed for Venus in the IAU-recognized table."
     }
@@ -147,7 +147,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " D "
     },
@@ -158,7 +158,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " H "
     },
@@ -169,7 +169,7 @@
       "source": {
         "id": "jpl-sat-phys",
         "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": "DE440"
     },
@@ -180,7 +180,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " B "
     },
@@ -191,18 +191,18 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " B "
     },
     "moonCount": {
       "value": 1,
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-17",
       "sourceLastUpdated": null,
       "source": {
         "id": "jpl-sat-phys",
         "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "note": "The JPL discovery table excludes Earth; the physical-parameters table lists one satellite (the Moon)."
     }
@@ -217,7 +217,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " D "
     },
@@ -228,7 +228,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " I "
     },
@@ -239,7 +239,7 @@
       "source": {
         "id": "jpl-sat-phys",
         "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": "MAR097"
     },
@@ -250,7 +250,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " C "
     },
@@ -261,18 +261,18 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " B "
     },
     "moonCount": {
       "value": 2,
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-17",
       "sourceLastUpdated": "2023-May-23",
       "source": {
         "id": "jpl-sat-discovery",
         "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "note": "IAU-recognized satellites; 2 named, 0 with provisional designation only."
     }
@@ -287,7 +287,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " D "
     },
@@ -298,7 +298,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " J "
     },
@@ -309,7 +309,7 @@
       "source": {
         "id": "jpl-sat-phys",
         "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": "JUP365"
     },
@@ -320,7 +320,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " C "
     },
@@ -331,18 +331,18 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " B "
     },
     "moonCount": {
       "value": 115,
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-17",
       "sourceLastUpdated": "2023-May-23",
       "source": {
         "id": "jpl-sat-discovery",
         "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "note": "IAU-recognized satellites; 57 named, 58 with provisional designation only."
     }
@@ -357,7 +357,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " D "
     },
@@ -368,7 +368,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " K "
     },
@@ -379,7 +379,7 @@
       "source": {
         "id": "jpl-sat-phys",
         "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": "SAT441"
     },
@@ -390,7 +390,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " C "
     },
@@ -401,18 +401,18 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " B "
     },
     "moonCount": {
       "value": 293,
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-17",
       "sourceLastUpdated": "2023-May-23",
       "source": {
         "id": "jpl-sat-discovery",
         "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "note": "IAU-recognized satellites; 63 named, 230 with provisional designation only."
     }
@@ -427,7 +427,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " D "
     },
@@ -438,7 +438,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " L "
     },
@@ -449,7 +449,7 @@
       "source": {
         "id": "jpl-sat-phys",
         "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": "URA111"
     },
@@ -460,7 +460,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " C "
     },
@@ -471,18 +471,18 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " B "
     },
     "moonCount": {
       "value": 29,
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-17",
       "sourceLastUpdated": "2023-May-23",
       "source": {
         "id": "jpl-sat-discovery",
         "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "note": "IAU-recognized satellites; 27 named, 2 with provisional designation only."
     }
@@ -497,7 +497,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " D "
     },
@@ -508,7 +508,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " M "
     },
@@ -519,7 +519,7 @@
       "source": {
         "id": "jpl-sat-phys",
         "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": "NEP097"
     },
@@ -530,7 +530,7 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " C "
     },
@@ -541,18 +541,18 @@
       "source": {
         "id": "jpl-planet-phys",
         "url": "https://ssd.jpl.nasa.gov/planets/phys_par.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "ref": " B "
     },
     "moonCount": {
       "value": 16,
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-17",
       "sourceLastUpdated": "2023-May-23",
       "source": {
         "id": "jpl-sat-discovery",
         "url": "https://ssd.jpl.nasa.gov/sats/discovery.html",
-        "retrieved": "2026-12-14"
+        "retrieved": "2026-12-17"
       },
       "note": "IAU-recognized satellites; 14 named, 2 with provisional designation only."
     }

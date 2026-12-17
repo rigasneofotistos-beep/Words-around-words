@@ -1,0 +1,42 @@
+name: Weekly data check
+# Every Monday: re-download the JPL/NASA source tables, rebuild src/data, and commit.
+# The commit updates the "retrieved"/"as of" dates shown in the app, and any changed value
+# (for example a newly confirmed moon). Pushes made with GITHUB_TOKEN do not trigger other
+# workflows, so this workflow calls the deploy workflow itself.
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run data:fetch
+      - run: npm run data:build
+      - run: npm run data:review
+      - run: npm run build
+      - id: commit
+        run: |
+          if git diff --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data-raw src/data docs/DATA_REVIEW.md
+          git commit -m "Weekly data check $(date -u +%F)"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+  deploy:
+    needs: check
+    if: needs.check.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml

@@ -3,9 +3,11 @@ import { useEffect, useRef } from 'react';
 import { useI18n } from '../../i18n/I18nProvider';
 import { LangToggle, LevelToggle } from './Toggles';
 import { GlobalSearch } from './GlobalSearch';
+import { dataMeta } from '../../data';
+import { formatDate } from '../../lib/format';
 
 export function AppShell() {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   const { pathname } = useLocation();
   const mainRef = useRef<HTMLElement>(null);
 
@@ -57,6 +59,7 @@ export function AppShell() {
         <div className="mx-auto max-w-6xl space-y-1 px-4 py-5">
           <p>{t('footer.independent')}</p>
           <p>{t('footer.privacy')}</p>
+          <p>{t('footer.checked', { date: formatDate(dataMeta.generated, locale) })}</p>
           <p className="flex gap-4 pt-1"><Link to="/about" className="text-accent hover:underline">{t('nav.about')}</Link><Link to="/teachers" className="text-accent hover:underline">{t('nav.teachers')}</Link></p>
         </div>
       </footer>

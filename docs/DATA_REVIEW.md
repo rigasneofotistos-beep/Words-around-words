@@ -1,6 +1,6 @@
 # Final data review (Phase 6)
 
-Generated 2026-12-15 by checking src/data and src/content. Re-run before each release.
+Generated 2026-12-17 by checking src/data and src/content. Re-run before each release.
 
 ## Numbers
 - 288 sourced values in total. 146 of the known values have no 1σ uncertainty because the source gives none.

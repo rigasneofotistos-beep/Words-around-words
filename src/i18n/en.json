@@ -110,7 +110,8 @@
   },
   "footer": {
     "independent": "Independent educational project. Not endorsed by NASA, JPL or ESA.",
-    "privacy": "No accounts, no tracking. Progress is saved only on this device."
+    "privacy": "No accounts, no tracking. Progress is saved only on this device.",
+    "checked": "Data last checked against NASA JPL on {date}. The check runs automatically every week."
   },
   "notFound": {
     "title": "Lost in space",

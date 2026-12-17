@@ -123,6 +123,11 @@ Vite + React + TypeScript + Tailwind v4. Static, no backend, no accounts, **no t
 
 ## Redesign round (owner feedback 2026-12-17) — status tracker
 Owner chose: priorities now, the rest after the weekly reset (22 Dec).
+STATUS 2026-12-17: the whole NOW list is done except the repo rename (owner's step on GitHub).
+Notes: planet images = NASA PIA15163, PIA23791 (left panel, false colour), AS17-148-22727, PIA00407, PIA02873,
+PIA05380, PIA18182, PIA01492 (credits in src/content/planetImages.json). Quiz evidence prompts live in
+src/content/evidenceQuestions.json — every NEW approved claim needs a neutral question there, or it is left out of quizzes.
+Weekly GitHub Action .github/workflows/data-check.yml refreshes JPL/NASA tables (only tables, not claim texts).
 NOW (priority round):
 - Rename GitHub repo to worlds-around-worlds (owner renames on GitHub; then `git remote set-url`).
 - Less "AI-looking", more professional: no emoji in UI (use SVG icons), editorial typography, calm spacing.

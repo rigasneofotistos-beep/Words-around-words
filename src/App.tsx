@@ -13,6 +13,7 @@ const ExplorePage = lazy(() => import('./pages/ExplorePage').then((m) => ({ defa
 const ComparePage = lazy(() => import('./pages/ComparePage').then((m) => ({ default: m.ComparePage })));
 const TeachersPage = lazy(() => import('./pages/TeachersPage').then((m) => ({ default: m.TeachersPage })));
 const WorksheetPage = lazy(() => import('./pages/TeachersPage').then((m) => ({ default: m.WorksheetPage })));
+const GlossaryPage = lazy(() => import('./pages/GlossaryPage').then((m) => ({ default: m.GlossaryPage })));
 const AboutPage = lazy(() => import('./pages/AboutPage').then((m) => ({ default: m.AboutPage })));
 const BuilderPage = lazy(() => import('./pages/BuilderPage').then((m) => ({ default: m.BuilderPage })));
 const QuizHubPage = lazy(() => import('./pages/QuizPages').then((m) => ({ default: m.QuizHubPage })));
@@ -38,6 +39,7 @@ export default function App() {
             <Route path="log" element={<MissionLogPage />} />
             <Route path="teachers" element={<TeachersPage />} />
             <Route path="teachers/worksheet/:n" element={<WorksheetPage />} />
+            <Route path="glossary" element={<GlossaryPage />} />
             <Route path="about" element={<AboutPage />} />
             <Route path="sources" element={<SourcesPage />} />
             <Route path="*" element={<NotFoundPage />} />

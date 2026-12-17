@@ -1,38 +1,45 @@
 import type { PlanetId } from '../../data/types';
+import { PLANET_THEME } from '../../lib/planetTheme';
+import planetImages from '../../content/planetImages.json';
 
-// Purely illustrative colours (NOT data). Real imagery comes in a later phase.
-const STYLE: Record<PlanetId, { a: string; b: string; ring?: boolean }> = {
-  mercury: { a: '#b9b2a8', b: '#6e6862' },
-  venus: { a: '#ecd9a8', b: '#a8885a' },
-  earth: { a: '#7fb8e8', b: '#2f5f8f' },
-  mars: { a: '#e0906a', b: '#8c4428' },
-  jupiter: { a: '#e6caa0', b: '#a0704a' },
-  saturn: { a: '#eedcae', b: '#b0925e', ring: true },
-  uranus: { a: '#b8ecec', b: '#5fa8b4' },
-  neptune: { a: '#7fa4ef', b: '#2f4ea0' },
-};
+type PlanetImage = { planet: PlanetId; file: string; credit: string; pageUrl: string };
+const IMAGES = planetImages as PlanetImage[];
+const planetImage = (id: PlanetId) => IMAGES.find((i) => i.planet === id);
 
+/** A planet icon: the real spacecraft image when we have one, otherwise a drawn disc in the planet's colours. */
 export function PlanetDisc({ id, size = 72 }: { id: PlanetId; size?: number }) {
-  const s = STYLE[id];
+  const img = planetImage(id);
+  if (img) {
+    return (
+      <img
+        src={`${import.meta.env.BASE_URL}${img.file}`}
+        alt=""
+        width={size}
+        height={size}
+        loading="lazy"
+        className="shrink-0 object-contain mix-blend-screen"
+        style={{ width: size, height: size }}
+      />
+    );
+  }
+  const s = PLANET_THEME[id];
   const gid = `g-${id}`;
+  const ring = id === 'saturn';
   return (
-    <svg width={size} height={size} viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+    <svg width={size} height={size} viewBox="0 0 100 100" aria-hidden="true" focusable="false" className="shrink-0">
       <defs>
-        <radialGradient id={gid} cx="35%" cy="35%" r="70%">
-          <stop offset="0%" stopColor={s.a} />
-          <stop offset="100%" stopColor={s.b} />
+        <radialGradient id={gid} cx="35%" cy="32%" r="75%">
+          <stop offset="0%" stopColor={s.text} />
+          <stop offset="55%" stopColor={s.base} />
+          <stop offset="100%" stopColor={s.second} />
         </radialGradient>
+        <clipPath id={`${gid}-front`}><rect x="0" y="50" width="100" height="50" /></clipPath>
       </defs>
-      {s.ring && (
-        <clipPath id={`${gid}-front`}>
-          <rect x="0" y="50" width="100" height="50" />
-        </clipPath>
-      )}
-      {s.ring && <ellipse cx="50" cy="50" rx="48" ry="12" fill="none" stroke={s.a} strokeOpacity="0.45" strokeWidth="5" transform="rotate(-18 50 50)" />}
-      <circle cx="50" cy="50" r="30" fill={`url(#${gid})`} />
-      {s.ring && (
+      {ring && <ellipse cx="50" cy="50" rx="48" ry="12" fill="none" stroke={s.second} strokeOpacity="0.6" strokeWidth="5" transform="rotate(-18 50 50)" />}
+      <circle cx="50" cy="50" r={ring ? 30 : 44} fill={`url(#${gid})`} />
+      {ring && (
         <g transform="rotate(-18 50 50)">
-          <ellipse cx="50" cy="50" rx="48" ry="12" fill="none" stroke={s.a} strokeOpacity="0.9" strokeWidth="5" clipPath={`url(#${gid}-front)`} />
+          <ellipse cx="50" cy="50" rx="48" ry="12" fill="none" stroke={s.text} strokeOpacity="0.85" strokeWidth="5" clipPath={`url(#${gid}-front)`} />
         </g>
       )}
     </svg>

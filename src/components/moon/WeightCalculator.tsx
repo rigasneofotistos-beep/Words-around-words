@@ -23,8 +23,8 @@ export function WeightCalculator({ moon, irregular }: { moon: Moon; irregular: b
   const valid = mass.trim() !== '' && Number.isFinite(m) && m > 0 && m <= 1000;
 
   return (
-    <section aria-labelledby={`${id}-h`} className="mt-10">
-      <h2 id={`${id}-h`} className="text-xl font-semibold">{t('weight.title', { on })}</h2>
+    <section aria-labelledby={`${id}-h`} className="panel mt-8" style={{ '--sec': '#e8a27a' } as React.CSSProperties}>
+      <h2 id={`${id}-h`} className="panel-title">{t('weight.title', { on })}</h2>
       <div className="mt-4 rounded-xl border border-space-700 bg-space-900 p-4">
         <label htmlFor={`${id}-m`} className="block text-sm text-ink-muted">{t('weight.inputLabel')}</label>
         <div className="mt-1 flex items-center gap-2">

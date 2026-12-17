@@ -1,5 +1,5 @@
 // Downloads each image in src/content/images.json from its NASA URL and saves a
-// web-sized copy (max 900 px, JPEG) under public/. Originals are not committed.
+// web-sized copy (max 900 px, JPEG) under public/, plus a zoom copy (max 2400 px, *-hd.jpg). Originals are not committed.
 // Run: npm run images:build   (skips files that already exist; --force to redo)
 
 import fs from 'node:fs';
@@ -13,7 +13,8 @@ const force = process.argv.includes('--force');
 
 for (const img of images) {
   const out = path.join(root, 'public', img.file);
-  if (fs.existsSync(out) && !force) {
+  const hd = out.replace(/\.jpg$/, '-hd.jpg');
+  if (fs.existsSync(out) && fs.existsSync(hd) && !force) {
     console.log(`skip ${img.id} (exists)`);
     continue;
   }
@@ -27,6 +28,10 @@ for (const img of images) {
     .resize({ width: 900, height: 900, fit: 'inside', withoutEnlargement: true })
     .jpeg({ quality: 82, mozjpeg: true })
     .toFile(out);
+  await sharp(buf)
+    .resize({ width: 2400, height: 2400, fit: 'inside', withoutEnlargement: true })
+    .jpeg({ quality: 80, mozjpeg: true })
+    .toFile(hd);
   const kb = (fs.statSync(out).size / 1024).toFixed(0);
   console.log(`${img.id}: original ${meta.width}×${meta.height}, ${(buf.length / 1024).toFixed(0)} KB -> ${img.file} (${kb} KB)`);
 }

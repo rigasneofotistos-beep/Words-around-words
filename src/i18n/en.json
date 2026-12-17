@@ -14,7 +14,8 @@
     "log": "Mission log",
     "build": "Build a moon",
     "about": "About",
-    "teachers": "For teachers"
+    "teachers": "For teachers",
+    "glossary": "Glossary"
   },
   "settings": {
     "language": "Language",
@@ -29,7 +30,9 @@
       "scientist": "Six of the eight planets have natural satellites. Choose a planet to explore its larger moons and a few notable small ones, with values taken from NASA/JPL data tables."
     },
     "notToScale": "Planet sizes and colours on this page are illustrative, not to scale.",
-    "planetList": "The eight planets, in order from the Sun"
+    "planetList": "The eight planets, in order from the Sun",
+    "explorePlanet": "Explore the planet up close",
+    "open": "Open"
   },
   "planets": {
     "mercury": "Mercury",
@@ -87,7 +90,9 @@
     "km": "km",
     "d": "days",
     "g/cm^3": "g/cm³",
-    "m/s^2": "m/s²"
+    "m/s^2": "m/s²",
+    "10^24 kg": "",
+    "yr": "years"
   },
   "sources": {
     "title": "Sources & Credits",
@@ -100,7 +105,8 @@
     "imagesTitle": "Images",
     "imagesIntro": "All moon images are real spacecraft images published by NASA (NASA Photojournal). Each one says whether its colours are natural, enhanced or false. Images are used for education under NASA's media guidelines; their use does not imply endorsement by NASA.",
     "contentTitle": "Sources for the text",
-    "contentIntro": "Every statement in the \"What do we know?\", \"Did you know?\", missions and interior sections links to the page it comes from. Here is the full list."
+    "contentIntro": "Every statement in the \"What do we know?\", \"Did you know?\", missions and interior sections links to the page it comes from. Here is the full list.",
+    "planetImagesTitle": "Planet images"
   },
   "footer": {
     "independent": "Independent educational project. Not endorsed by NASA, JPL or ESA.",
@@ -341,14 +347,18 @@
     "speedOpt_one": "{count} day per second",
     "speedOpt_other": "{count} days per second",
     "scale": "Scale",
-    "scale_log": "Fit all",
-    "scale_true": "True distances",
     "elapsed": "{days} days",
     "alt_one": "Diagram of {count} moon orbiting the planet",
     "alt_other": "Diagram of {count} moons orbiting the planet",
-    "captionLog": "\"Fit all\": distances are squeezed (logarithmic scale) so near and far moons fit together. The planet is not to scale.",
-    "captionTrue": "True distances: orbits and the planet are drawn to the same scale. Moons very close to the planet crowd together, so their names are hidden; switch to \"Fit all\" to see them.",
-    "captionCommon": "Orbit shapes and periods come from JPL. Starting positions are illustrative, not where the moons are today. ↻ = moves backwards (retrograde)."
+    "captionCommon": "Orbit shapes and periods come from JPL. Starting positions are illustrative, not where the moons are today. ↻ = moves backwards (retrograde).",
+    "scale_fit": "Fit all",
+    "scale_dist": "True distances",
+    "scale_size": "True sizes",
+    "scale_both": "True distances and sizes",
+    "caption_fit": "\"Fit all\": distances are squeezed (logarithmic scale) so near and far moons fit together. The planet and the moons are not to scale.",
+    "caption_dist": "True distances: orbits and the planet are drawn to the same scale. Moons very close to the planet crowd together, so their names are hidden.",
+    "caption_size": "True sizes: the planet and the moons are drawn to the same size scale, but distances are squeezed so everything fits. Moons smaller than a dot are marked with a ring.",
+    "caption_both": "True distances and sizes: everything is drawn to one scale, as it really is. The moons are far smaller than a pixel, so each is marked with a ring. This is how empty a moon system really is."
   },
   "compare": {
     "title": "Compare moons",
@@ -702,5 +712,214 @@
         "locked": "Same side always facing the planet?"
       }
     }
+  },
+  "glossary": {
+    "eyebrow": "Words to know",
+    "title": "Glossary",
+    "intro": "Short explanations of the words and numbers used in this app. Underlined labels on the moon and planet pages lead here.",
+    "sections": "Glossary sections",
+    "linkTitle": "What does this mean? Open the glossary",
+    "group": {
+      "measure": "Measuring a world",
+      "orbit": "Orbits and motion",
+      "inside": "Surfaces and insides",
+      "know": "How we know"
+    },
+    "t": {
+      "diameter": {
+        "name": "Diameter",
+        "def": "The distance straight across a round body, through its centre. It is twice the radius."
+      },
+      "radius": {
+        "name": "Mean radius",
+        "def": "The distance from the centre of a body to its surface. Most moons are not perfect balls, so scientists give an average (mean) value."
+      },
+      "mass": {
+        "name": "Mass",
+        "def": "How much matter a body contains. Mass does not change from place to place; weight does."
+      },
+      "gm": {
+        "name": "GM (gravitational parameter)",
+        "def": "Mass multiplied by the gravitational constant G. Spacecraft measure GM very precisely from how a moon bends their path, so it is how scientists \"weigh\" a moon."
+      },
+      "density": {
+        "name": "Density",
+        "def": "How much mass is packed into each piece of volume (here in grams per cubic centimetre). Water is 1 g/cm³ and rock about 3 g/cm³, so density tells us roughly what a moon is made of."
+      },
+      "gravity": {
+        "name": "Surface gravity",
+        "def": "How strongly a body pulls things at its surface, in metres per second squared. On Earth it is about 9.8 m/s². Lower gravity means you would weigh less there, but your mass stays the same."
+      },
+      "uncertainty": {
+        "name": "Uncertainty (±)",
+        "def": "Every measurement has a margin of error. \"1,737.4 ± 0.1 km\" means the true value is very probably between 1,737.3 and 1,737.5 km."
+      },
+      "period": {
+        "name": "Orbital period",
+        "def": "The time a moon takes to go once all the way around its planet."
+      },
+      "distance": {
+        "name": "Distance from the planet",
+        "def": "The average distance between the centre of the planet and the moon, measured along its orbit (scientists call it the semi-major axis)."
+      },
+      "eccentricity": {
+        "name": "Eccentricity",
+        "def": "How stretched an orbit is. 0 is a perfect circle; numbers closer to 1 mean a long, thin ellipse."
+      },
+      "inclination": {
+        "name": "Inclination",
+        "def": "How tilted an orbit is compared with a reference plane, such as the planet's equator. More than 90° means the moon travels backwards."
+      },
+      "retrograde": {
+        "name": "Retrograde orbit",
+        "def": "An orbit that goes the opposite way to the planet's spin. Many retrograde moons were probably captured."
+      },
+      "rotation": {
+        "name": "Rotation period",
+        "def": "The time a body takes to spin once around its own axis. A negative value means it spins backwards (Venus and Uranus)."
+      },
+      "year": {
+        "name": "Orbital period around the Sun (year)",
+        "def": "The time a planet takes to go once around the Sun, measured in Earth years."
+      },
+      "tidalLocking": {
+        "name": "Tidal locking",
+        "def": "When a moon spins exactly once for every orbit, so the same side always faces the planet. The planet's tides slowed its spin until this happened. Our Moon is tidally locked."
+      },
+      "resonance": {
+        "name": "Orbital resonance",
+        "def": "When moons' orbital periods fit simple ratios and they regularly pull on each other. Io, Europa and Ganymede are in a 1:2:4 resonance."
+      },
+      "coOrbital": {
+        "name": "Co-orbital moons",
+        "def": "Moons that share almost the same orbit, like Janus and Epimetheus, which swap places about every four years."
+      },
+      "irregular": {
+        "name": "Irregular moon",
+        "def": "A usually small moon on a distant, tilted or stretched orbit, often retrograde. Most are thought to be captured objects."
+      },
+      "roche": {
+        "name": "Roche limit",
+        "def": "The distance inside which a planet's tides would pull a moon held together only by its own gravity apart. Saturn's main rings lie inside it."
+      },
+      "hill": {
+        "name": "Hill sphere",
+        "def": "The region around a planet where its gravity is stronger than the Sun's pull on its moons. Moons are usually stable only within about half of it."
+      },
+      "differentiation": {
+        "name": "Differentiated",
+        "def": "A body whose heavy materials (like iron) sank to the centre and lighter ones rose, forming layers."
+      },
+      "core": {
+        "name": "Core",
+        "def": "The innermost layer of a differentiated body, usually made of metal (iron) or rock."
+      },
+      "mantle": {
+        "name": "Mantle",
+        "def": "The thick layer between the core and the crust, made of rock or of rock and ice."
+      },
+      "crust": {
+        "name": "Crust / ice shell",
+        "def": "The outermost solid layer. On icy moons it is a shell of ice."
+      },
+      "ocean": {
+        "name": "Subsurface ocean",
+        "def": "A layer of liquid water hidden under a moon's icy shell. It can stay liquid because of heat from inside or from tides."
+      },
+      "tidalHeating": {
+        "name": "Tidal heating",
+        "def": "Heat made inside a moon as its planet's gravity squeezes and stretches it over and over along a stretched orbit. It powers Io's volcanoes."
+      },
+      "magneticField": {
+        "name": "Magnetic field (induced)",
+        "def": "Ganymede makes its own magnetic field. Europa and Callisto show an \"induced\" field: Jupiter's changing field creates electric currents in a salty, conducting layer inside them, a sign of an ocean."
+      },
+      "aurora": {
+        "name": "Aurora",
+        "def": "Glowing light in a thin atmosphere, made when charged particles guided by a magnetic field hit gas."
+      },
+      "atmosphere": {
+        "name": "Atmosphere",
+        "def": "A layer of gas held around a body by its gravity. Titan is the only moon with a thick one."
+      },
+      "exosphere": {
+        "name": "Exosphere",
+        "def": "An extremely thin atmosphere whose gas particles rarely collide with each other."
+      },
+      "plume": {
+        "name": "Plume",
+        "def": "A jet of gas and ice grains shooting from a moon's surface into space, like those at Enceladus's south pole."
+      },
+      "cryovolcanism": {
+        "name": "Cryovolcanism (ice volcanoes)",
+        "def": "Volcanic activity where water, ammonia or other icy materials erupt instead of molten rock."
+      },
+      "regolith": {
+        "name": "Regolith",
+        "def": "The loose layer of dust and broken rock that covers the solid surface of many moons."
+      },
+      "rubblePile": {
+        "name": "Rubble pile",
+        "def": "A body made of many pieces loosely held together by gravity, with empty space between them, rather than one solid rock."
+      },
+      "albedo": {
+        "name": "Albedo",
+        "def": "How much of the sunlight hitting a surface is reflected. 0 means perfectly black, 1 means a perfect mirror."
+      },
+      "crater": {
+        "name": "Impact crater",
+        "def": "A bowl-shaped hole made when an asteroid or comet hits a surface. Many craters mean an old surface; few craters mean a young one."
+      },
+      "kuiperBelt": {
+        "name": "Kuiper Belt",
+        "def": "A region of icy bodies beyond Neptune. Triton may have come from there before Neptune captured it."
+      },
+      "observed": {
+        "name": "Observed",
+        "def": "Measured or seen directly, for example in spacecraft images or instrument data."
+      },
+      "inferred": {
+        "name": "Inferred",
+        "def": "Supported by strong evidence, but not seen directly, like an ocean under the ice detected through a magnetic field."
+      },
+      "hypothesis": {
+        "name": "Hypothesis",
+        "def": "An idea that explains some of the evidence but has not been confirmed yet."
+      },
+      "colour": {
+        "name": "True and false colour",
+        "def": "True (natural) colour shows roughly what our eyes would see. Enhanced or false colour changes or exaggerates colours to show differences the eye would miss."
+      },
+      "flyby": {
+        "name": "Flyby",
+        "def": "A spacecraft passes a moon or planet once, taking measurements as it goes by."
+      },
+      "orbiter": {
+        "name": "Orbiter",
+        "def": "A spacecraft that goes into orbit around a planet or moon and studies it for a long time."
+      },
+      "lander": {
+        "name": "Lander",
+        "def": "A spacecraft that touches down on the surface."
+      }
+    }
+  },
+  "planetFacts": {
+    "eyebrow": "Planet",
+    "title": "The planet in numbers",
+    "mass": "Mass",
+    "massUnit": "× 10²⁴ kg (Earth = 5.97)",
+    "rotation": "Rotation period",
+    "year": "Year (one orbit of the Sun)",
+    "source": "Source: NASA JPL planetary physical parameters.",
+    "noMoonsTitle": "Why no moons?"
+  },
+  "zoom": {
+    "label": "Zoom",
+    "open": "Open a larger, zoomable image of {name}",
+    "in": "Zoom in",
+    "out": "Zoom out",
+    "close": "Close",
+    "hint": "Scroll, pinch or use the buttons. Drag to move."
   }
 }

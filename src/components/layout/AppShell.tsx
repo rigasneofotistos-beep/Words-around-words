@@ -16,23 +16,24 @@ export function AppShell() {
   }, [pathname]);
 
   const navClass = ({ isActive }: { isActive: boolean }) =>
-    `whitespace-nowrap rounded-md px-2 py-1.5 text-sm ${isActive ? 'text-ink bg-space-700' : 'text-ink-muted hover:text-ink'}`;
+    `whitespace-nowrap rounded-md px-2 py-1.5 text-sm ${isActive ? 'text-ink underline decoration-starlight decoration-2 underline-offset-8' : 'text-ink-muted hover:text-ink'}`;
 
   return (
-    <div className="flex min-h-dvh flex-col">
+    <div className={`flex min-h-dvh flex-col ${pathname === '/' ? 'space-bg' : ''}`}>
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-amber focus:px-3 focus:py-2 focus:text-space-950">
         {t('nav.skip')}
       </a>
-      <header className="print:hidden border-b border-space-700 bg-space-950/90 backdrop-blur sm:sticky sm:top-0 sm:z-40">
-        <div className="mx-auto flex max-w-5xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3">
+      <header className="print:hidden border-b border-space-700 bg-night/85 backdrop-blur sm:sticky sm:top-0 sm:z-40">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3">
           <Link to="/" className="mr-auto flex items-center gap-2 font-semibold tracking-tight">
             <img src="./favicon.svg" alt="" width={28} height={28} />
-            <span>{t('app.name')}</span>
+            <span className="font-serif text-lg font-semibold tracking-tight">{t('app.name')}</span>
           </Link>
           <nav aria-label={t('nav.menu')} className="flex w-full flex-wrap gap-1 lg:w-auto">
             <NavLink to="/" end className={navClass}>{t('nav.home')}</NavLink>
             <NavLink to="/moons" className={navClass}>{t('nav.moons')}</NavLink>
             <NavLink to="/compare" className={navClass}>{t('nav.compare')}</NavLink>
+            <NavLink to="/glossary" className={navClass}>{t('nav.glossary')}</NavLink>
             <NavLink to="/quiz" className={navClass}>{t('nav.quiz')}</NavLink>
             <NavLink to="/build" className={navClass}>{t('nav.build')}</NavLink>
             <NavLink to="/log" className={navClass}>{t('nav.log')}</NavLink>
@@ -48,12 +49,12 @@ export function AppShell() {
         </div>
       </header>
 
-      <main id="main" ref={mainRef} tabIndex={-1} className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 outline-none sm:py-10">
+      <main id="main" ref={mainRef} tabIndex={-1} className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 outline-none sm:py-10">
         <Outlet />
       </main>
 
       <footer className="print:hidden border-t border-space-700 text-xs text-ink-muted">
-        <div className="mx-auto max-w-5xl space-y-1 px-4 py-5">
+        <div className="mx-auto max-w-6xl space-y-1 px-4 py-5">
           <p>{t('footer.independent')}</p>
           <p>{t('footer.privacy')}</p>
           <p className="flex gap-4 pt-1"><Link to="/about" className="text-accent hover:underline">{t('nav.about')}</Link><Link to="/teachers" className="text-accent hover:underline">{t('nav.teachers')}</Link></p>

@@ -159,8 +159,8 @@ export function SizeCompare({ moon }: { moon: Moon }) {
   const { t } = useI18n();
   if (moon.physical.meanRadius.value == null) return null;
   return (
-    <section aria-labelledby="size-h" className="mt-10">
-      <h2 id="size-h" className="text-xl font-semibold">{t('size.title')}</h2>
+    <section aria-labelledby="size-h" className="panel mt-8" style={{ '--sec': '#8fd3d6' } as React.CSSProperties}>
+      <h2 id="size-h" className="panel-title">{t('size.title')}</h2>
       {moon.physical.meanRadius.approximate && <p className="mt-1 text-xs text-ink-muted">{t('size.approxNote')}</p>}
       <div className="mt-4 grid gap-8 lg:grid-cols-2">
         <MoonVsReference moon={moon} />

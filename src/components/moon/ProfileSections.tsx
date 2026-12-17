@@ -1,3 +1,6 @@
+import { useState } from 'react';
+import { ImageZoom } from '../ui/ImageZoom';
+import { Icon } from '../ui/Icon';
 import type { ClaimKind } from '../../data/types';
 import type { ImageRecord, Interior, MoonContent } from '../../content/types';
 import { useI18n } from '../../i18n/I18nProvider';
@@ -29,9 +32,12 @@ function DraftBadge({ review }: { review: string }) {
 
 export function Hero({ image, name }: { image: ImageRecord | undefined; name: string }) {
   const { t, lang } = useI18n();
+  const [zoomed, setZoomed] = useState(false);
   if (!image) return null;
+  const hd = `${import.meta.env.BASE_URL}${image.file.replace(/\.jpg$/, '-hd.jpg')}`;
   return (
-    <figure className="overflow-hidden rounded-xl border border-space-700 bg-black">
+    <figure className="overflow-hidden rounded-xl border border-white/10 bg-black">
+      <button type="button" onClick={() => setZoomed(true)} className="group relative block w-full cursor-zoom-in" aria-label={t('zoom.open', { name })}>
       <img
         src={`${import.meta.env.BASE_URL}${image.file}`}
         alt={image.alt[lang]}
@@ -39,6 +45,11 @@ export function Hero({ image, name }: { image: ImageRecord | undefined; name: st
         loading="eager"
         decoding="async"
       />
+        <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-black/70 px-3 py-1.5 text-xs text-white opacity-80 group-hover:opacity-100">
+          <Icon name="zoomIn" size={14} /> {t('zoom.label')}
+        </span>
+      </button>
+      <ImageZoom src={hd} alt={image.alt[lang]} open={zoomed} onClose={() => setZoomed(false)} />
       <figcaption className="space-y-1 border-t border-space-700 bg-space-900 p-3 text-xs text-ink-muted">
         <p>
           <span className={`mr-2 inline-block rounded px-1.5 py-px font-semibold ${image.colour === 'true' || image.colour === 'approxTrue' ? 'bg-observed/15 text-observed' : 'bg-hypothesis/15 text-hypothesis'}`}>
@@ -60,8 +71,8 @@ export function ClaimsPanel({ content }: { content: MoonContent }) {
   const { t, lang, level } = useI18n();
   if (content.claims.length === 0) return null;
   return (
-    <section aria-labelledby="claims-h" className="mt-10">
-      <h2 id="claims-h" className="text-xl font-semibold">{t('claims.panelTitle')}</h2>
+    <section aria-labelledby="claims-h" className="panel mt-8" style={{ '--sec': '#7fd3a0' } as React.CSSProperties}>
+      <h2 id="claims-h" className="panel-title">{t('claims.panelTitle')}</h2>
       <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-ink-muted" aria-label={t('claims.legendLabel')}>
         {KINDS.map((k) => (
           <li key={k}><ClaimTag kind={k} /> {t(`claims.legend.${k}`)}</li>
@@ -114,8 +125,8 @@ export function InteriorSchematic({ interior, of }: { interior: Interior; of: st
   // Labels on the right, one per layer, connected by leader lines.
   const labelY = (i: number) => 30 + i * (200 / Math.max(interior.layers.length, 1));
   return (
-    <section aria-labelledby="interior-h" className="mt-10">
-      <h2 id="interior-h" className="text-xl font-semibold">
+    <section aria-labelledby="interior-h" className="panel mt-8" style={{ '--sec': '#b39ddb' } as React.CSSProperties}>
+      <h2 id="interior-h" className="panel-title">
         {t('interior.title')}
         <DraftBadge review={interior.review} />
       </h2>
@@ -165,8 +176,8 @@ export function DidYouKnow({ content }: { content: MoonContent }) {
   const { t, lang } = useI18n();
   if (content.didYouKnow.length === 0) return null;
   return (
-    <section aria-labelledby="dyk-h" className="mt-10">
-      <h2 id="dyk-h" className="text-xl font-semibold">{t('dyk.title')}</h2>
+    <section aria-labelledby="dyk-h" className="panel mt-8" style={{ '--sec': '#e6c46a' } as React.CSSProperties}>
+      <h2 id="dyk-h" className="panel-title">{t('dyk.title')}</h2>
       <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {content.didYouKnow.map((d, i) => (
           <li key={i} className="flex flex-col justify-between gap-2 rounded-xl border border-space-700 bg-gradient-to-br from-space-800 to-space-900 p-4">
@@ -183,8 +194,8 @@ export function Missions({ content }: { content: MoonContent }) {
   const { t, lang } = useI18n();
   if (content.missions.length === 0) return null;
   return (
-    <section aria-labelledby="missions-h" className="mt-10">
-      <h2 id="missions-h" className="text-xl font-semibold">{t('missions.title')}</h2>
+    <section aria-labelledby="missions-h" className="panel mt-8" style={{ '--sec': '#7fb8d9' } as React.CSSProperties}>
+      <h2 id="missions-h" className="panel-title">{t('missions.title')}</h2>
       <ol className="mt-4 space-y-2 border-l border-space-600 pl-4">
         {content.missions.map((m) => (
           <li key={m.name} className="relative">

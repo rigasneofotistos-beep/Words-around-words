@@ -120,3 +120,27 @@ Vite + React + TypeScript + Tailwind v4. Static, no backend, no accounts, **no t
 - Hill radius uses r_H = (GM_p T_p^2 / 12 pi^2)^(1/3) so no Sun mass is needed. Roche: rigid 2^(1/3) and fluid 2.44 coefficients.
 - Tidal locking is qualitative: compared with the farthest known locked regular moon of that planet (list in the file).
 - Created moons are saved in localStorage under `created` (max 20); "Clear my progress" removes them.
+
+## Redesign round (owner feedback 2026-12-17) — status tracker
+Owner chose: priorities now, the rest after the weekly reset (22 Dec).
+NOW (priority round):
+- Rename GitHub repo to worlds-around-worlds (owner renames on GitHub; then `git remote set-url`).
+- Less "AI-looking", more professional: no emoji in UI (use SVG icons), editorial typography, calm spacing.
+- Colour palette: one for home, one per planet (Mercury slate grey, Venus cream/gold, Earth blue/green, Mars rust red,
+  Jupiter cream/beige/rust bands, Saturn pale gold, Uranus pale cyan, Neptune deep blue; source: Sky at Night Magazine page
+  the owner gave: https://www.skyatnightmagazine.com/space-science/colours-solar-system-planets).
+- Home: subtle space background (stars, faint galaxy/nebula texture); real NASA planet images as icons; remove the
+  "hypothesis" tag from Mercury/Venus cards, give them a slightly different card colour, and make them open a planet page.
+- Dates: "data checked on" must reflect a real check — weekly GitHub Action runs data:fetch/build, commits if JPL changed.
+- Planet page: centred, full width, each category visually distinct (not cluttered); show each moon's orbital period.
+- Orbit view: planet drawn in its colour with its name; scale buttons: fit all / true distances / true sizes / true distances and sizes.
+- Moon page: keep the flow, but separate sections visually (cards/colour), centred; image zoom (lightbox).
+- New Glossary page (diameter, mean radius, density, surface gravity, orbital period, distance from planet, plus every
+  concept used in moon texts: tidal locking, retrograde, albedo, regolith, exosphere, cryovolcanism, tidal heating, …),
+  linked from fact labels.
+- Quiz: at least 10 questions per quiz; evidence questions must not give the answer away (no "hypothesis/may/probably"
+  in the stem) — use neutral, hand-written stems.
+LATER (after 22 Dec):
+- Accurate orbits from JPL elements (a, e, i, node, peri, M at epoch) with today's real positions, date readout,
+  "Today" button, time steps 1 h / 1 day / 1 week per second chosen per planet.
+- Mission pages: simple version (years, agency, type, moons studied, official link) first; sourced text + images later.

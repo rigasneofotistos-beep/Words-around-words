@@ -149,3 +149,6 @@ LATER (after 22 Dec):
 - Accurate orbits from JPL elements (a, e, i, node, peri, M at epoch) with today's real positions, date readout,
   "Today" button, time steps 1 h / 1 day / 1 week per second chosen per planet.
 - Mission pages: simple version (years, agency, type, moons studied, official link) first; sourced text + images later.
+- PENDING CHECK (owner said "later", 2026-12-17): moon builder "round above ~200 km (icy) / ~300 km (rocky) radius"
+  rule (src/lib/moonPreview.ts, ROUND_RADIUS_KM) cites Lineweaver & Norman 2010 from memory. Verify with two
+  independent sources before release; adjust thresholds or wording if they disagree.

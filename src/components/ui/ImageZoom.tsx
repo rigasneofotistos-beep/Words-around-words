@@ -82,7 +82,7 @@ export function ImageZoom({ src, alt, open, onClose }: { src: string; alt: strin
           alt={alt}
           draggable={false}
           className="absolute inset-0 m-auto max-h-full max-w-full object-contain"
-          style={{ transform: `scale(${zoom}) translate(${pan.x}px, ${pan.y}px)`, transition: pinch.current ? 'none' : 'transform 80ms' }}
+          style={{ transform: `scale(${zoom}) translate(${pan.x}px, ${pan.y}px)`, transition: 'transform 80ms' }}
         />
       </div>
       <div className="absolute right-4 top-4 flex gap-2">

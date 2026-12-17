@@ -454,7 +454,11 @@
       "order": "Put these moons in order of size, largest first.",
       "image": "Which moon is in this picture?",
       "fit": "About how many {moon}s would fit side by side across {planet}?",
-      "evidence": "\"{claim}\" Is this observed, inferred or a hypothesis?"
+      "evidence": "{moon}: {question} What do scientists know about the answer today?",
+      "period": "How long does {moon} take to go once around {planet}?",
+      "closer": "True or false: {a} is closer to {planet} than {b}.",
+      "gravity": "True or false: you would weigh less on {a} than on {b}.",
+      "discovery": "In which year was {moon} discovered?"
     },
     "e": {
       "planet": "{moon} orbits {planet}.",
@@ -462,9 +466,23 @@
       "order": "From largest to smallest: {list}.",
       "image": "This is {moon}, photographed by {mission}.",
       "fit": "{planet} is about {dp} km across and {moon} about {dm} km, so about {n} would fit.",
-      "evidence_observed": "Observed: scientists measured or saw this directly, for example in spacecraft images or data.",
-      "evidence_inferred": "Inferred: there is strong evidence, but nobody has seen it directly.",
-      "evidence_hypothesis": "Hypothesis: an idea that fits some evidence but is not yet confirmed."
+      "evidence_observed": "Observed: scientists have seen or measured this directly. What we know: \"{claim}\"",
+      "evidence_inferred": "Inferred: there is strong evidence, but nobody has seen it directly. What we know: \"{claim}\"",
+      "evidence_hypothesis": "Hypothesis: it is an idea that fits some evidence but has not been confirmed. What we know: \"{claim}\"",
+      "period": "{moon} takes about {d} days to go once around its planet.",
+      "closer": "{a} is about {da} km from the planet's centre and {b} about {db} km.",
+      "gravity": "Surface gravity: {a} about {ga} m/s², {b} about {gb} m/s². Weaker gravity means you weigh less (your mass stays the same).",
+      "discovery": "{moon} was discovered in {year} ({who})."
+    },
+    "c": {
+      "days": "{n} days",
+      "hours": "{n} hours",
+      "year": "{n}"
+    },
+    "know": {
+      "observed": "Scientists have seen or measured it directly.",
+      "inferred": "There is strong evidence, but it has not been seen directly.",
+      "hypothesis": "It is an idea that has not been confirmed yet."
     }
   },
   "log": {

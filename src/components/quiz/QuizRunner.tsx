@@ -2,6 +2,9 @@ import { useState } from 'react';
 import { claimRef, isCorrect, type Label, type Question } from '../../lib/quiz';
 import { imageById } from '../../content';
 import { useI18n } from '../../i18n/I18nProvider';
+import evidenceQuestions from '../../content/evidenceQuestions.json';
+
+const EVQ = evidenceQuestions as unknown as Record<string, { en: string; el: string }>;
 
 /** Resolve a Label: params starting with "@" are i18n keys, "#moon#claim" is a claim text,
  *  "a|b;c|d" lists become "A (b km), C (d km)". */
@@ -13,6 +16,7 @@ function useLabel() {
     if (v.includes(';') || v.includes('|')) return v.split(';').map((p) => { const [n, d] = p.split('|'); return `${val(n)} (${nf.format(Number(d))} km)`; }).join(' > ');
     if (v.startsWith('@')) return t(v.slice(1));
     if (v.startsWith('#')) return claimRef(v)?.text[lang][level] ?? '';
+    if (v.startsWith('?')) return EVQ[v.slice(1)]?.[lang] ?? '';
     return v;
   };
   return (l: Label) => t(l.key, l.params ? Object.fromEntries(Object.entries(l.params).map(([k, v]) => [k, val(v)])) : undefined);

@@ -3,13 +3,18 @@ import { useEffect, useRef } from 'react';
 import { useI18n } from '../../i18n/I18nProvider';
 import { LangToggle, LevelToggle } from './Toggles';
 import { GlobalSearch } from './GlobalSearch';
-import { dataMeta } from '../../data';
+import { dataMeta, moonById, planetById } from '../../data';
+import { Backdrop, type BackdropKind } from './Backdrop';
 import { formatDate } from '../../lib/format';
 
 export function AppShell() {
   const { t, locale } = useI18n();
   const { pathname } = useLocation();
   const mainRef = useRef<HTMLElement>(null);
+  // Background: deep space on the home page; the planet's own texture on planet and moon pages.
+  const [, section, id] = pathname.split('/');
+  const backdrop: BackdropKind | null =
+    pathname === '/' ? 'space' : section === 'planet' ? planetById(id ?? '')?.id ?? null : section === 'moon' ? moonById(id ?? '')?.planet ?? null : null;
 
   // On route change: scroll to top and move focus to <main> for screen readers.
   useEffect(() => {
@@ -21,11 +26,12 @@ export function AppShell() {
     `whitespace-nowrap rounded-md px-2 py-1.5 text-sm ${isActive ? 'text-ink underline decoration-starlight decoration-2 underline-offset-8' : 'text-ink-muted hover:text-ink'}`;
 
   return (
-    <div className={`flex min-h-dvh flex-col ${pathname === '/' ? 'space-bg' : ''}`}>
+    <div className="relative isolate flex min-h-dvh flex-col">
+      {backdrop && <Backdrop kind={backdrop} />}
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-amber focus:px-3 focus:py-2 focus:text-space-950">
         {t('nav.skip')}
       </a>
-      <header className="print:hidden border-b border-space-700 bg-night/85 backdrop-blur sm:sticky sm:top-0 sm:z-40">
+      <header className="print:hidden border-b border-space-700 bg-night/70 backdrop-blur-md sm:sticky sm:top-0 sm:z-40">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3">
           <Link to="/" className="mr-auto flex items-center gap-2 font-semibold tracking-tight">
             <img src="./favicon.svg" alt="" width={28} height={28} />

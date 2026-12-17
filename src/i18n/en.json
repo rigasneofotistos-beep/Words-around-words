@@ -605,7 +605,16 @@
     "cardHillIn": "Held by the planet",
     "cardLockedLikely": "Likely tidally locked",
     "cardLockedUnsure": "Hard to say",
-    "cardFooter": "Simplified model · Worlds Around Worlds · planet data: NASA/JPL"
+    "cardFooter": "Simplified model · Worlds Around Worlds · planet data: NASA/JPL",
+    "preview": {
+      "alt": "Artist's impression of {name}",
+      "round": "Round: it is big enough for its own gravity to pull it into a ball (above roughly {km} radius for this material).",
+      "lumpy": "Lumpy: it is too small for its own gravity to pull it round (below roughly {km} radius for this material), like Phobos or Proteus.",
+      "stretched": "Stretched: it is close to the Roche limit, so the planet's tides pull it longer.",
+      "broken": "Broken apart: it is inside the Roche limit, so {planet}'s tides tear it into pieces that spread into a ring.",
+      "sky": "{planet} in your moon's sky: about {n} times as wide as the full Moon looks from Earth.",
+      "note": "Artist's impression. Shape, break-up and the planet's size in the sky follow the numbers; colours, craters and cracks are only illustrations of the material you chose."
+    }
   },
   "about": {
     "title": "About this app",

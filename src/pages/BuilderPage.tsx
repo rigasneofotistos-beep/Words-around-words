@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nProvider';
 import { constants } from '../data';
 import type { PlanetId } from '../data/types';
+import { MoonPreview } from '../components/builder/MoonPreview';
+import { ROUND_RADIUS_KM, previewInfo } from '../lib/moonPreview';
 import {
   BUILDER_PLANETS, COMPOSITION_MOON, buildMoon, compositionDensity, deleteMoon, planetLimits, saveMoon, savedMoons,
   type BuildResult, type Composition, type SavedMoon,
@@ -109,7 +111,30 @@ export function BuilderPage() {
             <ZoneBar range={range} res={res} dist={dist} t={t} />
           </section>
 
-          {res && <Results res={res} pName={pName} km={km} n3={n3} />}
+          {res && (
+            <div className="space-y-5">
+              {!res.insidePlanet && (
+                <figure className="rounded-xl border border-space-700 bg-space-900 p-4">
+                  <div className="flex justify-center">
+                    <MoonPreview radiusKm={radius} comp={comp} res={res} planet={planet} planetRadiusKm={range.Rp} distanceKm={dist} label={t('builder.preview.alt', { name: displayName })} />
+                  </div>
+                  <figcaption className="mt-3 space-y-1.5 text-sm">
+                    {(() => {
+                      const info = previewInfo(radius, comp, range.Rp, dist);
+                      return (
+                        <>
+                          <p>{res.roche === 'inside' ? t('builder.preview.broken', { planet: pName }) : res.roche === 'maybe' ? t('builder.preview.stretched') : info.round ? t('builder.preview.round', { km: km(ROUND_RADIUS_KM[comp]) }) : t('builder.preview.lumpy', { km: km(ROUND_RADIUS_KM[comp]) })}</p>
+                          <p>{t('builder.preview.sky', { planet: pName, n: n3(info.skyRatio) })}</p>
+                          <p className="text-xs text-ink-muted">{t('builder.preview.note')}</p>
+                        </>
+                      );
+                    })()}
+                  </figcaption>
+                </figure>
+              )}
+              <Results res={res} pName={pName} km={km} n3={n3} />
+            </div>
+          )}
         </div>
 
         <div className="mt-6 flex flex-wrap gap-2">

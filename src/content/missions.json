@@ -1,0 +1,329 @@
+[
+  {
+    "slug": "voyager-1",
+    "names": ["Voyager 1"],
+    "title": "Voyager 1",
+    "agency": { "en": "NASA", "el": "NASA" },
+    "status": {
+      "value": "active",
+      "note": { "en": "Still sending data from interstellar space with a few instruments still working.", "el": "Στέλνει ακόμη δεδομένα από τον διαστρικό χώρο, με λίγα όργανα που λειτουργούν." },
+      "src": ["n", "now"], "review": "approved"
+    },
+    "aims": {
+      "text": { "en": "Fly past Jupiter and Saturn and their moons, then travel on to the outer edge of the Sun's influence and beyond.", "el": "Να περάσει κοντά από τον Δία, τον Κρόνο και τους δορυφόρους τους και μετά να ταξιδέψει ως το άκρο της επίδρασης του Ήλιου και πέρα από αυτό." },
+      "src": ["n", "j"], "review": "approved"
+    },
+    "events": [
+      { "id": "launch", "date": "1977-09-05", "kind": "launch", "body": "earth", "label": { "en": "Launch from Earth", "el": "Εκτόξευση από τη Γη" }, "src": ["n", "d", "j"], "review": "approved" },
+      { "id": "jupiter", "date": "1979-03-05", "kind": "flyby", "body": "jupiter", "label": { "en": "Closest approach to Jupiter", "el": "Πλησιέστερο πέρασμα από τον Δία" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "saturn", "date": "1980-11-12", "kind": "flyby", "body": "saturn", "label": { "en": "Closest approach to Saturn", "el": "Πλησιέστερο πέρασμα από τον Κρόνο" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "interstellar", "date": "2012-08", "kind": "milestone", "body": "other", "label": { "en": "Leaves the heliosphere: enters interstellar space", "el": "Βγαίνει από την ηλιόσφαιρα: μπαίνει στον διαστρικό χώρο" }, "src": ["n", "j"], "review": "approved" }
+    ],
+    "highlights": [{ "moon": "io", "claim": "io-volcanoes" }],
+    "src": {
+      "n": "https://science.nasa.gov/mission/voyager/voyager-1/",
+      "d": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1977-084A",
+      "j": "https://www.jpl.nasa.gov/missions/voyager-1/",
+      "now": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/"
+    }
+  },
+  {
+    "slug": "voyager-2",
+    "names": ["Voyager 2"],
+    "title": "Voyager 2",
+    "agency": { "en": "NASA", "el": "NASA" },
+    "status": {
+      "value": "active",
+      "note": { "en": "Still sending data from interstellar space with a few instruments still working.", "el": "Στέλνει ακόμη δεδομένα από τον διαστρικό χώρο, με λίγα όργανα που λειτουργούν." },
+      "src": ["n", "now"], "review": "approved"
+    },
+    "aims": {
+      "text": { "en": "Fly past all four giant planets, Jupiter, Saturn, Uranus and Neptune, and study their atmospheres, rings and moons.", "el": "Να περάσει κοντά και από τους τέσσερις γίγαντες πλανήτες, τον Δία, τον Κρόνο, τον Ουρανό και τον Ποσειδώνα, και να μελετήσει τις ατμόσφαιρες, τους δακτυλίους και τους δορυφόρους τους." },
+      "src": ["n", "d"], "review": "approved"
+    },
+    "events": [
+      { "id": "launch", "date": "1977-08-20", "kind": "launch", "body": "earth", "label": { "en": "Launch from Earth", "el": "Εκτόξευση από τη Γη" }, "src": ["n", "d", "j"], "review": "approved" },
+      { "id": "jupiter", "date": "1979-07-09", "kind": "flyby", "body": "jupiter", "label": { "en": "Closest approach to Jupiter", "el": "Πλησιέστερο πέρασμα από τον Δία" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "saturn", "date": "1981-08-26", "kind": "flyby", "body": "saturn", "label": { "en": "Closest approach to Saturn", "el": "Πλησιέστερο πέρασμα από τον Κρόνο" }, "note": { "en": "Date in Universal Time; in US time it was still 25 August.", "el": "Ημερομηνία σε παγκόσμια ώρα· στις ΗΠΑ ήταν ακόμη 25 Αυγούστου." }, "src": ["n", "d"], "review": "approved" },
+      { "id": "uranus", "date": "1986-01-24", "kind": "flyby", "body": "uranus", "label": { "en": "Closest approach to Uranus: the only spacecraft so far", "el": "Πλησιέστερο πέρασμα από τον Ουρανό: το μόνο διαστημόπλοιο ως τώρα" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "neptune", "date": "1989-08-25", "kind": "flyby", "body": "neptune", "label": { "en": "Closest approach to Neptune: the only spacecraft so far", "el": "Πλησιέστερο πέρασμα από τον Ποσειδώνα: το μόνο διαστημόπλοιο ως τώρα" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "interstellar", "date": "2018", "kind": "milestone", "body": "other", "label": { "en": "Leaves the heliosphere: enters interstellar space", "el": "Βγαίνει από την ηλιόσφαιρα: μπαίνει στον διαστρικό χώρο" }, "note": { "en": "NASA and JPL pages give different days in November–December 2018, so only the year is shown.", "el": "Οι σελίδες της NASA και του JPL δίνουν διαφορετικές ημέρες (Νοέμβριος–Δεκέμβριος 2018), γι' αυτό δείχνουμε μόνο τη χρονιά." }, "src": ["n", "j"], "review": "approved" }
+    ],
+    "highlights": [
+      { "moon": "triton", "claim": "triton-geysers" },
+      { "moon": "umbriel", "claim": "umbriel-ring" }
+    ],
+    "ownerNotes": [
+      "Uranus/Neptune 'only spacecraft so far' is not quoted on the fetched pages; it follows from the mission lists. Check or remove the second half of the label.",
+      "Heliopause crossing: NASA Voyager 2 page says Nov 25, 2018 (key dates) and Dec 10, 2018 (text); JPL says Nov 5, 2018. Year only is shown."
+    ],
+    "src": {
+      "n": "https://science.nasa.gov/mission/voyager/voyager-2/",
+      "d": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1977-076A",
+      "j": "https://www.jpl.nasa.gov/missions/voyager-2/",
+      "now": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/"
+    }
+  },
+  {
+    "slug": "galileo",
+    "names": ["Galileo"],
+    "title": "Galileo",
+    "agency": { "en": "NASA", "el": "NASA" },
+    "status": {
+      "value": "ended",
+      "note": { "en": "Steered into Jupiter on purpose, so that it could never crash into Europa and its possible hidden ocean.", "el": "Οδηγήθηκε επίτηδες μέσα στον Δία, ώστε να μην πέσει ποτέ στην Ευρώπη και στον πιθανό κρυμμένο ωκεανό της." },
+      "src": ["n", "j"], "review": "approved"
+    },
+    "aims": {
+      "text": { "en": "Orbit Jupiter to study the planet, its moons and its magnetic surroundings, and drop a probe into Jupiter's atmosphere.", "el": "Να μπει σε τροχιά γύρω από τον Δία, να μελετήσει τον πλανήτη, τους δορυφόρους του και το μαγνητικό του περιβάλλον, και να ρίξει έναν βολιστή μέσα στην ατμόσφαιρά του." },
+      "src": ["n", "j"], "review": "approved"
+    },
+    "events": [
+      { "id": "launch", "date": "1989-10-18", "kind": "launch", "body": "earth", "label": { "en": "Launch from the Space Shuttle Atlantis", "el": "Εκτόξευση από το διαστημικό λεωφορείο Atlantis" }, "src": ["n", "j"], "review": "approved" },
+      { "id": "venus", "date": "1990", "kind": "flyby", "body": "venus", "label": { "en": "Flyby of Venus (gravity assist)", "el": "Πέρασμα από την Αφροδίτη (βαρυτική υποβοήθηση)" }, "src": ["n", "j"], "review": "approved" },
+      { "id": "earth1", "date": "1990-12-08", "kind": "flyby", "body": "earth", "label": { "en": "First flyby of Earth", "el": "Πρώτο πέρασμα από τη Γη" }, "src": ["n"], "review": "proposed" },
+      { "id": "gaspra", "date": "1991-10-29", "kind": "flyby", "body": "other", "label": { "en": "Flyby of asteroid Gaspra: first close visit to an asteroid", "el": "Πέρασμα από τον αστεροειδή Γκάσπρα: η πρώτη κοντινή επίσκεψη σε αστεροειδή" }, "src": ["n"], "review": "proposed" },
+      { "id": "earth2", "date": "1992-12-08", "kind": "flyby", "body": "earth", "label": { "en": "Second flyby of Earth", "el": "Δεύτερο πέρασμα από τη Γη" }, "src": ["n"], "review": "proposed" },
+      { "id": "ida", "date": "1993-08-28", "kind": "flyby", "body": "other", "label": { "en": "Flyby of asteroid Ida", "el": "Πέρασμα από τον αστεροειδή Ίντα" }, "src": ["n"], "review": "proposed" },
+      { "id": "probe", "date": "1995-12-07", "kind": "probe", "body": "jupiter", "label": { "en": "Probe enters Jupiter's atmosphere", "el": "Ο βολιστής μπαίνει στην ατμόσφαιρα του Δία" }, "src": ["n", "p"], "review": "approved" },
+      { "id": "orbit", "date": "1995-12-07", "kind": "orbit", "body": "jupiter", "label": { "en": "Enters orbit around Jupiter", "el": "Μπαίνει σε τροχιά γύρω από τον Δία" }, "src": ["n", "j"], "review": "approved" },
+      { "id": "end", "date": "2003-09-21", "kind": "end", "body": "jupiter", "label": { "en": "Mission ends: plunges into Jupiter", "el": "Τέλος της αποστολής: βουτά μέσα στον Δία" }, "src": ["n", "j"], "review": "approved" }
+    ],
+    "highlights": [
+      { "moon": "europa", "claim": "europa-ocean" },
+      { "moon": "ganymede", "claim": "ganymede-magnetic-field" },
+      { "moon": "callisto", "claim": "callisto-exosphere" }
+    ],
+    "ownerNotes": [
+      "Earth flybys, Gaspra and Ida dates come only from the NASA Galileo page; NSSDCA's catalogue page failed to load and JPL gives no dates. Hidden on the public site until a second source is found.",
+      "Venus flyby: NASA gives Feb. 10, 1990; JPL says only 1990. Year shown."
+    ],
+    "src": {
+      "n": "https://science.nasa.gov/mission/galileo/",
+      "j": "https://www.jpl.nasa.gov/missions/galileo/",
+      "p": "https://nssdc.gsfc.nasa.gov/planetary/galileo.html"
+    }
+  },
+  {
+    "slug": "cassini",
+    "names": ["Cassini", "Huygens"],
+    "title": "Cassini–Huygens",
+    "agency": { "en": "NASA · ESA · ASI", "el": "NASA · ESA · ASI" },
+    "status": {
+      "value": "ended",
+      "note": { "en": "Plunged into Saturn on purpose, so that Saturn's moons stay untouched.", "el": "Βούτηξε επίτηδες μέσα στον Κρόνο, για να μείνουν ανέγγιχτοι οι δορυφόροι του." },
+      "src": ["n", "j"], "review": "approved"
+    },
+    "aims": {
+      "text": { "en": "Orbit Saturn to study the planet, its rings and its moons, and land the European Huygens probe on Titan.", "el": "Να μπει σε τροχιά γύρω από τον Κρόνο, να μελετήσει τον πλανήτη, τους δακτυλίους και τους δορυφόρους του, και να προσεδαφίσει τον ευρωπαϊκό βολιστή Huygens στον Τιτάνα." },
+      "src": ["n", "j"], "review": "approved"
+    },
+    "events": [
+      { "id": "launch", "date": "1997-10-15", "kind": "launch", "body": "earth", "label": { "en": "Launch from Earth", "el": "Εκτόξευση από τη Γη" }, "src": ["n", "j", "p"], "review": "approved" },
+      { "id": "jupiter", "date": "2000-12-30", "kind": "flyby", "body": "jupiter", "label": { "en": "Flyby of Jupiter on the way to Saturn", "el": "Πέρασμα από τον Δία στον δρόμο για τον Κρόνο" }, "src": ["j"], "review": "proposed" },
+      { "id": "saturn", "date": "2004", "kind": "orbit", "body": "saturn", "label": { "en": "Arrives at Saturn and enters orbit", "el": "Φτάνει στον Κρόνο και μπαίνει σε τροχιά" }, "note": { "en": "JPL gives 30 June 2004 (US time); NASA's mission page gives only the year.", "el": "Το JPL δίνει 30 Ιουνίου 2004 (ώρα ΗΠΑ)· η σελίδα της NASA δίνει μόνο τη χρονιά." }, "src": ["n", "j"], "review": "approved" },
+      { "id": "huygens-release", "date": "2004-12", "kind": "probe", "body": "saturn", "label": { "en": "Releases the Huygens probe towards Titan", "el": "Αφήνει τον βολιστή Huygens να ταξιδέψει προς τον Τιτάνα" }, "note": { "en": "JPL gives 24 December, ESA 25 December (different time zones).", "el": "Το JPL δίνει 24 Δεκεμβρίου, η ESA 25 Δεκεμβρίου (διαφορετικές ζώνες ώρας)." }, "src": ["j", "e"], "review": "approved" },
+      { "id": "huygens-titan", "date": "2005-01-14", "kind": "landing", "body": "saturn", "label": { "en": "Huygens descends through Titan's atmosphere and lands", "el": "Ο Huygens κατεβαίνει μέσα από την ατμόσφαιρα του Τιτάνα και προσεδαφίζεται" }, "src": ["j", "e"], "review": "approved" },
+      { "id": "end", "date": "2017-09-15", "kind": "end", "body": "saturn", "label": { "en": "Grand Finale: plunges into Saturn", "el": "Μεγάλος Επίλογος: βουτά μέσα στον Κρόνο" }, "src": ["n", "j"], "review": "approved" }
+    ],
+    "highlights": [
+      { "moon": "enceladus", "claim": "enceladus-plumes" },
+      { "moon": "titan", "claim": "titan-atmosphere" },
+      { "moon": "titan", "claim": "titan-ocean" }
+    ],
+    "ownerNotes": [
+      "Venus (x2), Earth and Jupiter flyby dates were not found on two pages (NSSDCA's catalogue page failed; ESA's mission-facts page is gone). Jupiter is shown only in dev mode.",
+      "The word 'lands' for Huygens: JPL says 'descent through Titan's atmosphere'; ESA's teaser says Huygens 'entered the history books'. The landing itself is in the existing Titan content; check the wording."
+    ],
+    "src": {
+      "n": "https://science.nasa.gov/mission/cassini/",
+      "j": "https://www.jpl.nasa.gov/missions/cassini-huygens/",
+      "p": "https://nssdc.gsfc.nasa.gov/planetary/cassini.html",
+      "e": "https://sci.esa.int/web/cassini-huygens"
+    }
+  },
+  {
+    "slug": "juno",
+    "names": ["Juno"],
+    "title": "Juno",
+    "agency": { "en": "NASA", "el": "NASA" },
+    "status": {
+      "value": "unclear",
+      "note": { "en": "The sources say the mission was planned to continue until September 2025; they do not yet say what happened after that.", "el": "Οι πηγές λένε ότι η αποστολή είχε προγραμματιστεί να συνεχιστεί ως τον Σεπτέμβριο του 2025· δεν λένε ακόμη τι έγινε μετά." },
+      "src": ["n", "d", "j"], "review": "approved"
+    },
+    "aims": {
+      "text": { "en": "Orbit over Jupiter's poles to understand how the planet formed and changed: its deep atmosphere, its gravity, its magnetic field and its auroras.", "el": "Να περιφέρεται πάνω από τους πόλους του Δία για να καταλάβουμε πώς σχηματίστηκε και πώς άλλαξε ο πλανήτης: τη βαθιά ατμόσφαιρα, τη βαρύτητα, το μαγνητικό πεδίο και τα σέλαά του." },
+      "src": ["n", "d"], "review": "approved"
+    },
+    "events": [
+      { "id": "launch", "date": "2011-08-05", "kind": "launch", "body": "earth", "label": { "en": "Launch from Earth", "el": "Εκτόξευση από τη Γη" }, "src": ["n", "d", "j"], "review": "approved" },
+      { "id": "earth", "date": "2013-10", "kind": "flyby", "body": "earth", "label": { "en": "Flyby of Earth (gravity assist)", "el": "Πέρασμα από τη Γη (βαρυτική υποβοήθηση)" }, "src": ["d", "s1"], "review": "approved" },
+      { "id": "orbit", "date": "2016-07-05", "kind": "orbit", "body": "jupiter", "label": { "en": "Enters orbit around Jupiter", "el": "Μπαίνει σε τροχιά γύρω από τον Δία" }, "note": { "en": "Universal Time; in US time it was still 4 July.", "el": "Παγκόσμια ώρα· στις ΗΠΑ ήταν ακόμη 4 Ιουλίου." }, "src": ["d", "s2"], "review": "approved" },
+      { "id": "ganymede", "date": "2021-06-07", "kind": "flyby", "body": "jupiter", "label": { "en": "Close flyby of Ganymede", "el": "Κοντινό πέρασμα από τον Γανυμήδη" }, "src": ["n"], "review": "proposed" },
+      { "id": "europa", "date": "2022-09-29", "kind": "flyby", "body": "jupiter", "label": { "en": "Close flyby of Europa", "el": "Κοντινό πέρασμα από την Ευρώπη" }, "src": ["n"], "review": "proposed" },
+      { "id": "io", "date": "2023-12", "kind": "flyby", "body": "jupiter", "label": { "en": "First of two close flybys of Io", "el": "Το πρώτο από δύο κοντινά περάσματα από την Ιώ" }, "src": ["n"], "review": "proposed" }
+    ],
+    "highlights": [],
+    "ownerNotes": [
+      "STATUS: all pages still say 'through September 2025' (NASA page updated Nov 2026 still says 'Active Mission'). Ask: is Juno still operating in Dec 2026?",
+      "Ganymede, Europa and Io flyby dates come only from the NASA Juno page (JPL, NSSDCA and SwRI give none). Hidden on the public site."
+    ],
+    "src": {
+      "n": "https://science.nasa.gov/mission/juno/",
+      "d": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2011-040A",
+      "j": "https://www.jpl.nasa.gov/missions/juno/",
+      "s1": "https://www.missionjuno.swri.edu/earth-flyby/",
+      "s2": "https://www.missionjuno.swri.edu/orbit/"
+    }
+  },
+  {
+    "slug": "pioneer-10",
+    "names": ["Pioneer 10"],
+    "title": "Pioneer 10",
+    "agency": { "en": "NASA", "el": "NASA" },
+    "status": {
+      "value": "ended",
+      "note": { "en": "Its last signal reached Earth in January 2003.", "el": "Το τελευταίο του σήμα έφτασε στη Γη τον Ιανουάριο του 2003." },
+      "src": ["n", "d"], "review": "approved"
+    },
+    "aims": {
+      "text": { "en": "Be the first spacecraft sent to the outer Solar System and the first to study Jupiter, taking pictures of the planet and its moons.", "el": "Να γίνει το πρώτο διαστημόπλοιο που στάλθηκε στο εξωτερικό ηλιακό σύστημα και το πρώτο που μελέτησε τον Δία, φωτογραφίζοντας τον πλανήτη και τους δορυφόρους του." },
+      "src": ["n", "d"], "review": "approved"
+    },
+    "events": [
+      { "id": "launch", "date": "1972-03", "kind": "launch", "body": "earth", "label": { "en": "Launch from Earth", "el": "Εκτόξευση από τη Γη" }, "note": { "en": "NASA gives 2 March, NSSDCA 3 March, so only the month is shown.", "el": "Η NASA δίνει 2 Μαρτίου, το NSSDCA 3 Μαρτίου, γι' αυτό δείχνουμε μόνο τον μήνα." }, "src": ["n", "d"], "review": "approved" },
+      { "id": "jupiter", "date": "1973-12-04", "kind": "flyby", "body": "jupiter", "label": { "en": "Closest approach to Jupiter: the first ever", "el": "Πλησιέστερο πέρασμα από τον Δία: το πρώτο στην ιστορία" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "end", "date": "2003-01-23", "kind": "end", "body": "other", "label": { "en": "Last signal received on Earth", "el": "Το τελευταίο σήμα φτάνει στη Γη" }, "src": ["n", "d"], "review": "approved" }
+    ],
+    "highlights": [
+      { "text": { "en": "Took the first close-up pictures of Ganymede, and also photographed Callisto and Europa. Its camera stopped working from radiation before it could photograph Io.", "el": "Τράβηξε τις πρώτες κοντινές φωτογραφίες του Γανυμήδη και φωτογράφισε επίσης την Καλλιστώ και την Ευρώπη. Η κάμερά του χάλασε από την ακτινοβολία πριν προλάβει να φωτογραφίσει την Ιώ." }, "src": ["n"], "review": "proposed" }
+    ],
+    "src": {
+      "n": "https://science.nasa.gov/mission/pioneer-10/",
+      "d": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1972-012A"
+    }
+  },
+  {
+    "slug": "pioneer-11",
+    "names": ["Pioneer 11"],
+    "title": "Pioneer 11",
+    "agency": { "en": "NASA", "el": "NASA" },
+    "status": {
+      "value": "ended",
+      "note": { "en": "Last contact in September 1995.", "el": "Τελευταία επαφή τον Σεπτέμβριο του 1995." },
+      "src": ["n", "d"], "review": "approved"
+    },
+    "aims": {
+      "text": { "en": "Fly past Jupiter and then be the first spacecraft to study Saturn and its rings up close.", "el": "Να περάσει κοντά από τον Δία και μετά να γίνει το πρώτο διαστημόπλοιο που μελέτησε από κοντά τον Κρόνο και τους δακτυλίους του." },
+      "src": ["n", "d"], "review": "approved"
+    },
+    "events": [
+      { "id": "launch", "date": "1973-04-06", "kind": "launch", "body": "earth", "label": { "en": "Launch from Earth", "el": "Εκτόξευση από τη Γη" }, "note": { "en": "Universal Time; in US time it was still 5 April.", "el": "Παγκόσμια ώρα· στις ΗΠΑ ήταν ακόμη 5 Απριλίου." }, "src": ["n", "d"], "review": "approved" },
+      { "id": "jupiter", "date": "1974-12-03", "kind": "flyby", "body": "jupiter", "label": { "en": "Closest approach to Jupiter", "el": "Πλησιέστερο πέρασμα από τον Δία" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "saturn", "date": "1979-09-01", "kind": "flyby", "body": "saturn", "label": { "en": "Closest approach to Saturn: the first ever", "el": "Πλησιέστερο πέρασμα από τον Κρόνο: το πρώτο στην ιστορία" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "end", "date": "1995-09-30", "kind": "end", "body": "other", "label": { "en": "Last contact: science operations stop", "el": "Τελευταία επαφή: σταματούν οι επιστημονικές μετρήσεις" }, "src": ["n", "d"], "review": "approved" }
+    ],
+    "highlights": [
+      { "text": { "en": "A short burst of data showed that Titan is very cold, and its pictures showed Titan as a featureless orange haze.", "el": "Λίγα δεδομένα έδειξαν ότι ο Τιτάνας είναι πολύ ψυχρός, και οι φωτογραφίες τον έδειξαν σαν ένα πορτοκαλί θολό σώμα χωρίς λεπτομέρειες." }, "src": ["n"], "review": "proposed" }
+    ],
+    "src": {
+      "n": "https://science.nasa.gov/mission/pioneer-11/",
+      "d": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1973-019A"
+    }
+  },
+  {
+    "slug": "new-horizons",
+    "names": ["New Horizons"],
+    "title": "New Horizons",
+    "agency": { "en": "NASA", "el": "NASA" },
+    "status": {
+      "value": "active",
+      "note": { "en": "NASA lists it as an active mission in the Kuiper Belt.", "el": "Η NASA την αναφέρει ως ενεργή αποστολή στη Ζώνη Κάιπερ." },
+      "src": ["n"], "review": "proposed"
+    },
+    "aims": {
+      "text": { "en": "Make the first visit to Pluto and its moons: map their geology and what their surfaces are made of, then explore further into the Kuiper Belt.", "el": "Να κάνει την πρώτη επίσκεψη στον Πλούτωνα και στους δορυφόρους του: να χαρτογραφήσει τη γεωλογία τους και από τι είναι φτιαγμένες οι επιφάνειές τους, και μετά να εξερευνήσει πιο βαθιά τη Ζώνη Κάιπερ." },
+      "src": ["n", "d"], "review": "approved"
+    },
+    "events": [
+      { "id": "launch", "date": "2006-01-19", "kind": "launch", "body": "earth", "label": { "en": "Launch from Earth", "el": "Εκτόξευση από τη Γη" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "jupiter", "date": "2007-02-28", "kind": "flyby", "body": "jupiter", "label": { "en": "Flyby of Jupiter (gravity assist)", "el": "Πέρασμα από τον Δία (βαρυτική υποβοήθηση)" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "pluto", "date": "2015-07-14", "kind": "flyby", "body": "pluto", "label": { "en": "Closest approach to Pluto: the first ever", "el": "Πλησιέστερο πέρασμα από τον Πλούτωνα: το πρώτο στην ιστορία" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "arrokoth", "date": "2019-01-01", "kind": "flyby", "body": "other", "label": { "en": "Flyby of Arrokoth, a small world in the Kuiper Belt", "el": "Πέρασμα από τον Άροκοθ, έναν μικρό κόσμο της Ζώνης Κάιπερ" }, "src": ["n", "d"], "review": "approved" }
+    ],
+    "highlights": [],
+    "ownerNotes": ["Status 'active' only from the NASA mission page (updated May 2026); NSSDCA gives no status. Hidden until a second source."],
+    "src": {
+      "n": "https://science.nasa.gov/mission/new-horizons/",
+      "d": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=2006-001A"
+    }
+  },
+  {
+    "slug": "juice",
+    "names": ["JUICE"],
+    "title": "JUICE",
+    "agency": { "en": "ESA", "el": "ESA" },
+    "status": {
+      "value": "enRoute",
+      "note": { "en": "On its way to Jupiter; arrival planned for July 2031.", "el": "Ταξιδεύει προς τον Δία· η άφιξη έχει προγραμματιστεί για τον Ιούλιο του 2031." },
+      "src": ["e", "f", "nasa"], "review": "approved"
+    },
+    "aims": {
+      "text": { "en": "Study Jupiter's large icy moons Ganymede, Callisto and Europa, both as worlds in their own right and as places that might be habitable, and finally orbit Ganymede.", "el": "Να μελετήσει τους μεγάλους παγωμένους δορυφόρους του Δία, τον Γανυμήδη, την Καλλιστώ και την Ευρώπη, και ως κόσμους και ως πιθανά κατοικήσιμα μέρη, και στο τέλος να μπει σε τροχιά γύρω από τον Γανυμήδη." },
+      "src": ["e", "f"], "review": "approved"
+    },
+    "events": [
+      { "id": "launch", "date": "2023-04-14", "kind": "launch", "body": "earth", "label": { "en": "Launch on an Ariane 5 from Kourou, French Guiana", "el": "Εκτόξευση με Ariane 5 από το Κουρού της Γαλλικής Γουιάνας" }, "src": ["e", "nasa"], "review": "approved" },
+      { "id": "moon-earth", "date": "2024-08", "kind": "flyby", "body": "earth", "label": { "en": "Flyby of the Moon and then Earth: a world first", "el": "Πέρασμα από τη Σελήνη και μετά από τη Γη: πρώτη φορά στον κόσμο" }, "src": ["jr"], "review": "proposed" },
+      { "id": "venus", "date": "2025-08", "kind": "flyby", "body": "venus", "label": { "en": "Flyby of Venus", "el": "Πέρασμα από την Αφροδίτη" }, "src": ["e"], "review": "proposed" },
+      { "id": "earth1", "date": "2026-09-28", "kind": "flyby", "body": "earth", "label": { "en": "Flyby of Earth", "el": "Πέρασμα από τη Γη" }, "src": ["ef"], "review": "proposed" },
+      { "id": "earth2", "date": "2029-01", "kind": "flyby", "body": "earth", "planned": true, "label": { "en": "Last flyby of Earth", "el": "Τελευταίο πέρασμα από τη Γη" }, "src": ["e", "ef"], "review": "approved" },
+      { "id": "jupiter", "date": "2031-07", "kind": "orbit", "body": "jupiter", "planned": true, "label": { "en": "Arrival at Jupiter", "el": "Άφιξη στον Δία" }, "src": ["e", "f", "nasa"], "review": "approved" }
+    ],
+    "highlights": [],
+    "ownerNotes": [
+      "Moon–Earth (Aug 2024), Venus (Aug 2025) and Earth (28 Sep 2026) flybys each have one ESA page only. A second page (e.g. NASA JUICE news) is needed before they show publicly.",
+      "Ganymede orbit date not found on any page; not shown."
+    ],
+    "src": {
+      "e": "https://www.esa.int/Science_Exploration/Space_Science/Juice",
+      "f": "https://www.esa.int/Science_Exploration/Space_Science/Juice/Juice_factsheet",
+      "nasa": "https://science.nasa.gov/mission/juice/",
+      "jr": "https://www.esa.int/media/juice-s-journey-to-jupiter",
+      "ef": "https://www.esa.int/articles/about-us/directorates/science/juice/successful-earth-flyby-improves-juice-s-course-to-jupiter"
+    }
+  },
+  {
+    "slug": "europa-clipper",
+    "names": ["Europa Clipper"],
+    "title": "Europa Clipper",
+    "agency": { "en": "NASA", "el": "NASA" },
+    "status": {
+      "value": "enRoute",
+      "note": { "en": "On its way to Jupiter; arrival planned for April 2030.", "el": "Ταξιδεύει προς τον Δία· η άφιξη έχει προγραμματιστεί για τον Απρίλιο του 2030." },
+      "src": ["n", "news"], "review": "approved"
+    },
+    "aims": {
+      "text": { "en": "Find out whether there are places under Europa's icy surface that could support life: study the ice shell, the ocean beneath it, and the moon's make-up and geology. It is not designed to detect life itself.", "el": "Να βρει αν υπάρχουν μέρη κάτω από την παγωμένη επιφάνεια της Ευρώπης που θα μπορούσαν να φιλοξενήσουν ζωή: να μελετήσει τον φλοιό από πάγο, τον ωκεανό από κάτω, τη σύσταση και τη γεωλογία του δορυφόρου. Δεν έχει σχεδιαστεί για να ανιχνεύσει την ίδια τη ζωή." },
+      "src": ["n", "j"], "review": "approved"
+    },
+    "events": [
+      { "id": "launch", "date": "2024-10-14", "kind": "launch", "body": "earth", "label": { "en": "Launch on a Falcon Heavy", "el": "Εκτόξευση με πύραυλο Falcon Heavy" }, "src": ["n", "j"], "review": "approved" },
+      { "id": "mars", "date": "2025-03-01", "kind": "flyby", "body": "mars", "label": { "en": "Flyby of Mars (gravity assist)", "el": "Πέρασμα από τον Άρη (βαρυτική υποβοήθηση)" }, "src": ["t"], "review": "proposed" },
+      { "id": "earth", "date": "2026-12-03", "kind": "flyby", "body": "earth", "label": { "en": "Flyby of Earth (gravity assist)", "el": "Πέρασμα από τη Γη (βαρυτική υποβοήθηση)" }, "src": ["n", "news"], "review": "approved" },
+      { "id": "jupiter", "date": "2030-04", "kind": "orbit", "body": "jupiter", "planned": true, "label": { "en": "Enters orbit around Jupiter", "el": "Μπαίνει σε τροχιά γύρω από τον Δία" }, "src": ["n", "news"], "review": "approved" }
+    ],
+    "highlights": [],
+    "ownerNotes": [
+      "Mars flyby (1 Mar 2025) only on the NASA mission-timeline page. Hidden until a second source.",
+      "'Not designed to detect life itself' paraphrases the NASA pages' habitability wording (no page says it will find life). Check the sentence."
+    ],
+    "src": {
+      "n": "https://science.nasa.gov/mission/europa-clipper/",
+      "t": "https://science.nasa.gov/mission/europa-clipper/mission-timeline/",
+      "j": "https://www.jpl.nasa.gov/missions/europa-clipper/",
+      "news": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/"
+    }
+  }
+]

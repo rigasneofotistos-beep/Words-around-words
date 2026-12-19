@@ -3,7 +3,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import type { ImageRecord, MoonContent } from '../src/content/types.ts';
+import type { ImageRecord, MissionContent, MoonContent } from '../src/content/types.ts';
 
 const root = path.resolve(import.meta.dirname, '..');
 const moons: { id: string }[] = JSON.parse(fs.readFileSync(path.join(root, 'src/data/moons.json'), 'utf8'));
@@ -65,6 +65,50 @@ for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.json'))) {
   }
   notes.push(`${c.id}: ${c.claims.length} claims, ${c.didYouKnow.length} facts, ${c.missions.length} missions, interior ${c.interior ? 'yes' : 'no'}`);
 }
+
+// ---- Mission pages: every shown fact needs two independent sources ----
+const missionList = JSON.parse(fs.readFileSync(path.join(root, 'src/content/missions.json'), 'utf8')) as MissionContent[];
+const contentById = new Map<string, MoonContent>();
+for (const f of fs.readdirSync(dir)) {
+  const c = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')) as MoonContent;
+  contentById.set(c.id, c);
+}
+let missionProposed = 0;
+for (const m of missionList) {
+  const where = `missions/${m.slug}`;
+  for (const [k, u] of Object.entries(m.src)) if (!isUrl(u)) err(`${where}: source ${k} is not an https URL`);
+  const checkSrc = (what: string, src: string[], review: string) => {
+    for (const k of src) if (!m.src[k]) err(`${where}: ${what} cites unknown source "${k}"`);
+    if (review === 'approved' && new Set(src.map((k) => m.src[k])).size < 2) err(`${where}: ${what} is approved with fewer than two sources`);
+    if (review === 'proposed') missionProposed++;
+  };
+  const bi = (what: string, b?: { en?: string; el?: string }) => {
+    if (!filled(b?.en) || !filled(b?.el)) err(`${where}: ${what} text missing`);
+  };
+  checkSrc('status', m.status.src, m.status.review);
+  bi('aims', m.aims.text);
+  checkSrc('aims', m.aims.src, m.aims.review);
+  let prev = '';
+  for (const e of m.events) {
+    if (!/^\d{4}(-\d{2}(-\d{2})?)?$/.test(e.date)) err(`${where}: event ${e.id} has a bad date "${e.date}"`);
+    if (e.date < prev) err(`${where}: events must be in date order (${e.id})`);
+    prev = e.date;
+    bi(`event ${e.id}`, e.label);
+    if (e.note) bi(`event ${e.id} note`, e.note);
+    checkSrc(`event ${e.id}`, e.src, e.review);
+  }
+  for (const h of m.highlights) {
+    if ('claim' in h) {
+      const cl = contentById.get(h.moon)?.claims.find((c) => c.id === h.claim);
+      if (!cl) err(`${where}: highlight ${h.moon}/${h.claim} not found`);
+      else if (cl.review !== 'approved') err(`${where}: highlight ${h.claim} is not an approved claim`);
+    } else {
+      bi('highlight', h.text);
+      checkSrc('highlight', h.src, h.review);
+    }
+  }
+}
+console.log(`missions: ${missionList.length} pages, ${missionProposed} one-source items hidden until checked`);
 
 const withContent = fs.readdirSync(dir).length;
 console.log(notes.join('\n'));

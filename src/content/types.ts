@@ -80,3 +80,44 @@ export type ImageRecord = {
   file: string; // local path under public/, produced by npm run images:build
   dateAdded?: string;
 };
+
+// ---- Mission pages (src/content/missions.json) ----
+// Every fact lists the keys of its sources (in the mission's `src` map). A fact is shown on the
+// public site only with two or more independent pages behind it; one-source facts stay
+// `review: "proposed"` and appear only in dev mode with a draft badge, for the owner to check.
+
+/** "YYYY", "YYYY-MM" or "YYYY-MM-DD" (UTC). Precision = what both sources agree on. */
+export type PartialDate = string;
+
+export type MissionEventKind = 'launch' | 'flyby' | 'orbit' | 'probe' | 'landing' | 'milestone' | 'end';
+
+export type MissionEvent = {
+  id: string;
+  date: PartialDate;
+  kind: MissionEventKind;
+  /** Body for the colour of the dot: a planet id, or 'other'. */
+  body: string;
+  planned?: boolean;
+  label: Bi<string>;
+  note?: Bi<string>;
+  src: string[];
+  review: Review;
+};
+
+export type MissionStatus = 'active' | 'ended' | 'enRoute' | 'unclear';
+
+export type MissionContent = {
+  slug: string;
+  /** Mission names used in the moon content files that belong to this page. */
+  names: string[];
+  title: string;
+  agency: Bi<string>;
+  status: { value: MissionStatus; note?: Bi<string>; src: string[]; review: Review };
+  aims: { text: Bi<string>; src: string[]; review: Review };
+  events: MissionEvent[];
+  /** Highlights reuse approved moon claims (already checked against two sources) or carry their own sources. */
+  highlights: ({ moon: string; claim: string } | { text: Bi<string>; src: string[]; review: Review })[];
+  /** Open questions for the owner (sources disagree etc.). Shown only in dev mode. */
+  ownerNotes?: string[];
+  src: Record<string, string>;
+};

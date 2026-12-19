@@ -6,6 +6,7 @@ import { PlanetDisc } from '../components/planet/PlanetDisc';
 import { formatDate } from '../lib/format';
 import { themeVars } from '../lib/planetTheme';
 import { Icon } from '../components/ui/Icon';
+import { MoonCluster } from '../components/home/MoonCluster';
 
 function PlanetCard({ p }: { p: Planet }) {
   const { t, locale } = useI18n();
@@ -39,10 +40,13 @@ export function HomePage() {
   const { t, tl } = useI18n();
   return (
     <>
-      <section className="flex min-h-[52vh] max-w-xl flex-col justify-center pb-6 pt-6 sm:min-h-[60vh] sm:pt-10">
-        <p className="eyebrow">{t('app.tagline')}</p>
-        <h1 className="display mt-5 text-5xl sm:text-7xl">{t('home.title')}</h1>
-        <p className="mt-6 max-w-lg text-lg font-light leading-relaxed text-ink/85">{tl('home.intro')}</p>
+      <section className="grid items-center gap-10 pb-6 pt-4 lg:min-h-[70vh] lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:pt-8">
+        <div className="max-w-xl" data-reveal>
+          <p className="eyebrow">{t('app.tagline')}</p>
+          <h1 className="display mt-5 text-5xl sm:text-7xl">{t('home.title')}</h1>
+          <p className="mt-6 max-w-lg text-lg font-light leading-relaxed text-ink/85">{tl('home.intro')}</p>
+        </div>
+        <MoonCluster />
       </section>
       <ol aria-label={t('home.planetList')} className="mt-6 grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
         {planets.map((p) => (

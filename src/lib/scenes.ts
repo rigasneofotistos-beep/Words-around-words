@@ -64,6 +64,6 @@ export function sceneFor(pathname: string): SceneSpec | null {
     if (!m) return null;
     return imageScene(contentFor(m.id)?.image, 'moon') ?? planetScene(m.planet);
   }
-  if (section === 'missions' || section === 'mission') return null; // magazine layout brings its own photos
+  if (section === '' || section === 'missions' || section === 'mission') return null; // home has its own moon composition; missions bring their own photos
   return imageScene(PAGE_IMAGE[section] ?? PAGE_IMAGE.sources, section === '' ? 'moon' : 'page');
 }

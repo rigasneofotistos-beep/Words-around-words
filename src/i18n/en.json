@@ -34,7 +34,8 @@
     "notToScale": "Planet sizes and colours on this page are illustrative, not to scale.",
     "planetList": "The eight planets, in order from the Sun",
     "explorePlanet": "Explore the planet up close",
-    "open": "Open"
+    "open": "Open",
+    "clusterNote": "Six well-known moons, not to scale. Photos: {credits}"
   },
   "planets": {
     "mercury": "Mercury",

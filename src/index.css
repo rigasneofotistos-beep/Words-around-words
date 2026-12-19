@@ -97,3 +97,8 @@
 @keyframes scene-drift { from { transform: scale(1); } to { transform: scale(1.06); } }
 .scene-img { animation: scene-drift 40s ease-in-out infinite alternate; transform-origin: 60% 50%; }
 @media (prefers-reduced-motion: reduce) { .scene-img { animation: none; } }
+
+/* Home composition: each moon drifts gently. */
+@keyframes moon-float { from { translate: 0 -5px; } to { translate: 0 6px; } }
+.moon-float { animation: moon-float 10s ease-in-out infinite alternate; }
+@media (prefers-reduced-motion: reduce) { .moon-float { animation: none; } }

@@ -5,6 +5,7 @@ import { useI18n } from '../i18n/I18nProvider';
 import { moonQuiz, themeQuiz, THEMES, type Theme } from '../lib/quiz';
 import { badges, moonQuizUnlocked, quizResults, resetProgress, saveQuizResult, themeProgress, visitedMoons } from '../lib/progress';
 import { QuizRunner } from '../components/quiz/QuizRunner';
+import { Icon } from '../components/ui/Icon';
 import { NotFoundPage } from './NotFoundPage';
 
 const card = 'block rounded-lg border border-space-700 bg-space-900 px-4 py-3';
@@ -33,7 +34,7 @@ export function QuizHubPage() {
                 </Link>
               ) : (
                 <div className={`${card} opacity-70`}>
-                  <span className="font-medium">🔒 {t(`quiz.theme.${id}`)}</span>
+                  <span className="font-medium"><Icon name="lock" size={15} className="mr-1.5 inline align-[-2px]" />{t(`quiz.theme.${id}`)}</span>
                   <span className="block text-sm text-ink-muted">{t(`quiz.unlockTheme.${id}`, { have: p.have, need: p.need })}</span>
                 </div>
               )}
@@ -54,7 +55,7 @@ export function QuizHubPage() {
               </Link>
             ) : (
               <Link to={`/moon/${m.id}`} className={`${card} opacity-70 hover:border-accent`}>
-                <span className="font-medium">🔒 {t(`moons.${m.id}`)}</span>
+                <span className="font-medium"><Icon name="lock" size={15} className="mr-1.5 inline align-[-2px]" />{t(`moons.${m.id}`)}</span>
                 <span className="block text-sm text-ink-muted">{t('quiz.visitFirst')}</span>
               </Link>
             )}
@@ -117,7 +118,7 @@ export function MissionLogPage() {
       <ul className="mt-3 grid gap-2 sm:grid-cols-3">
         {list.map((b) => (
           <li key={b.id} className={`${card} ${b.earned ? 'border-amber' : 'opacity-60'}`}>
-            <span className="font-medium">{b.earned ? '★ ' : '☆ '}{t(`log.badge.${b.id}.name`)}</span>
+            <span className="font-medium"><Icon name="star" size={16} className={`mr-1.5 inline align-[-3px] ${b.earned ? 'fill text-amber' : 'text-ink-muted'}`} />{t(`log.badge.${b.id}.name`)}</span>
             <span className="block text-sm text-ink-muted">{t(`log.badge.${b.id}.how`)}</span>
             {b.progress && !b.earned && <span className="num block text-xs text-ink-muted">{b.progress[0]} / {b.progress[1]}</span>}
           </li>

@@ -34,11 +34,11 @@ export function AppShell() {
       </a>
       <header className="print:hidden relative z-40 border-b border-white/10 bg-black/45 backdrop-blur-md sm:sticky sm:top-0">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-2 px-4 py-3">
-          <Link to="/" className="mr-auto flex items-center gap-2 font-semibold tracking-tight">
+          <Link to="/" className="mr-auto flex min-w-0 items-center gap-2 font-semibold tracking-tight">
             <img src="./favicon.svg" alt="" width={28} height={28} />
             <span className="text-base font-semibold tracking-wide">{t('app.name')}</span>
           </Link>
-          <nav aria-label={t('nav.menu')} className="order-last -mx-2 flex w-full flex-wrap gap-x-1">
+          <nav aria-label={t('nav.menu')} className="order-last -mx-2 flex w-[calc(100%+1rem)] gap-x-1 overflow-x-auto [scrollbar-width:none] sm:flex-wrap sm:overflow-visible">
             <NavLink to="/" end className={navClass}>{t('nav.home')}</NavLink>
             <NavLink to="/moons" className={navClass}>{t('nav.moons')}</NavLink>
             <NavLink to="/missions" className={navClass}>{t('nav.missions')}</NavLink>
@@ -52,7 +52,7 @@ export function AppShell() {
           <div className="order-[90] w-full sm:order-none sm:w-auto">
             <GlobalSearch />
           </div>
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
             <LevelToggle />
             <LangToggle />
           </div>

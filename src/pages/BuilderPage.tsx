@@ -5,6 +5,7 @@ import { constants } from '../data';
 import type { PlanetId } from '../data/types';
 import { MoonPreview } from '../components/builder/MoonPreview';
 import { ROUND_RADIUS_KM, previewInfo } from '../lib/moonPreview';
+import { Icon } from '../components/ui/Icon';
 import {
   BUILDER_PLANETS, COMPOSITION_MOON, buildMoon, compositionDensity, deleteMoon, planetLimits, saveMoon, savedMoons,
   type BuildResult, type Composition, type SavedMoon,
@@ -152,7 +153,7 @@ export function BuilderPage() {
                   <button type="button" className="text-left text-accent hover:underline" onClick={() => { setPlanet(m.planet); setDist(m.distanceKm); setRadius(m.radiusKm); setComp(m.composition); setName(m.name); }}>
                     {m.name} <span className="text-ink-muted">· {t(`planets.${m.planet}`)}</span>
                   </button>
-                  <button type="button" aria-label={t('builder.delete', { name: m.name })} onClick={() => { deleteMoon(m.name); setSaved(savedMoons()); }} className="min-h-10 min-w-10 rounded border border-space-600">✕</button>
+                  <button type="button" aria-label={t('builder.delete', { name: m.name })} onClick={() => { deleteMoon(m.name); setSaved(savedMoons()); }} className="grid min-h-10 min-w-10 place-items-center rounded border border-space-600"><Icon name="x" size={16} /></button>
                 </li>
               ))}
             </ul>
@@ -195,7 +196,7 @@ function Results({ res, pName, km, n3 }: { res: BuildResult; pName: string; km: 
   const P = res.periodDays;
   const period = P < 1 ? t('builder.hours', { n: n3(P * 24) }) : P > 365.25 ? t('builder.years', { n: n3(P / 365.25) }) : t('builder.days', { n: n3(P) });
   const status = (tone: 'good' | 'warn' | 'bad', text: string) => (
-    <span className={tone === 'good' ? 'text-observed' : tone === 'warn' ? 'text-amber' : 'text-hypothesis'}>{tone === 'good' ? '✓ ' : '⚠ '}{text}</span>
+    <span className={tone === 'good' ? 'text-observed' : tone === 'warn' ? 'text-amber' : 'text-hypothesis'}><Icon name={tone === 'good' ? 'check' : 'warn'} size={16} className="mr-1.5 inline align-[-3px]" />{text}</span>
   );
   const how = (key: string, vars?: Record<string, string | number>) => (
     <details className="mt-1 text-xs text-ink-muted">

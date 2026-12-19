@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { claimRef, isCorrect, type Label, type Question } from '../../lib/quiz';
 import { imageById } from '../../content';
 import { useI18n } from '../../i18n/I18nProvider';
+import { Icon } from '../ui/Icon';
 import evidenceQuestions from '../../content/evidenceQuestions.json';
 
 const EVQ = evidenceQuestions as unknown as Record<string, { en: string; el: string }>;
@@ -39,7 +40,7 @@ function QuestionView({ q, onDone }: { q: Question; onDone: (ok: boolean) => voi
     return (
       <button key={String(id)} type="button" disabled={checked} aria-pressed={sel} onClick={() => setGiven(id)}
         className={`${btn} ${right ? 'border-observed bg-space-800' : wrong ? 'border-hypothesis' : sel ? 'border-accent bg-space-700' : 'border-space-600 hover:border-accent'}`}>
-        {right ? '✓ ' : wrong ? '✗ ' : ''}{label}
+        {right ? <Icon name="check" size={16} className="mr-1.5 inline align-[-3px]" /> : wrong ? <Icon name="x" size={16} className="mr-1.5 inline align-[-3px]" /> : null}{label}
       </button>
     );
   };
@@ -80,8 +81,8 @@ function QuestionView({ q, onDone }: { q: Question; onDone: (ok: boolean) => voi
                   <span className="flex-1">{L(item.label)}</span>
                   {!checked && (
                     <>
-                      <button type="button" onClick={() => move(i, i - 1)} disabled={i === 0} aria-label={t('quiz.up', { item: L(item.label) })} className="min-h-10 min-w-10 rounded border border-space-600 disabled:opacity-30">↑</button>
-                      <button type="button" onClick={() => move(i, i + 1)} disabled={i === order.length - 1} aria-label={t('quiz.down', { item: L(item.label) })} className="min-h-10 min-w-10 rounded border border-space-600 disabled:opacity-30">↓</button>
+                      <button type="button" onClick={() => move(i, i - 1)} disabled={i === 0} aria-label={t('quiz.up', { item: L(item.label) })} className="grid min-h-10 min-w-10 place-items-center rounded border border-space-600 disabled:opacity-30"><Icon name="up" size={16} /></button>
+                      <button type="button" onClick={() => move(i, i + 1)} disabled={i === order.length - 1} aria-label={t('quiz.down', { item: L(item.label) })} className="grid min-h-10 min-w-10 place-items-center rounded border border-space-600 disabled:opacity-30"><Icon name="down" size={16} /></button>
                     </>
                   )}
                 </li>

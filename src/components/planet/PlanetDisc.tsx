@@ -17,7 +17,7 @@ export function PlanetDisc({ id, size = 72 }: { id: PlanetId; size?: number }) {
         width={size}
         height={size}
         loading="lazy"
-        className={`shrink-0 object-contain ${id === 'saturn' ? 'mix-blend-screen' : '[mask-image:radial-gradient(circle_closest-side,#000_95%,transparent_100%)]'}`}
+        className={`shrink-0 object-contain ${id === 'saturn' ? 'mix-blend-screen' : '[mask-image:radial-gradient(circle_closest-side,#000_97%,transparent_100%)]'}`}
         style={{ width: size, height: size }}
       />
     );

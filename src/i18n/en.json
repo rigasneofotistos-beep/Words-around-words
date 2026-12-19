@@ -359,7 +359,8 @@
     "caption_fit": "\"Fit all\": distances are squeezed (logarithmic scale) so near and far moons fit together. The planet and the moons are not to scale.",
     "caption_dist": "True distances: orbits and the planet are drawn to the same scale. Moons very close to the planet crowd together, so their names are hidden.",
     "caption_size": "True sizes: the planet and the moons are drawn to the same size scale, but distances are squeezed so everything fits. Moons smaller than a dot are marked with a ring.",
-    "caption_both": "True distances and sizes: everything is drawn to one scale, as it really is. The moons are far smaller than a pixel, so each is marked with a ring. This is how empty a moon system really is."
+    "caption_both": "True distances and sizes: everything is drawn to one scale, as it really is. The moons are far smaller than a pixel, so each is marked with a ring. This is how empty a moon system really is.",
+    "reset": "Reset to day 0"
   },
   "compare": {
     "title": "Compare moons",

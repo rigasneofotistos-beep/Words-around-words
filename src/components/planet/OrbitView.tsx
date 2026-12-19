@@ -111,6 +111,9 @@ export function OrbitView({ planet, moons }: { planet: Planet; moons: Moon[] }) 
           ))}
         </div>
         <span className="num text-sm text-ink-muted" aria-live="off">{t('orbit.elapsed', { days: Math.floor(days) })}</span>
+        <button type="button" onClick={() => setDays(0)} disabled={days === 0} className="min-h-11 rounded-lg border border-space-600 px-3 text-sm hover:border-accent disabled:opacity-40">
+          <span className="inline-flex items-center gap-1.5"><Icon name="retro" size={15} />{t('orbit.reset')}</span>
+        </button>
       </div>
 
       <figure className="mt-3">

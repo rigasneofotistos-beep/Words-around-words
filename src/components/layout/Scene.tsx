@@ -8,7 +8,7 @@ import type { SceneSpec } from '../../lib/scenes';
 export function Scene({ scene }: { scene: SceneSpec }) {
   const dim = scene.kind === 'page';
   return (
-    <div aria-hidden="true" className="grain pointer-events-none absolute inset-x-0 top-0 z-[1] h-[78vh] max-h-[980px] min-h-[520px] overflow-hidden print:hidden">
+    <div aria-hidden="true" className="scene-layer grain pointer-events-none absolute inset-x-0 top-0 z-[1] h-[78vh] max-h-[980px] min-h-[520px] overflow-hidden print:hidden">
       <img
         key={scene.src}
         src={`${import.meta.env.BASE_URL}${scene.src}`}

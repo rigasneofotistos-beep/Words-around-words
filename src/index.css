@@ -102,3 +102,11 @@
 @keyframes moon-float { from { translate: 0 -5px; } to { translate: 0 6px; } }
 .moon-float { animation: moon-float 10s ease-in-out infinite alternate; }
 @media (prefers-reduced-motion: reduce) { .moon-float { animation: none; } }
+
+/* Interactive scrolling (see src/lib/useScrollFx.ts). Only active when JS adds .fx/.reveal, and never with reduced motion. */
+.reveal { opacity: 0; translate: 0 28px; transition: opacity 0.8s cubic-bezier(.2,.7,.2,1) var(--rd, 0ms), translate 0.8s cubic-bezier(.2,.7,.2,1) var(--rd, 0ms), border-color 0.25s; }
+.reveal.is-in { opacity: 1; translate: 0 0; }
+.fx .scene-layer { transform: translateY(calc(var(--sy, 0) * 0.35px)); opacity: max(0, calc(1 - var(--sy, 0) / 900)); }
+.fx [data-parallax] { transform: translateY(calc(var(--sy, 0) * -0.12px)); }
+.scroll-progress { transform-origin: 0 50%; transform: scaleX(var(--sp, 0)); }
+@media (prefers-reduced-motion: reduce) { .reveal { opacity: 1 !important; translate: none !important; } .scroll-progress { display: none; } }

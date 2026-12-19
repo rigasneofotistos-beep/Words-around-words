@@ -7,6 +7,7 @@ import { dataMeta } from '../../data';
 import { Backdrop } from './Backdrop';
 import { Scene } from './Scene';
 import { sceneFor } from '../../lib/scenes';
+import { useScrollFx } from '../../lib/useScrollFx';
 import { formatDate } from '../../lib/format';
 
 export function AppShell() {
@@ -15,6 +16,7 @@ export function AppShell() {
   const mainRef = useRef<HTMLElement>(null);
   // Background: a quiet night sky everywhere, plus the page's real photo as a scene at the top.
   const scene = sceneFor(pathname);
+  useScrollFx(pathname);
 
   // On route change: scroll to top and move focus to <main> for screen readers.
   useEffect(() => {
@@ -57,6 +59,7 @@ export function AppShell() {
             <LangToggle />
           </div>
         </div>
+        <span aria-hidden="true" className="scroll-progress absolute inset-x-0 bottom-0 h-px bg-ink/70" />
         {level === 'scientist' && (
           <p className="border-t border-white/10 bg-white/[0.04] px-4 py-1.5 text-center text-xs text-ink-muted">
             <span className="mr-2 rounded-full border border-white/30 px-2 py-px text-[0.65rem] uppercase tracking-[0.14em] text-ink">{t('settings.scientist')}</span>

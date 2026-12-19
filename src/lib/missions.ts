@@ -1,8 +1,9 @@
-// Mission pages are built from the mission entries already in the moon content files
-// (each one sourced there), plus the photos in images.json credited to that mission.
-// Nothing here adds new facts.
+// Mission pages combine (1) the mission entries already in the moon content files,
+// (2) the photos in images.json credited to that mission, and (3) the sourced mission
+// story in src/content/missions.json (dates, aims, status, highlights; two sources per fact).
 import { allContent, images } from '../content';
-import type { Mission } from '../content/types';
+import missionsJson from '../content/missions.json';
+import type { Mission, MissionContent, Review } from '../content/types';
 import type { ImageRecord } from '../content/types';
 import type { PlanetId } from '../data/types';
 import { moonById, planets } from '../data';
@@ -18,12 +19,21 @@ export type MissionSummary = {
   planets: PlanetId[];
   photos: ImageRecord[];
   sources: string[];
+  content?: MissionContent;
 };
+
+export const missionContent = missionsJson as unknown as MissionContent[];
+/** One-source facts are shown only in dev mode (with a draft badge) until a second source is found. */
+export const visible = (review: Review) => review === 'approved' || import.meta.env.DEV;
+
+const contentByName = new Map<string, MissionContent>();
+for (const c of missionContent) for (const n of c.names) contentByName.set(n, c);
 
 // Not spacecraft missions, or too vague to have a page of their own.
 const SKIP = new Set(['Voyager', 'Soviet flyby', 'Hale Telescope (Palomar)']);
 
-export const missionSlug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export const missionSlug = (name: string) =>
+  contentByName.get(name)?.slug ?? name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 function build(): MissionSummary[] {
   const map = new Map<string, MissionSummary>();
@@ -35,12 +45,13 @@ function build(): MissionSummary[] {
       const slug = missionSlug(m.name);
       let s = map.get(slug);
       if (!s) {
-        s = { slug, name: m.name, agency: m.agency, kinds: [], visits: [], planets: [], photos: [], sources: [] };
+        const content = contentByName.get(m.name);
+        s = { slug, name: content?.title ?? m.name, agency: m.agency, kinds: [], visits: [], planets: [], photos: [], sources: [], content };
         map.set(slug, s);
       }
       s.agency ??= m.agency;
       if (!s.kinds.includes(m.kind)) s.kinds.push(m.kind);
-      s.visits.push({ moonId: c.id, planet: moon.planet, entry: m });
+      if (!s.visits.some((v) => v.moonId === c.id)) s.visits.push({ moonId: c.id, planet: moon.planet, entry: m });
       if (m.source && !s.sources.includes(m.source)) s.sources.push(m.source);
     }
   }
@@ -48,10 +59,15 @@ function build(): MissionSummary[] {
   for (const s of map.values()) {
     s.planets = order.filter((p) => s.visits.some((v) => v.planet === p));
     s.visits.sort((a, b) => order.indexOf(a.planet) - order.indexOf(b.planet) || a.moonId.localeCompare(b.moonId));
-    s.photos = images.filter((i) => i.mission === s.name);
+    const names = s.content?.names ?? [s.name];
+    s.photos = images.filter((i) => names.includes(i.mission));
   }
-  // Missions with photos first, then by number of moons studied.
-  return [...map.values()].sort((a, b) => b.photos.length - a.photos.length || b.visits.length - a.visits.length || a.name.localeCompare(b.name));
+  // Missions with a full sourced page first (in the order of missions.json), then
+  // the rest: with photos first, then by number of moons studied.
+  const rank = (m: MissionSummary) => (m.content ? missionContent.indexOf(m.content) : 999);
+  return [...map.values()].sort(
+    (a, b) => rank(a) - rank(b) || b.photos.length - a.photos.length || b.visits.length - a.visits.length || a.name.localeCompare(b.name),
+  );
 }
 
 export const missions = build();

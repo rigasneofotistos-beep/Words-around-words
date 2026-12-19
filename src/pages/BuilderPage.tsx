@@ -86,27 +86,28 @@ export function BuilderPage() {
         <p className="mt-4 max-w-2xl text-lg font-light text-ink/85">{t('builder.intro')}</p>
         <p className="mt-2 inline-block rounded border border-amber px-2 py-0.5 text-xs text-amber">{t('builder.simplified')}</p>
 
-        {res && !res.insidePlanet && (
-          <figure className="mx-auto mt-8 max-w-4xl" data-reveal>
-            <div className="overflow-hidden rounded-xl border border-white/10">
-              <MoonPreview svgId="moon-preview" radiusKm={radius} comp={comp} res={res} planet={planet} planetRadiusKm={range.Rp} distanceKm={dist} look={look} label={t('builder.preview.alt', { name: displayName })} />
-            </div>
-            <figcaption className="mt-3 grid gap-1 text-sm sm:grid-cols-2">
-              {(() => {
-                const info = previewInfo(radius, comp, range.Rp, dist);
-                return (
-                  <>
-                    <p>{res.roche === 'inside' ? t('builder.preview.broken', { planet: pName }) : res.roche === 'maybe' ? t('builder.preview.stretched') : info.round ? t('builder.preview.round', { km: km(ROUND_RADIUS_KM[comp]) }) : t('builder.preview.lumpy', { km: km(ROUND_RADIUS_KM[comp]) })}</p>
-                    <p>{t('builder.preview.sky', { planet: pName, n: n3(info.skyRatio) })}</p>
-                    <p className="text-xs text-ink-muted sm:col-span-2">{t('builder.preview.note')}</p>
-                  </>
-                );
-              })()}
-            </figcaption>
-          </figure>
-        )}
-
-        <div className="mt-8 grid items-start gap-6 lg:grid-cols-2">
+        <div className="mt-8 grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)]">
+          <div className="sticky top-0 z-20 order-first -mx-4 self-start bg-black/85 px-4 py-2 backdrop-blur lg:order-last lg:top-56 lg:mx-0 lg:bg-transparent lg:p-0 lg:backdrop-blur-none">
+            {res && !res.insidePlanet && (
+              <figure>
+                <div className="overflow-hidden rounded-xl border border-white/10">
+                  <MoonPreview svgId="moon-preview" radiusKm={radius} comp={comp} res={res} planet={planet} planetRadiusKm={range.Rp} distanceKm={dist} look={look} label={t('builder.preview.alt', { name: displayName })} />
+                </div>
+                <figcaption className="mt-3 hidden gap-1 text-sm lg:grid">
+                  {(() => {
+                    const info = previewInfo(radius, comp, range.Rp, dist);
+                    return (
+                      <>
+                        <p>{res.roche === 'inside' ? t('builder.preview.broken', { planet: pName }) : res.roche === 'maybe' ? t('builder.preview.stretched') : info.round ? t('builder.preview.round', { km: km(ROUND_RADIUS_KM[comp]) }) : t('builder.preview.lumpy', { km: km(ROUND_RADIUS_KM[comp]) })}</p>
+                        <p>{t('builder.preview.sky', { planet: pName, n: n3(info.skyRatio) })}</p>
+                        <p className="text-xs text-ink-muted">{t('builder.preview.note')}</p>
+                      </>
+                    );
+                  })()}
+                </figcaption>
+              </figure>
+            )}
+          </div>
           <section aria-labelledby="b-in" className="space-y-5">
             <h2 id="b-in" className="sr-only">{t('builder.inputs')}</h2>
             <label className="flex flex-col gap-1 text-sm">
@@ -140,13 +141,8 @@ export function BuilderPage() {
             </fieldset>
             <ZoneBar range={range} res={res} dist={dist} t={t} />
             <LookControls look={look} onChange={setLook} onShuffle={() => setLook((l) => ({ ...l, seed: 1 + Math.floor(Math.random() * 9999) }))} onReset={() => setLook((l) => defaultLook(comp, l.seed))} />
+            {res && <Results res={res} pName={pName} km={km} n3={n3} />}
           </section>
-
-          {res && (
-            <div className="space-y-5">
-              <Results res={res} pName={pName} km={km} n3={n3} />
-            </div>
-          )}
         </div>
 
         <div className="mt-6 flex flex-wrap gap-2">

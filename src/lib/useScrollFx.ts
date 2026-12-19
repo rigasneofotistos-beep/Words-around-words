@@ -1,7 +1,8 @@
 // Interactive scrolling for the whole site (no library):
 //  1. Reveal: panels, cards and sections fade and rise into place as they enter the screen (staggered in grids).
 //  2. Parallax: the page's background photo drifts slower than the page and fades; [data-parallax] items drift too.
-//  3. Progress: a thin line under the header shows how far down the page you are.
+//  3. Scrubbed: big page titles drift up and fade, eyebrows slide, home moons move at depth-dependent speeds.
+//  4. Progress: a thin line under the header shows how far down the page you are.
 // Everything is skipped when the user prefers reduced motion, and content is never hidden if this code does not run.
 import { useEffect } from 'react';
 

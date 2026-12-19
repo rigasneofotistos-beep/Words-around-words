@@ -23,7 +23,10 @@ function Cover({ m }: { m: MissionSummary }) {
       )}
       <span className="absolute inset-0 bg-[linear-gradient(0deg,#000_5%,transparent_60%)]" />
       <span className="absolute inset-x-5 bottom-5 block">
-        <span className="mag-kicker block">{[m.content?.events.find((e) => e.kind === 'launch')?.date.slice(0, 4), m.content ? m.content.agency.en : m.agency, ...m.kinds.map((k) => t(`missions.kind.${k}`))].filter(Boolean).join(' · ')}</span>
+        <span className="mag-kicker block">{(m.content
+            ? [m.content.events.find((e) => e.kind === 'launch')?.date.slice(0, 4), m.content.agency.en]
+            : [m.agency, ...m.kinds.map((k) => t(`missions.kind.${k}`))]
+          ).filter(Boolean).join(' · ')}</span>
         <span className="mag-title mt-2 block text-3xl">{m.name}</span>
         <span className="mt-1 block text-xs text-ink/80">{t('missionPage.moonsCount', { count: m.visits.length })}</span>
       </span>
@@ -81,12 +84,18 @@ function Sources({ c, keys }: { c: MissionContent; keys: string[] }) {
   return (
     <span className="text-[0.7rem] text-ink-muted">
       {t('missionPage.sourcesShort')}:{' '}
-      {keys.map((k, i) => (
-        <span key={k}>
-          {i > 0 && ' · '}
-          <a href={c.src[k]} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">{host(c.src[k])}</a>
-        </span>
-      ))}
+      {keys.map((k, i) => {
+        const h = host(c.src[k]);
+        // Two pages on the same site: add the last part of the path so they can be told apart.
+        const dup = keys.filter((o) => host(c.src[o]) === h).length > 1;
+        const label = dup ? `${h}/…/${c.src[k].replace(/\/$/, '').split('/').pop()}` : h;
+        return (
+          <span key={k}>
+            {i > 0 && ' · '}
+            <a href={c.src[k]} target="_blank" rel="noopener noreferrer" className="break-all text-accent hover:underline">{label}</a>
+          </span>
+        );
+      })}
     </span>
   );
 }
@@ -135,24 +144,23 @@ function RouteStrip({ c }: { c: MissionContent }) {
   }
   if (stops.length === 0) return null;
   const name = (b: string) => (b === 'pluto' ? t('missionPage.pluto') : t(`planets.${b}`));
-  const n = stops.length;
-  const W = 640;
-  const x = (i: number) => (n === 1 ? W / 2 : 40 + (i * (W - 80)) / (n - 1));
   return (
     <figure className="mt-4">
-      <svg viewBox={`0 0 ${W} 110`} className="w-full" role="img" aria-label={t('missionPage.routeAlt', { list: stops.map((s) => `${name(s.body)} (${fmtDate(s.date, lang)})`).join(', ') })}>
-        {stops.slice(1).map((s, i) => (
-          <line key={i} x1={x(i)} y1="40" x2={x(i + 1)} y2="40" stroke="var(--color-frame)" strokeWidth="2" strokeDasharray={s.planned ? '3 6' : undefined} />
-        ))}
+      <ol className="flex flex-wrap items-start gap-y-5" aria-label={t('missionPage.routeAlt', { list: stops.map((s) => `${name(s.body)} (${fmtDate(s.date, lang)})`).join(', ') })}>
         {stops.map((s, i) => (
-          <g key={i}>
-            <circle cx={x(i)} cy="40" r="12" fill={bodyColour(s.body)} stroke="#000" strokeWidth="3" fillOpacity={s.planned ? 0.45 : 1} />
-            <text x={x(i)} y="76" textAnchor="middle" fontSize="13" fill="#f3f2ef">{name(s.body)}</text>
-            <text x={x(i)} y="94" textAnchor="middle" fontSize="11" fill="#a8acb3">{s.date.slice(0, 4)}{s.planned ? ' *' : ''}</text>
-          </g>
+          <li key={i} className="flex items-start">
+            {i > 0 && (
+              <span aria-hidden="true" className={`mt-[11px] h-0 w-6 border-t-2 border-frame sm:w-14 ${s.planned ? 'border-dashed' : ''}`} />
+            )}
+            <span className="flex w-20 flex-col items-center text-center sm:w-24">
+              <span aria-hidden="true" className="h-6 w-6 rounded-full border-[3px] border-black ring-1 ring-white/20" style={{ background: bodyColour(s.body), opacity: s.planned ? 0.5 : 1 }} />
+              <span className="mt-2 text-sm leading-tight">{name(s.body)}</span>
+              <span className="num text-xs text-ink-muted">{s.date.slice(0, 4)}{s.planned ? ' *' : ''}</span>
+            </span>
+          </li>
         ))}
-      </svg>
-      <figcaption className="text-xs text-ink-muted">
+      </ol>
+      <figcaption className="mt-4 text-xs text-ink-muted">
         {t('missionPage.routeNote')}
         {stops.some((s) => s.planned) && <> {t('missionPage.plannedNote')}</>}
       </figcaption>

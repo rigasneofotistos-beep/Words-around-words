@@ -45,8 +45,8 @@
       { "id": "launch", "date": "1977-08-20", "kind": "launch", "body": "earth", "label": { "en": "Launch from Earth", "el": "Εκτόξευση από τη Γη" }, "src": ["n", "d", "j"], "review": "approved" },
       { "id": "jupiter", "date": "1979-07-09", "kind": "flyby", "body": "jupiter", "label": { "en": "Closest approach to Jupiter", "el": "Πλησιέστερο πέρασμα από τον Δία" }, "src": ["n", "d"], "review": "approved" },
       { "id": "saturn", "date": "1981-08-26", "kind": "flyby", "body": "saturn", "label": { "en": "Closest approach to Saturn", "el": "Πλησιέστερο πέρασμα από τον Κρόνο" }, "note": { "en": "Date in Universal Time; in US time it was still 25 August.", "el": "Ημερομηνία σε παγκόσμια ώρα· στις ΗΠΑ ήταν ακόμη 25 Αυγούστου." }, "src": ["n", "d"], "review": "approved" },
-      { "id": "uranus", "date": "1986-01-24", "kind": "flyby", "body": "uranus", "label": { "en": "Closest approach to Uranus: the only spacecraft so far", "el": "Πλησιέστερο πέρασμα από τον Ουρανό: το μόνο διαστημόπλοιο ως τώρα" }, "src": ["n", "d"], "review": "approved" },
-      { "id": "neptune", "date": "1989-08-25", "kind": "flyby", "body": "neptune", "label": { "en": "Closest approach to Neptune: the only spacecraft so far", "el": "Πλησιέστερο πέρασμα από τον Ποσειδώνα: το μόνο διαστημόπλοιο ως τώρα" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "uranus", "date": "1986-01-24", "kind": "flyby", "body": "uranus", "label": { "en": "Closest approach to Uranus", "el": "Πλησιέστερο πέρασμα από τον Ουρανό" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "neptune", "date": "1989-08-25", "kind": "flyby", "body": "neptune", "label": { "en": "Closest approach to Neptune", "el": "Πλησιέστερο πέρασμα από τον Ποσειδώνα" }, "src": ["n", "d"], "review": "approved" },
       { "id": "interstellar", "date": "2018", "kind": "milestone", "body": "other", "label": { "en": "Leaves the heliosphere: enters interstellar space", "el": "Βγαίνει από την ηλιόσφαιρα: μπαίνει στον διαστρικό χώρο" }, "note": { "en": "NASA and JPL pages give different days in November–December 2018, so only the year is shown.", "el": "Οι σελίδες της NASA και του JPL δίνουν διαφορετικές ημέρες (Νοέμβριος–Δεκέμβριος 2018), γι' αυτό δείχνουμε μόνο τη χρονιά." }, "src": ["n", "j"], "review": "approved" }
     ],
     "highlights": [
@@ -54,7 +54,6 @@
       { "moon": "umbriel", "claim": "umbriel-ring" }
     ],
     "ownerNotes": [
-      "Uranus/Neptune 'only spacecraft so far' is not quoted on the fetched pages; it follows from the mission lists. Check or remove the second half of the label.",
       "Heliopause crossing: NASA Voyager 2 page says Nov 25, 2018 (key dates) and Dec 10, 2018 (text); JPL says Nov 5, 2018. Year only is shown."
     ],
     "src": {
@@ -249,7 +248,7 @@
     "events": [
       { "id": "launch", "date": "2006-01-19", "kind": "launch", "body": "earth", "label": { "en": "Launch from Earth", "el": "Εκτόξευση από τη Γη" }, "src": ["n", "d"], "review": "approved" },
       { "id": "jupiter", "date": "2007-02-28", "kind": "flyby", "body": "jupiter", "label": { "en": "Flyby of Jupiter (gravity assist)", "el": "Πέρασμα από τον Δία (βαρυτική υποβοήθηση)" }, "src": ["n", "d"], "review": "approved" },
-      { "id": "pluto", "date": "2015-07-14", "kind": "flyby", "body": "pluto", "label": { "en": "Closest approach to Pluto: the first ever", "el": "Πλησιέστερο πέρασμα από τον Πλούτωνα: το πρώτο στην ιστορία" }, "src": ["n", "d"], "review": "approved" },
+      { "id": "pluto", "date": "2015-07-14", "kind": "flyby", "body": "pluto", "label": { "en": "Closest approach to Pluto", "el": "Πλησιέστερο πέρασμα από τον Πλούτωνα" }, "src": ["n", "d"], "review": "approved" },
       { "id": "arrokoth", "date": "2019-01-01", "kind": "flyby", "body": "other", "label": { "en": "Flyby of Arrokoth, a small world in the Kuiper Belt", "el": "Πέρασμα από τον Άροκοθ, έναν μικρό κόσμο της Ζώνης Κάιπερ" }, "src": ["n", "d"], "review": "approved" }
     ],
     "highlights": [],

@@ -15,3 +15,4 @@ Saved 2026-12-19 at the owner's request. Nothing here blocks development; all of
 - [ ] Review feature tags and the list of locked moons.
 - [ ] Verify the curriculum ΦΕΚ reference on et.gr.
 - [ ] Orbit lab: real JPL orbits with today's positions and meaningful time steps (positions are illustrative now).
+- [ ] Orbital periods: the JPL mean-elements table gives Europa 3.5255 d and Io 1.7627 d, but Kepler's third law (from JPL a and GM) gives 3.552 d and 1.770 d, close to the commonly cited 3.551 d and 1.769 d. Find out which "period" the JPL table lists (e.g. relative to a precessing reference) before publishing; the Scientist panel shows the difference openly. Mimas (0.5%) and Enceladus (0.3%) differ less.

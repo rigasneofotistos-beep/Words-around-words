@@ -4,6 +4,7 @@ import { moonById } from '../data';
 import { contentFor, imageById } from '../content';
 import { useI18n } from '../i18n/I18nProvider';
 import { FactValue } from '../components/data/FactValue';
+import { ScientistWorkings } from '../components/moon/ScientistWorkings';
 import { SizeCompare } from '../components/moon/SizeCompare';
 import { WeightCalculator } from '../components/moon/WeightCalculator';
 import { ClaimsPanel, DidYouKnow, Hero, InteriorSchematic, Missions, PhotoNote } from '../components/moon/ProfileSections';
@@ -90,6 +91,7 @@ export function MoonPage() {
         </section>
       </div>
 
+      <ScientistWorkings moon={moon} />
       <SizeCompare moon={moon} />
       <WeightCalculator moon={moon} irregular={content?.tags.includes('irregular') ?? false} />
       {content && <ClaimsPanel content={content} />}

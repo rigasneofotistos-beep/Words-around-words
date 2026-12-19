@@ -973,5 +973,21 @@
     "photosTitle": "Photos taken by {name}",
     "soon": "A fuller story of this mission (dates, aims, the real flight path) will be added once each fact is checked against two sources.",
     "sources": "Sources for the mission entries on this page:"
+  },
+  "workings": {
+    "title": "How the numbers are worked out",
+    "intro": "Each line starts from measured values in the JPL tables (GM, mean radius, orbit) and the constant G (NIST). Small differences from the table come from rounding and from the simple model.",
+    "gravity": "Surface gravity",
+    "mass": "Mass",
+    "density": "Density",
+    "densityNote": "Compare with the density in the facts table: rock is about 3 g/cm³, water ice about 0.9 g/cm³.",
+    "escape": "Escape velocity",
+    "escapeNote": "Calculated here: the speed needed to leave the surface for good (ignoring the planet's pull).",
+    "kepler": "Orbital period (Kepler's third law)",
+    "keplerNote": "JPL table: {jpl} days. Difference {diff}% (the simple formula ignores the pull of other moons and the planet's flattening).",
+    "days": "days",
+    "sources": "Inputs: JPL Solar System Dynamics (planetary and satellite physical parameters, mean orbital elements); G: NIST CODATA.",
+    "teaser": "Want to see how gravity, mass and the orbital period are calculated from the measurements? Switch to the Scientist level.",
+    "switch": "Switch to Scientist"
   }
 }

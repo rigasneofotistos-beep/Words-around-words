@@ -152,3 +152,9 @@ LATER (after 22 Dec):
 - PENDING CHECK (owner said "later", 2026-12-17): moon builder "round above ~200 km (icy) / ~300 km (rocky) radius"
   rule (src/lib/moonPreview.ts, ROUND_RADIUS_KM) cites Lineweaver & Norman 2010 from memory. Verify with two
   independent sources before release; adjust thresholds or wording if they disagree.
+
+## Visual style (decided 2026-12-19)
+- Base: "A · cinematic documentary" — black, real NASA/ESA photos as page scenes (src/lib/scenes.ts, Scene.tsx), Manrope thin headings.
+- Cards: "C · planetarium exhibit" (.exhibit/.plaque in index.css). Missions: "D · nature magazine" (.mag-frame, yellow frame, serif headline).
+- Scene photos: planets `*-hd.jpg`; moons `*-scene.jpg` from `node scripts/build-scenes.cjs` (moons under 500 px fall back to the planet).
+- Mission pages only show facts already sourced in moon content; full mission stories/routes still need two-source research.

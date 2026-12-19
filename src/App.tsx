@@ -18,6 +18,8 @@ const AboutPage = lazy(() => import('./pages/AboutPage').then((m) => ({ default:
 const BuilderPage = lazy(() => import('./pages/BuilderPage').then((m) => ({ default: m.BuilderPage })));
 const QuizHubPage = lazy(() => import('./pages/QuizPages').then((m) => ({ default: m.QuizHubPage })));
 const QuizPage = lazy(() => import('./pages/QuizPages').then((m) => ({ default: m.QuizPage })));
+const MissionsPage = lazy(() => import('./pages/MissionsPages').then((m) => ({ default: m.MissionsPage })));
+const MissionPage = lazy(() => import('./pages/MissionsPages').then((m) => ({ default: m.MissionPage })));
 const MissionLogPage = lazy(() => import('./pages/QuizPages').then((m) => ({ default: m.MissionLogPage })));
 
 // HashRouter: works on any static host (GitHub Pages, Vercel) with no rewrite rules.
@@ -32,6 +34,8 @@ export default function App() {
             <Route path="planet/:planetId" element={<PlanetPage />} />
             <Route path="moon/:moonId" element={<MoonPage />} />
             <Route path="moons" element={<ExplorePage />} />
+            <Route path="missions" element={<MissionsPage />} />
+            <Route path="mission/:slug" element={<MissionPage />} />
             <Route path="compare" element={<ComparePage />} />
             <Route path="quiz" element={<QuizHubPage />} />
             <Route path="quiz/:kind/:id" element={<QuizPage />} />

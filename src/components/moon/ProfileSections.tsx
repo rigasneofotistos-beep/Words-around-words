@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
+import { missionBySlug, missionSlug } from '../../lib/missions';
 import { ImageZoom } from '../ui/ImageZoom';
 import { Icon } from '../ui/Icon';
 import type { ClaimKind } from '../../data/types';
@@ -59,6 +61,36 @@ export function Hero({ image, name }: { image: ImageRecord | undefined; name: st
         </p>
         <p>
           {name} · {image.mission}
+          {image.instrument ? ` (${image.instrument})` : ''} · {t('image.credit')}: {image.credit} ·{' '}
+          <a href={image.pageUrl} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">{image.id}</a>
+        </p>
+      </figcaption>
+    </figure>
+  );
+}
+
+/** Style A: the photo itself is the page's scene, so here we only show its zoom button, colour note and credit. */
+export function PhotoNote({ image, name }: { image: ImageRecord | undefined; name: string }) {
+  const { t, lang } = useI18n();
+  const [zoomed, setZoomed] = useState(false);
+  if (!image) return null;
+  const hd = `${import.meta.env.BASE_URL}${image.file.replace(/\.jpg$/, '-hd.jpg')}`;
+  const natural = image.colour === 'true' || image.colour === 'approxTrue';
+  return (
+    <figure className="space-y-2 text-xs text-ink-muted">
+      <button type="button" onClick={() => setZoomed(true)} className="btn-ghost text-ink" aria-label={t('zoom.open', { name })}>
+        <Icon name="zoomIn" size={16} /> {t('zoom.label')}
+      </button>
+      <ImageZoom src={hd} alt={image.alt[lang]} open={zoomed} onClose={() => setZoomed(false)} />
+      <figcaption className="max-w-md space-y-1 pt-1">
+        <p>
+          <span className={`mr-2 inline-block rounded-full border px-2 py-px text-[0.65rem] uppercase tracking-[0.12em] ${natural ? 'border-observed/50 text-observed' : 'border-hypothesis/50 text-hypothesis'}`}>
+            {t(`image.colour.${image.colour}`)}
+          </span>
+          {image.colourNote[lang]}
+        </p>
+        <p>
+          {image.mission}
           {image.instrument ? ` (${image.instrument})` : ''} · {t('image.credit')}: {image.credit} ·{' '}
           <a href={image.pageUrl} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">{image.id}</a>
         </p>
@@ -201,7 +233,11 @@ export function Missions({ content }: { content: MoonContent }) {
           <li key={m.name} className="relative">
             <span className="absolute -left-[21px] top-2 h-2.5 w-2.5 rounded-full bg-accent" aria-hidden="true" />
             <p>
-              <span className="font-medium">{m.name}</span>
+              {missionBySlug(missionSlug(m.name)) ? (
+                <Link to={`/mission/${missionSlug(m.name)}`} className="font-medium underline decoration-white/30 underline-offset-4 hover:decoration-white">{m.name}</Link>
+              ) : (
+                <span className="font-medium">{m.name}</span>
+              )}
               {m.years && <span className="num ml-2 text-sm text-ink-muted">{m.years}</span>}
               <span className="ml-2 rounded bg-space-700 px-1.5 py-px text-xs text-ink-muted">{t(`missions.kind.${m.kind}`)}</span>
               {m.agency && <span className="ml-2 text-xs text-ink-muted">{m.agency}</span>}

@@ -3,6 +3,7 @@
 // other numbers are mathematical (2, 2.44, 1/2 of the Hill radius), each explained in the UI.
 import { constants, moonById, planetById } from '../data';
 import type { PlanetId } from '../data/types';
+import type { MoonLook } from './moonLook';
 import { load, save } from './storage';
 
 export type Composition = 'rocky' | 'mixed' | 'icy';
@@ -101,7 +102,7 @@ export function buildMoon(inp: BuildInput): BuildResult | null {
 }
 
 // --- saved moons (this device only) ---
-export type SavedMoon = BuildInput & { name: string; date: string };
+export type SavedMoon = BuildInput & { name: string; date: string; look?: MoonLook };
 export function savedMoons(): SavedMoon[] {
   const v = load<unknown>('created', []);
   return Array.isArray(v) ? (v as SavedMoon[]) : [];

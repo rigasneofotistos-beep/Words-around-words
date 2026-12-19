@@ -6,6 +6,8 @@ import type { PlanetId } from '../data/types';
 import { MoonPreview } from '../components/builder/MoonPreview';
 import { ROUND_RADIUS_KM, previewInfo } from '../lib/moonPreview';
 import { Icon } from '../components/ui/Icon';
+import { LookControls } from '../components/builder/LookControls';
+import { defaultLook, type MoonLook } from '../lib/moonLook';
 import {
   BUILDER_PLANETS, COMPOSITION_MOON, buildMoon, compositionDensity, deleteMoon, planetLimits, saveMoon, savedMoons,
   type BuildResult, type Composition, type SavedMoon,
@@ -28,6 +30,11 @@ export function BuilderPage() {
   const [dist, setDist] = useState(() => distRange('jupiter').Rp * 10);
   const [radius, setRadius] = useState(800);
   const [comp, setComp] = useState<Composition>('mixed');
+  const [look, setLook] = useState<MoonLook>(() => defaultLook('mixed', 1 + Math.floor(Math.random() * 9999)));
+  const pickComp = (c: Composition) => {
+    setComp(c);
+    setLook((l) => defaultLook(c, l.seed));
+  };
   const [name, setName] = useState('');
   const [saved, setSaved] = useState<SavedMoon[]>(savedMoons);
   const [cardUrl, setCardUrl] = useState<string | null>(null);
@@ -46,38 +53,60 @@ export function BuilderPage() {
     setCardUrl(null);
   };
 
-  const makeCard = () => {
+  const makeCard = async () => {
     const c = canvasRef.current;
     if (!c || !res) return null;
     drawCard(c, { name: displayName, planet: pName, dist: km(dist), radius: km(radius), comp: t(`builder.comp.${comp}`), res, n3, t });
+    await drawPreviewOnCard(c);
     const url = c.toDataURL('image/png');
     setCardUrl(url);
     return url;
   };
-  const download = () => {
-    const url = makeCard();
+  const download = async () => {
+    const url = await makeCard();
     if (!url) return;
     const a = document.createElement('a');
     a.href = url;
     a.download = `${displayName.replace(/[^\p{L}\p{N}]+/gu, '-').toLowerCase() || 'moon'}-card.png`;
     a.click();
   };
-  const print = () => {
-    if (makeCard()) setTimeout(() => window.print(), 50);
+  const print = async () => {
+    if (await makeCard()) setTimeout(() => window.print(), 50);
   };
   const store = () => {
-    saveMoon({ name: displayName, planet, distanceKm: dist, radiusKm: radius, composition: comp, date: new Date().toISOString().slice(0, 10) });
+    saveMoon({ name: displayName, planet, distanceKm: dist, radiusKm: radius, composition: comp, look, date: new Date().toISOString().slice(0, 10) });
     setSaved(savedMoons());
   };
 
   return (
     <>
       <div className="print:hidden">
-        <h1 className="text-3xl font-bold">{t('builder.title')}</h1>
-        <p className="mt-2 max-w-2xl text-ink-muted">{t('builder.intro')}</p>
+        <p className="eyebrow">{t('builder.eyebrow')}</p>
+        <h1 className="display mt-3 text-5xl sm:text-6xl">{t('builder.title')}</h1>
+        <p className="mt-4 max-w-2xl text-lg font-light text-ink/85">{t('builder.intro')}</p>
         <p className="mt-2 inline-block rounded border border-amber px-2 py-0.5 text-xs text-amber">{t('builder.simplified')}</p>
 
-        <div className="mt-6 grid gap-5 lg:grid-cols-2">
+        {res && !res.insidePlanet && (
+          <figure className="mx-auto mt-8 max-w-4xl" data-reveal>
+            <div className="overflow-hidden rounded-xl border border-white/10">
+              <MoonPreview svgId="moon-preview" radiusKm={radius} comp={comp} res={res} planet={planet} planetRadiusKm={range.Rp} distanceKm={dist} look={look} label={t('builder.preview.alt', { name: displayName })} />
+            </div>
+            <figcaption className="mt-3 grid gap-1 text-sm sm:grid-cols-2">
+              {(() => {
+                const info = previewInfo(radius, comp, range.Rp, dist);
+                return (
+                  <>
+                    <p>{res.roche === 'inside' ? t('builder.preview.broken', { planet: pName }) : res.roche === 'maybe' ? t('builder.preview.stretched') : info.round ? t('builder.preview.round', { km: km(ROUND_RADIUS_KM[comp]) }) : t('builder.preview.lumpy', { km: km(ROUND_RADIUS_KM[comp]) })}</p>
+                    <p>{t('builder.preview.sky', { planet: pName, n: n3(info.skyRatio) })}</p>
+                    <p className="text-xs text-ink-muted sm:col-span-2">{t('builder.preview.note')}</p>
+                  </>
+                );
+              })()}
+            </figcaption>
+          </figure>
+        )}
+
+        <div className="mt-8 grid items-start gap-6 lg:grid-cols-2">
           <section aria-labelledby="b-in" className="space-y-5">
             <h2 id="b-in" className="sr-only">{t('builder.inputs')}</h2>
             <label className="flex flex-col gap-1 text-sm">
@@ -103,36 +132,18 @@ export function BuilderPage() {
               <div className="mt-2 grid gap-2 sm:grid-cols-3">
                 {(['rocky', 'mixed', 'icy'] as Composition[]).map((c) => (
                   <label key={c} className={`flex min-h-11 cursor-pointer flex-col rounded-lg border px-3 py-2 text-sm ${comp === c ? 'border-accent bg-space-700' : 'border-space-600'}`}>
-                    <span className="flex items-center gap-2"><input type="radio" name="comp" checked={comp === c} onChange={() => setComp(c)} />{t(`builder.comp.${c}`)}</span>
+                    <span className="flex items-center gap-2"><input type="radio" name="comp" checked={comp === c} onChange={() => pickComp(c)} />{t(`builder.comp.${c}`)}</span>
                     <span className="text-xs text-ink-muted">{t('builder.compLike', { moon: t(`moons.${COMPOSITION_MOON[c]}`), rho: n3(compositionDensity(c) ?? 0) })}</span>
                   </label>
                 ))}
               </div>
             </fieldset>
             <ZoneBar range={range} res={res} dist={dist} t={t} />
+            <LookControls look={look} onChange={setLook} onShuffle={() => setLook((l) => ({ ...l, seed: 1 + Math.floor(Math.random() * 9999) }))} onReset={() => setLook((l) => defaultLook(comp, l.seed))} />
           </section>
 
           {res && (
             <div className="space-y-5">
-              {!res.insidePlanet && (
-                <figure className="rounded-xl border border-space-700 bg-space-900 p-4">
-                  <div className="flex justify-center">
-                    <MoonPreview radiusKm={radius} comp={comp} res={res} planet={planet} planetRadiusKm={range.Rp} distanceKm={dist} label={t('builder.preview.alt', { name: displayName })} />
-                  </div>
-                  <figcaption className="mt-3 space-y-1.5 text-sm">
-                    {(() => {
-                      const info = previewInfo(radius, comp, range.Rp, dist);
-                      return (
-                        <>
-                          <p>{res.roche === 'inside' ? t('builder.preview.broken', { planet: pName }) : res.roche === 'maybe' ? t('builder.preview.stretched') : info.round ? t('builder.preview.round', { km: km(ROUND_RADIUS_KM[comp]) }) : t('builder.preview.lumpy', { km: km(ROUND_RADIUS_KM[comp]) })}</p>
-                          <p>{t('builder.preview.sky', { planet: pName, n: n3(info.skyRatio) })}</p>
-                          <p className="text-xs text-ink-muted">{t('builder.preview.note')}</p>
-                        </>
-                      );
-                    })()}
-                  </figcaption>
-                </figure>
-              )}
               <Results res={res} pName={pName} km={km} n3={n3} />
             </div>
           )}
@@ -150,7 +161,7 @@ export function BuilderPage() {
             <ul className="mt-2 grid gap-2 sm:grid-cols-2">
               {saved.map((m) => (
                 <li key={m.name} className="flex items-center justify-between gap-2 rounded-lg border border-space-700 bg-space-900 px-3 py-2 text-sm">
-                  <button type="button" className="text-left text-accent hover:underline" onClick={() => { setPlanet(m.planet); setDist(m.distanceKm); setRadius(m.radiusKm); setComp(m.composition); setName(m.name); }}>
+                  <button type="button" className="text-left text-accent hover:underline" onClick={() => { setPlanet(m.planet); setDist(m.distanceKm); setRadius(m.radiusKm); setComp(m.composition); setLook(m.look ?? defaultLook(m.composition)); setName(m.name); }}>
                     {m.name} <span className="text-ink-muted">· {t(`planets.${m.planet}`)}</span>
                   </button>
                   <button type="button" aria-label={t('builder.delete', { name: m.name })} onClick={() => { deleteMoon(m.name); setSaved(savedMoons()); }} className="grid min-h-10 min-w-10 place-items-center rounded border border-space-600"><Icon name="x" size={16} /></button>
@@ -224,6 +235,27 @@ function Results({ res, pName, km, n3 }: { res: BuildResult; pName: string; km: 
   );
 }
 
+/** Draws the preview picture onto the card (the planet photo is left out: images inside a serialised SVG cannot be drawn). */
+async function drawPreviewOnCard(c: HTMLCanvasElement) {
+  const svg = document.getElementById('moon-preview');
+  if (!svg) return;
+  const clone = svg.cloneNode(true) as SVGSVGElement;
+  clone.querySelectorAll('image').forEach((n) => n.remove());
+  clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+  clone.setAttribute('width', '640');
+  clone.setAttribute('height', '400');
+  const url = URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(clone)], { type: 'image/svg+xml' }));
+  try {
+    const img = new Image();
+    await new Promise<void>((ok, fail) => { img.onload = () => ok(); img.onerror = () => fail(new Error('svg')); img.src = url; });
+    c.getContext('2d')!.drawImage(img, 560, 170, 400, 250);
+  } catch {
+    /* keep the card without the picture */
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}
+
 function drawCard(c: HTMLCanvasElement, d: { name: string; planet: string; dist: string; radius: string; comp: string; res: BuildResult; n3: (x: number) => string; t: T }) {
   const g = c.getContext('2d')!;
   const { t, res, n3 } = d;
@@ -232,15 +264,6 @@ function drawCard(c: HTMLCanvasElement, d: { name: string; planet: string; dist:
   g.strokeStyle = '#7fb8d9';
   g.lineWidth = 4;
   g.strokeRect(12, 12, c.width - 24, c.height - 24);
-  // moon disc, shaded by composition
-  const col = { [t('builder.comp.rocky')]: '#b9a48a', [t('builder.comp.mixed')]: '#a7b1c2', [t('builder.comp.icy')]: '#dde8f3' }[d.comp] ?? '#a7b1c2';
-  const grad = g.createRadialGradient(830, 270, 15, 860, 300, 115);
-  grad.addColorStop(0, col);
-  grad.addColorStop(1, '#1b2333');
-  g.fillStyle = grad;
-  g.beginPath();
-  g.arc(860, 300, 110, 0, Math.PI * 2);
-  g.fill();
   g.fillStyle = '#e9eef5';
   g.font = 'bold 54px system-ui, sans-serif';
   g.fillText(d.name, 50, 95, 900);

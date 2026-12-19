@@ -620,7 +620,8 @@
       "broken": "Broken apart: it is inside the Roche limit, so {planet}'s tides tear it into pieces that spread into a ring.",
       "sky": "{planet} in your moon's sky: about {n} times as wide as the full Moon looks from Earth.",
       "note": "Artist's impression. Shape, break-up and the planet's size in the sky follow the numbers; colours, craters and cracks are only illustrations of the material you chose."
-    }
+    },
+    "eyebrow": "Moon lab"
   },
   "about": {
     "title": "About this app",
@@ -989,5 +990,65 @@
     "sources": "Inputs: JPL Solar System Dynamics (planetary and satellite physical parameters, mean orbital elements); G: NIST CODATA.",
     "teaser": "Want to see how gravity, mass and the orbital period are calculated from the measurements? Switch to the Scientist level.",
     "switch": "Switch to Scientist"
+  },
+  "look": {
+    "title": "What your moon looks like",
+    "intro": "Pick colours and surface features so your moon is one of a kind. Each choice names a real moon that shows it.",
+    "like": "e.g. {moon}",
+    "palette": "Surface colour",
+    "pal": {
+      "grey": "Grey rock",
+      "tan": "Tan",
+      "rust": "Rust",
+      "cream": "Cream",
+      "ice": "White ice",
+      "blueice": "Blue ice",
+      "sulfur": "Sulfur yellow",
+      "carbon": "Dark carbon",
+      "haze": "Orange haze"
+    },
+    "craters": "Craters",
+    "rays": "Bright young craters with rays",
+    "maria": "Dark plains",
+    "cracks": "Cracks and ridges",
+    "crackColor": "Colour of the cracks",
+    "cc": {
+      "rust": "Reddish brown",
+      "dark": "Dark",
+      "blue": "Blue"
+    },
+    "bands": "Bright grooved bands",
+    "twoTone": "One dark half",
+    "caps": "Polar frost",
+    "volcanoes": "Volcanoes",
+    "plumes": "Plumes (geysers or volcanic)",
+    "haze": "Atmosphere",
+    "hazeColor": "Colour of the haze",
+    "hc": {
+      "orange": "Orange",
+      "blue": "Blue"
+    },
+    "lv": {
+      "amount": [
+        "None",
+        "Few",
+        "Many",
+        "Lots"
+      ],
+      "caps": [
+        "None",
+        "North",
+        "Both"
+      ],
+      "haze": [
+        "None",
+        "Thin",
+        "Thick",
+        "Very thick"
+      ]
+    },
+    "shuffle": "Shuffle features",
+    "reset": "Back to the default look",
+    "note": "An artist's impression: these choices change the picture only, not the calculated numbers."
   }
 }
